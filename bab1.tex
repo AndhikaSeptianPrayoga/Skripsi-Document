@@ -1,0 +1,136 @@
+\chapter{Pendahuluan}
+\section{Latar Belakang}
+Pembelajaran sejarah memiliki peran fundamental dalam membentuk pemahaman kritis, identitas kebangsaan, dan literasi budaya peserta didik. Namun, praktik pembelajaran yang dominan masih bersifat tekstual dan naratif, yang seringkali kurang menarik serta menyulitkan siswa mengonstruksi konteks peristiwa sejarah secara visual dan bermakna. Di era digital, pendekatan \textit{game-based learning} (GBL) menawarkan pengalaman belajar aktif, interaktif, dan imersif yang dapat meningkatkan motivasi, persepsi relevansi, serta pemahaman konseptual siswa \citep{GBL_Meta_2021,VisualLearning_2022,GameEduIndonesia_2023}.
+
+Perkembangan teknologi \textit{image classification} dalam bidang \textit{computer vision} memberikan peluang baru bagi media pembelajaran untuk mengenali objek, artefak, atau simbol sejarah secara otomatis, sehingga interaksi siswa terhadap materi dapat dipersonalisasi dan dikontekstualisasikan secara langsung. Model-model mutakhir seperti EfficientNetV2 dan Vision Transformer (ViT) telah menunjukkan peningkatan akurasi dan efisiensi dalam klasifikasi gambar, dengan kemampuan generalisasi yang baik pada beragam domain \citep{EfficientNetV2_2021,ViT_2020,AIinEdu_2023}.
+
+Pada saat yang sama, \textit{game engine} modern seperti \textbf{Unreal Engine 5} menghadirkan kapabilitas visual yang sangat kuat melalui teknologi \textit{Nanite} (geometri virtual beresolusi tinggi) dan \textit{Lumen} (global illumination dinamis), yang memungkinkan representasi lingkungan sejarah secara realistis dan kontekstual. Integrasi kapabilitas tersebut dalam sebuah gim edukasi diproyeksikan mampu meningkatkan keterlibatan belajar, kesadaran spasial, dan pemahaman visual terhadap peristiwa sejarah \citep{UE5_Nanite_2022,UE5_Lumen_2023}.
+
+Dalam konteks pendidikan Indonesia, kebutuhan akan media pembelajaran sejarah yang interaktif, kontekstual, dan berorientasi visual sangat relevan dengan paradigma \textit{Contextual Teaching and Learning} (CTL). CTL menekankan keterkaitan materi dengan pengalaman nyata siswa, sehingga pembelajaran menjadi lebih signifikan dan mudah diinternalisasi \citep{CTL_2020,EdTech_Indonesia_2022}. Oleh karena itu, pengembangan gim edukasi sejarah berbasis \textit{image classification} menggunakan Unreal Engine 5, yang diberi nama \textbf{\NamaGame}, dipandang strategis untuk meningkatkan pembelajaran visual kontekstual.
+
+Berdasarkan pedoman penulisan UPI \citep{UPI_Pedoman_2024}, proposal seminar skripsi ini disusun untuk merumuskan landasan teoretis, kajian literatur, dan metodologi penelitian terkait pengembangan \NamaGame sebagai media pembelajaran sejarah yang interaktif.
+
+\textbf{Deskripsi alur fitur kamera dan klasifikasi:} Pada saat peluncuran gim, pengguna akan diberi opsi untuk mengaktifkan kamera perangkat. Kamera digunakan untuk menangkap objek atau tekstur yang merepresentasikan artefak/peradaban masa lalu (misalnya era Jepang Feodal, Mesir Kuno, atau Aztek). Modul \textit{image classification} akan memproses citra tersebut dan mengenali kategori peradaban/artefak, lalu memicu konten pembelajaran visual kontekstual yang relevan (narasi historis, infografik, audio-visual, kuis reflektif). Dengan demikian, interaksi belajar menjadi \textit{just-in-time}, kontekstual, dan personal.
+
+\section{Rumusan Masalah}
+Rumusan masalah dalam penelitian ini adalah sebagai berikut:
+\begin{enumerate}
+  \item Bagaimana merancang dan mengembangkan gim edukasi sejarah berbasis \textit{image classification} menggunakan Unreal Engine 5 yang mendukung pembelajaran visual kontekstual?
+  \item Bagaimana kinerja model \textit{image classification} (misalnya EfficientNetV2 atau ViT) dalam mengenali objek/artefak sejarah yang menjadi konten pembelajaran di dalam gim?
+  \item Sejauh mana penggunaan gim \NamaGame dapat meningkatkan keterlibatan dan hasil belajar siswa pada materi sejarah secara visual dan kontekstual?
+\end{enumerate}
+
+\section{Tujuan Penelitian}
+Tujuan penelitian ini meliputi:
+\begin{itemize}
+  \item \textbf{Tujuan Umum:} Mengembangkan gim edukasi sejarah berbasis \textit{image classification} menggunakan Unreal Engine 5 untuk meningkatkan pembelajaran visual kontekstual.
+  \item \textbf{Tujuan Khusus:} (i) Mendesain arsitektur teknis integrasi \textit{image classification} dengan mekanik gim; (ii) Mengimplementasikan prototipe gim \NamaGame dengan aset visual kontekstual; (iii) Mengevaluasi akurasi model klasifikasi gambar pada kategori objek sejarah; (iv) Menilai pengalaman pengguna dan dampak pembelajaran melalui uji coba terbatas.
+\end{itemize}
+
+\section{Manfaat Penelitian}
+Manfaat penelitian diharapkan sebagai berikut:
+\begin{itemize}
+  \item \textbf{Manfaat Teoretis:} Kontribusi pada literatur \textit{game-based learning} dan pembelajaran visual kontekstual, serta integrasi \textit{computer vision} dalam media pembelajaran sejarah.
+  \item \textbf{Manfaat Praktis untuk Pendidikan:} Menyediakan media pembelajaran interaktif yang mendukung CTL, memperkaya strategi guru dalam mengajarkan sejarah, dan meningkatkan motivasi serta pemahaman visual siswa.
+  \item \textbf{Manfaat bagi Pengembang Gim:} Menjadi referensi teknis integrasi model \textit{image classification} ke dalam \textit{game engine} modern (UE5) untuk skenario edukasi.
+\end{itemize}
+
+\section{Batasan Masalah}
+Penelitian ini dibatasi pada:
+\begin{itemize}
+  \item \textbf{Fitur:} Integrasi modul \textit{image classification} untuk mengenali objek/artefak sejarah tertentu (kategori terbatas) dan memicu konten pembelajaran kontekstual di dalam gim.
+  \item \textbf{Jenis Objek:} Artefak, simbol, atau objek fisik sejarah yang tersedia dalam dataset terbatas.
+  \item \textbf{Lingkup Pengguna:} Uji coba terbatas pada siswa tingkat menengah/atas atau mahasiswa awal dengan sampel kecil.
+  \item \textbf{Platform dan Engine:} Pengembangan menggunakan \textbf{Unreal Engine 5} dengan target \textit{desktop} (Windows); dukungan platform lain di luar cakupan.
+\end{itemize}
+
+\section{Sistematika Penulisan}
+Sistematika penulisan mengikuti pedoman UPI: BAB I Pendahuluan; BAB II Tinjauan Pustaka; BAB III Metodologi Penelitian; BAB IV Hasil dan Pembahasan (akan ditulis pada tahap berikutnya); BAB V Penutup (kesimpulan dan saran). \citep{UPI_Pedoman_2024}
+
+\section{Kebaruan dan Kontribusi}
+Penelitian ini menawarkan kebaruan pada integrasi \textit{Incremental Context} (IC) dengan pendekatan \textit{Game-Based Learning} (GBL) untuk penguatan pemahaman bahasa Arab berbasis visual kontekstual dalam gim edukasi berbasis \textit{real-time engine}. Kebaruan dan kontribusi utama adalah:
+\begin{itemize}
+  \item Menyusun mekanisme IC yang bertahap dan adaptif terhadap tingkat kesulitan, sehingga kosa kata dan struktur kalimat muncul sesuai konteks visual yang sedang dimainkan.
+  \item Merancang pipa teknis integrasi model klasifikasi gambar dengan \textit{Unreal Engine 5} (UE5) memanfaatkan \textit{Blueprints} serta aset \textit{Nanite} dan pencahayaan \textit{Lumen} \parencite{UE5_Nanite_2022,UE5_Lumen_2023} untuk memastikan performa dan kualitas visual tetap tinggi.
+  \item Menyediakan desain evaluasi belajar yang memadukan metrik performa gim (skor, waktu selesaian, akurasi interaksi) dengan metrik pendidikan (pre--post test, keterlibatan, dan retensi konsep) sehingga dampak GBL terhadap pembelajaran dapat diukur secara kuantitatif.
+  \item Menghasilkan rekomendasi desain gim edukasi berbasis konteks yang dapat direplikasi pada mata pelajaran lain berbasis visual.
+\end{itemize}
+
+\section{Definisi Operasional}
+Untuk memastikan konsistensi istilah, penelitian ini menggunakan definisi operasional berikut:
+\begin{itemize}
+  \item \textbf{Visual kontekstual}: representasi 3D/2D yang memuat objek, latar, dan aksi yang relevan dengan kosa kata/kalimat target.
+  \item \textbf{Incremental Context (IC)}: strategi pemaparan informasi secara bertahap yang disesuaikan dengan progres pemain dan kompleksitas konteks visual.
+  \item \textbf{Game-Based Learning (GBL)}: proses belajar melalui interaksi dengan mekanik dan misi gim yang dirancang untuk mencapai tujuan pembelajaran.
+  \item \textbf{Retensi konsep}: kemampuan pemain mempertahankan pemahaman kosa kata dan struktur kalimat yang dipelajari dalam kurun waktu tertentu.
+  \item \textbf{Keterlibatan (engagement)}: tingkat keterlibatan yang tercermin dari durasi bermain, frekuensi interaksi, dan penyelesaian misi.
+  \item \textbf{Akurasi interaksi}: persentase aksi pemain yang sesuai instruksi linguistik/kontekstual yang disajikan oleh sistem.
+  \item \textbf{Pre--post test}: instrumen pengukuran sebelum dan sesudah intervensi GBL untuk menilai peningkatan kemampuan.
+\end{itemize}
+
+\section{Ruang Lingkup Tambahan}
+Fokus pada kosa kata tematik (benda kelas, aktivitas harian, arah/posisi) tingkat pemula--menengah. Tata bahasa lanjutan (morfologi kompleks) tidak dibahas mendalam; produksi lisan dievaluasi terbatas. Perangkat uji adalah PC dengan GPU menengah; \textit{mobile} menjadi arah kerja lanjut.
+
+\section{Pertanyaan Penelitian dan Indikator}
+\begin{enumerate}
+  \item Bagaimana integrasi IC dalam GBL pada UE5 memengaruhi pemahaman kosa kata?\\
+  \textit{Indikator}: kenaikan skor post-test dan akurasi interaksi misi kontekstual.
+  \item Sejauh mana kualitas visual kontekstual meningkatkan keterlibatan dan retensi konsep?\\
+  \textit{Indikator}: durasi bermain, tingkat penyelesaian misi, dan hasil kuis tertunda.
+  \item Bagaimana pengaturan tingkat kesulitan adaptif berdampak pada performa dan pengalaman belajar?\\
+  \textit{Indikator}: perubahan akurasi/tingkat kegagalan per level dan umpan balik kualitatif.
+\end{enumerate}
+
+\section{Target dan Kriteria Keberhasilan}
+\begin{enumerate}
+  \item Peningkatan skor post-test minimal 15\% dibanding pre-test pada kelompok eksperimen.
+  \item Akurasi interaksi rata-rata \geq{} 85\% pada misi kontekstual tingkat menengah.
+  \item Keterlibatan meningkat (durasi bermain rata-rata \geq{} 25\% dibanding baseline tugas non-gim).
+  \item Dokumentasi arsitektur dan pipa integrasi yang dapat direplikasi.
+\end{enumerate}
+
+\section{Risiko dan Mitigasi}
+\begin{itemize}
+  \item \textit{Performa}: beban GPU tinggi menurunkan \textit{frame rate}.\\\textit{Mitigasi}: optimasi aset (LOD, Nanite), \textit{culling}, dan pengaturan kualitas dinamis.
+  \item \textit{Konten}: konteks visual kurang tepat dengan materi.\\\textit{Mitigasi}: validasi materi oleh ahli dan uji coba terbatas sebelum eksperimen utama.
+  \item \textit{Instrumen}: reliabilitas pre--post test rendah.\\\textit{Mitigasi}: \textit{pilot study}, analisis butir, dan perhitungan reliabilitas.
+\end{itemize}
+
+\section{Rencana Jadwal}
+\begin{table}[h]
+  \centering
+  \caption{Jadwal kegiatan tingkat tinggi}
+  \begin{tabular}{lccccccc}
+    \toprule
+    Kegiatan & Jan & Feb & Mar & Apr & Mei & Jun & Jul \\
+    \midrule
+    Studi literatur & X & X &  &  &  &  &  \\
+    Desain sistem &  & X & X &  &  &  &  \\
+    Implementasi IC &  &  & X & X &  &  &  \\
+    Pembuatan konten &  &  &  & X & X &  &  \\
+    Eksperimen &  &  &  &  & X & X &  \\
+    Analisis &  &  &  &  &  & X &  \\
+    Penulisan &  &  &  &  &  &  & X \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Matriks Kriteria Keberhasilan}
+\begin{table}[h]
+  \centering
+  \caption{Matriks indikator dan target keberhasilan}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    Indikator & Target & Instrumen \\
+    \midrule
+    Skor post-test & \mbox{\(\geq\)} 15\% di atas pre-test & Pre--post test \\
+    Akurasi interaksi & \mbox{\(\geq\)} 85\% & Log gim, observasi \\
+    Keterlibatan & \mbox{\(\geq\)} 25\% di atas baseline & Durasi/penyelesaian misi \\
+    UX/Kelayakan & Skor pakar \mbox{\(\geq\)} 4/5 & Kuesioner ahli \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Penutup Bab}
+Bab ini memaparkan latar belakang, rumusan masalah, tujuan, manfaat, batasan, kebaruan, definisi operasional, indikator, target, serta jadwal. Dengan kerangka ini, pengembangan \NamaGame diarahkan pada peningkatan pembelajaran visual kontekstual yang terukur dan dapat direplikasi.

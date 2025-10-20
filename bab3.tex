@@ -1,0 +1,123 @@
+\chapter{Metodologi Penelitian}
+\section{Desain Penelitian}
+Penelitian ini menggunakan pendekatan \textit{Research and Development} (R\&D) yang berorientasi pada pengembangan produk pendidikan berupa gim \NamaGame. Tahapan utama meliputi: (1) \textbf{Analisis Kebutuhan}: studi literatur, analisis konteks materi sejarah, dan identifikasi kebutuhan pengguna/guru; (2) \textbf{Desain}: perancangan konseptual gim, alur interaksi, integrasi modul \textit{image classification}, dan rancangan aset visual; (3) \textbf{Implementasi}: pengembangan prototipe menggunakan Unreal Engine 5, integrasi model klasifikasi (mis. EfficientNetV2/ViT), serta pembuatan konten naratif dan evaluatif; (4) \textbf{Pengujian dan Evaluasi}: uji fungsional, uji akurasi IC pada dataset objek sejarah, uji coba pengguna terbatas (UX, keterlibatan, pemahaman), dan perbaikan iteratif \citep{UPI_Pedoman_2024}.
+
+Sebagai alternatif, desain dapat dirujuk pada \textit{Design Research Methodology} (DRM) untuk menekankan siklus iteratif pemecahan masalah dan validasi solusi dalam konteks pendidikan \citep{DRM_Referensi_2020}.
+
+\section{Klarifikasi Penelitian}
+\textbf{Variabel Bebas (X):} Penggunaan gim edukasi \NamaGame berbasis \textit{image classification} (integrasi IC, kualitas visual UE5, mekanik interaksi).\\
+\textbf{Variabel Terikat (Y):} Peningkatan pembelajaran visual kontekstual siswa pada materi sejarah.\\
+\textbf{Indikator X:} (i) Akurasi klasifikasi objek sejarah; (ii) Kualitas visualisasi kontekstual; (iii) Kelayakan UX (kemudahan, keterlibatan).\\
+\textbf{Indikator Y:} (i) Peningkatan hasil belajar (pre-post test); (ii) Peningkatan motivasi/keterlibatan; (iii) Kemampuan mengaitkan objek dengan konteks peristiwa.
+
+\section{Metode Pengumpulan Data}
+\begin{itemize}
+  \item \textbf{Observasi}: Mengamati interaksi siswa dengan gim (alur, waktu, hambatan, pola eksplorasi).
+  \item \textbf{Wawancara}: Semi-terstruktur dengan guru/pakar untuk menilai relevansi dan kesesuaian konten.
+  \item \textbf{Kuesioner Validasi Ahli}: Menilai aspek konten historis, visualisasi, dan kesesuaian pedagogis.
+  \item \textbf{Dokumentasi}: Mengumpulkan artefak penggunaan (log, tangkapan layar, hasil kuis).
+\end{itemize}
+
+\section{Instrumen Penelitian}
+\begin{table}[h]
+  \centering
+  \caption{Instrumen Penelitian}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{@{}l l l l@{}}
+    \toprule
+    Instrumen & Tujuan & Indikator & Skala \\
+    \midrule
+    Lembar Observasi & Memantau interaksi & Waktu, hambatan, keterlibatan & Checklist/Skor 1--5 \\
+    Kuesioner Ahli & Validasi konten/visual & Akurasi, relevansi, pedagogi & Likert 1--5 \\
+    Pre-Post Test & Mengukur hasil belajar & Skor pengetahuan sejarah & Skor 0--100 \\
+    Wawancara & Umpan balik & Persepsi, saran perbaikan & Semi-terstruktur \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Teknik Analisis Data}
+\textbf{Kuantitatif Deskriptif:} Analisis skor pre-post test, statistik deskriptif (mean, median, SD), dan perbandingan sederhana untuk melihat perubahan hasil belajar. \textbf{Kualitatif:} Analisis tematik terhadap observasi dan wawancara untuk mengidentifikasi pola keterlibatan, kesesuaian konten, dan aspek UX yang perlu ditingkatkan \citep{EdTech_Indonesia_2022}.
+
+\section{Diagram Alur Penelitian}
+\begin{figure}[h]
+  \centering
+  \fbox{\parbox{0.9\textwidth}{\centering Placeholder Diagram Alur Penelitian (Analisis \textrightarrow{} Desain \textrightarrow{} Implementasi \textrightarrow{} Pengujian)\\\small{Gambar akan ditambahkan oleh pengguna}}}
+  \caption{Alur Penelitian R\&D untuk Pengembangan \NamaGame}
+\end{figure}
+
+\section{Arsitektur Sistem}
+Arsitektur sistem terdiri dari modul-modul berikut: (i) \textbf{Antarmuka Gim} (UE5, \textit{UI}, \textit{HUD}); (ii) \textbf{Modul Kamera/Input} untuk akuisisi citra; (iii) \textbf{Pipeline IC} (preproses, inferensi model, pemetaan label); (iv) \textbf{Manajer Konten} yang memicu narasi/infografik/kuis; (v) \textbf{Telemetri} untuk merekam metrik latihan dan interaksi. Integrasi antarmuka dilakukan menggunakan \textit{Blueprints} dan/atau plugin yang memanggil pustaka inferensi.
+
+\begin{figure}[h]
+  \centering
+  \fbox{\parbox{0.9\textwidth}{\centering Placeholder Arsitektur Sistem (UI -- Kamera -- IC -- Konten -- Telemetri)\\\small{Gambar akan ditambahkan oleh pengguna}}}
+  \caption{Arsitektur Sistem Gim \NamaGame}
+\end{figure}
+
+\section{Rancangan Dataset}
+Dataset berisi kelas artefak/objek sejarah yang dikurasi bersama guru/ahli. Sumber data: museum/arsip digital dan foto lingkungan belajar. Prosedur anotasi menandai label kelas dan kualitas citra. \textit{Split} data: 70\% latih, 15\% validasi, 15\% uji. Augmentasi ringan (rotasi, skala, \textit{color-jitter}) diterapkan untuk meningkatkan generalisasi.
+
+\section{Proses Pelatihan Model}
+Model awal menggunakan EfficientNetV2 (baseline) dan pembandingan dengan ViT. \textbf{Konfigurasi umum}: \textit{batch size} 32, \textit{learning rate} awal 1e-3 dengan penurunan bertahap, \textit{optimizer} AdamW, \textit{early stopping} berdasarkan akurasi validasi. \textbf{Output}: bobot model dan grafik metrik pelatihan.
+
+\begin{table}[h]
+  \centering
+  \caption{Contoh Hyperparameter Pelatihan}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{@{}l l l l@{}}
+    \toprule
+    Parameter & Nilai & Catatan & Sumber \\
+    \midrule
+    Batch size & 32 & Disesuaikan dengan memori GPU & \citep{EfficientNetV2_2021} \\
+    Learning rate & 1e-3 & Penurunan bertahap (scheduler) & \citep{ViT_2020} \\
+    Optimizer & AdamW & Regulerisasi bobot lebih stabil & \citep{AIinEdu_2023} \\
+    Epoch & 25--50 & \textit{early stopping} jika konvergen & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Integrasi Model ke Gim}
+Model yang dilatih diekspor (mis. ONNX) lalu dipanggil di UE5. Alur integrasi: (1) ambil citra dari kamera; (2) lakukan preproses; (3) panggil inferensi; (4) petakan label ke konten; (5) berikan \textit{feedback} melalui UI dan \textit{HUD}. Performa dijaga melalui pengaturan kualitas grafis, \textit{caching} hasil label, serta eksekusi inferensi asinkron agar \textit{frame rate} stabil \citep{UE5_Nanite_2022,UE5_Lumen_2023}.
+
+\section{Rancangan Eksperimen}
+Desain uji coba terbatas dengan dua kelompok: eksperimen (menggunakan \NamaGame) dan kontrol (media biasa). Prosedur: pre-test, sesi bermain/latihan, post-test, dan kuis tertunda untuk retensi. Sampel awal 20--30 peserta. Data yang dikumpulkan mencakup skor, durasi bermain, tingkat penyelesaian misi, dan akurasi interaksi.
+
+\section{Teknik Analisis Lanjutan}
+Analisis kuantitatif dapat mencakup uji t berpasangan untuk melihat perbedaan pre--post pada kelompok eksperimen, serta uji t independen untuk membandingkan eksperimen vs kontrol. Efek belajar dilaporkan dengan ukuran efek (Cohen's d) dan interval kepercayaan. Analisis kualitatif tematik dilengkapi kutipan representatif dari observasi/wawancara.
+
+\section{Validitas dan Reliabilitas}
+Validitas isi dijamin melalui penilaian ahli sejarah/pendidikan. Reliabilitas instrumen diestimasi menggunakan Cronbach's alpha pada kuesioner, sedangkan konsistensi butir pada tes dievaluasi melalui analisis butir. \textit{Pilot study} dilakukan untuk menyempurnakan instrumen sebelum eksperimen utama.
+
+\section{Etika Penelitian}
+Persetujuan partisipan (\textit{informed consent}), anonimisasi data, dan kepatuhan terhadap kebijakan sekolah/instansi diterapkan. Pengambilan gambar mengikuti pedoman privasi; konten sejarah disajikan secara sensitif dan akurat \citep{Ethics_Data_2021}.
+
+\section{Kebutuhan Sistem dan Perangkat}
+\begin{itemize}
+  \item \textbf{Perangkat Keras}: PC dengan GPU kelas menengah, kamera terpasang/eksternal.
+  \item \textbf{Perangkat Lunak}: Unreal Engine 5, pustaka inferensi (mis. ONNX Runtime), perangkat pelatihan model (Python, PyTorch/TensorFlow).
+  \item \textbf{Konten}: aset visual, narasi, infografik, dan bank soal kuis tematik.
+\end{itemize}
+
+\section{Jadwal Teknis Implementasi}
+\begin{table}[h]
+  \centering
+  \caption{Jadwal Teknis}
+  \begin{tabular}{@{}l c c c c c c@{}}
+    \toprule
+    Kegiatan & Jan & Feb & Mar & Apr & Mei & Jun \\
+    \midrule
+    Setup lingkungan & X &  &  &  &  &  \\
+    Desain arsitektur & X & X &  &  &  &  \\
+    Pelatihan model &  & X & X &  &  &  \\
+    Integrasi ke UE5 &  &  & X & X &  &  \\
+    Eksperimen &  &  &  & X & X &  \\
+    Analisis/penulisan &  &  &  &  & X & X \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Manajemen Risiko Teknis}
+Risiko utama dan strategi mitigasi yang direncanakan: (i) \textbf{Latensi inferensi} pada perangkat menengah \textrightarrow{} optimasi model (quantization/pruning) dan eksekusi asinkron; (ii) \textbf{Ketidakstabilan \textit{frame rate}} saat integrasi IC \textrightarrow{} penurunan kualitas grafis selektif, \textit{caching} label, dan pembatasan frekuensi inferensi; (iii) \textbf{Bias dataset} \textrightarrow{} kurasi ulang kelas, augmentasi seimbang, serta validasi silang; (iv) \textbf{Keterbatasan perangkat} di sekolah \textrightarrow{} opsi \textit{edge} dan \textit{offline} dengan model ringan.
+
+\section{Penutup Bab}
+Bab 3 merincikan metodologi, arsitektur sistem, rancangan dataset, proses pelatihan, integrasi ke gim, rancangan eksperimen, analisis, hingga jadwal teknis. Strategi mitigasi risiko disiapkan untuk menjaga kelayakan teknis dan kualitas pengalaman belajar. Dengan landasan ini, pengembangan \NamaGame diarahkan untuk mencapai tujuan penelitian dan kriteria keberhasilan yang telah ditetapkan.

@@ -1,0 +1,133 @@
+% Draft Seminar Proposal - Andhika Septian Prayoga
+\documentclass[12pt,a4paper]{report}
+
+% Packages sesuai kebutuhan
+\usepackage[a4paper,margin=3cm]{geometry}
+\usepackage{newtxtext} % Times-like text font (serupa Times New Roman)
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage[indonesian]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=authoryear,natbib=true,sorting=nyt,doi=true,isbn=false,url=true,giveninits=true,date=year,maxbibnames=20]{biblatex}
+\addbibresource{references.bib}
+\DeclareLanguageMapping{indonesian}{english}
+% Format DOI & URL sesuai contoh
+\DeclareFieldFormat{doi}{\href{https://doi.org/#1}{https://doi.org/#1}}
+\DeclareFieldFormat{url}{\url{#1}}
+% Tampilkan DOI jika ada; jika tidak ada, tampilkan URL, tanpa label
+\renewbibmacro*{doi+eprint+url}{%
+  \iftoggle{bbx:doi}{\printfield{doi}}{}%
+  \iffieldundef{doi}{%
+    \iffieldundef{eprint}{\iftoggle{bbx:url}{\printfield{url}}{}}{\usebibmacro{eprint}}%
+  }{}%
+}
+% Penyesuaian tampilan bibliografi agar menyerupai APA
+\DeclareDelimFormat{finalnamedelim}{\addspace\&\space}
+\DeclareFieldFormat[article]{journaltitle}{\mkbibemph{#1}}
+\DeclareFieldFormat[article]{volume}{\mkbibemph{#1}}
+% Paksa judul artikel sentence case agar seragam
+% \DeclareFieldFormat[article]{title}{\sentencecase{#1}}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+% Konfigurasi dokumen
+\setlength{\parindent}{1.27cm}
+\onehalfspacing
+\graphicspath{{Image/}}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\titleformat{\chapter}{\bfseries\Large}{BAB \thechapter}{1em}{}
+\titleformat{\section}{\bfseries\large}{\thesection}{1em}{}
+\titleformat{\subsection}{\bfseries}{\thesubsection}{1em}{}
+\hypersetup{
+  pdftitle={Draft Seminar Proposal Andhika Septian Prayoga},
+  pdfauthor={Andhika Septian Prayoga},
+  colorlinks=true,
+  allcolors=blue
+}
+
+% Informasi dokumen
+\newcommand{\Judul}{Pengembangan Gim Edukasi Sejarah Berbasis Image Classification Menggunakan Unreal Engine 5 untuk Meningkatkan Pembelajaran Visual Kontekstual}
+\newcommand{\Nama}{Andhika Septian Prayoga}
+\newcommand{\NIM}{2205717}
+\newcommand{\Prodi}{Rekayasa Perangkat Lunak}
+\newcommand{\Kampus}{UPI di Cibiru}
+\newcommand{\Universitas}{Universitas Pendidikan Indonesia}
+\newcommand{\Tahun}{2025}
+\newcommand{\NamaGame}{EUNOIA}
+\newcommand{\ArtiGame}{EUNOIA berarti 'pikiran yang indah' dalam bahasa Yunani, mencerminkan tujuan game untuk menumbuhkan pemahaman indah tentang sejarah melalui visualisasi kontekstual.}
+
+\begin{document}
+
+% Halaman Sampul
+\begin{titlepage}
+  \thispagestyle{empty}
+  % Kode surat di kanan atas dalam kotak
+  \begin{flushright}
+    \fbox{\small 94/S/RPL-KCBR/PK.03.08/16/JANUARI/\Tahun}
+  \end{flushright}
+  \vspace*{0.5cm}
+  \begin{center}
+    {\bfseries\Large \MakeUppercase{\Judul}\par}
+    \vspace{0.8cm}
+    {\bfseries\large SKRIPSI\par}
+    \vspace{0.8cm}
+    {\normalsize Diajukan untuk memenuhi sebagian syarat untuk memperoleh gelar Sarjana\\
+    Komputer pada Program Studi Rekayasa Perangkat Lunak\par}
+    \vspace{1.2cm}
+    \includegraphics[width=5cm]{Logo-UPI.png}\par
+    \vspace{1.2cm}
+    {\normalsize Oleh}\par
+    \vspace{0.3cm}
+    {\normalsize \Nama\\\NIM\par}
+    \vfill
+    {\bfseries \MakeUppercase{Program Studi \Prodi}\par}
+    {\bfseries \MakeUppercase{Kampus \Kampus}\par}
+    {\bfseries \MakeUppercase{\Universitas}\par}
+    {\bfseries \Tahun}
+  \end{center}
+\end{titlepage}
+
+% Pernyataan Keaslian (sesuai contoh/pedoman UPI)
+\clearpage
+\thispagestyle{empty}
+\begin{center}
+{\bfseries\large PERNYATAAN KEASLIAN SKRIPSI DAN BEBAS PLAGIARISME}\par
+\end{center}
+\vspace{0.5cm}
+Saya yang bertanda tangan di bawah ini, \textbf{\Nama} (NIM \NIM), mahasiswa Program Studi \Prodi, \Kampus, \Universitas, menyatakan bahwa naskah skripsi/proposal ini adalah karya asli saya. Semua sumber yang digunakan telah dicantumkan dengan benar sesuai gaya sitasi APA dan pedoman penulisan UPI. Apabila di kemudian hari ditemukan plagiarisme atau pelanggaran akademik, saya bersedia menerima sanksi sesuai ketentuan yang berlaku.\\
+\vspace{1cm}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+Cibiru, .................................. \\[1.5cm]
+\textbf{\Nama} \\
+NIM: \NIM \\
+\end{tabular}
+\end{flushright}
+
+% Daftar Isi
+\clearpage
+\tableofcontents
+\clearpage
+
+% Memasukkan Bab
+\input{bab1.tex}
+\input{bab2.tex}
+\input{bab3.tex}
+
+% Daftar Pustaka (APA 7, satu spasi, hanging indent 1.27 cm)
+\clearpage
+\begingroup
+\setstretch{1.0}
+\setlength{\bibhang}{1.27cm}
+\setlength{\bibitemsep}{0pt}
+\begin{center}
+\textbf{DAFTAR PUSTAKA}
+\end{center}
+\nocite{*}
+\printbibliography[heading=none]
+\endgroup
+
+\end{document}
