@@ -1,0 +1,43 @@
+% !TEX program = xelatex
+\documentclass[tikz]{standalone}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usetikzlibrary{positioning,shapes,arrows.meta,calc,fit}
+
+\tikzset{
+  module/.style={draw, rounded corners, thick, align=center, minimum width=4.2cm, minimum height=1.5cm},
+  bigmodule/.style={draw, rounded corners, thick, align=center, minimum width=5.0cm, minimum height=1.9cm},
+  arrow/.style={-Latex, thick},
+  note/.style={font=\small}
+}
+
+\begin{document}
+\begin{tikzpicture}
+  % Title note
+  \node[note, anchor=west] at (-5.4,2.4) {\bfseries Diagram Alur Penelitian (R\&D) — Proyek EUNOIA};
+
+  % Flow modules
+  \node[bigmodule] (need) {Analisis Kebutuhan\\\small Studi literatur, konteks materi, kebutuhan pengguna};
+  \node[bigmodule, right=1.0cm of need] (design) {Desain\\\small Rancangan gim, alur interaksi, integrasi IC};
+  \node[bigmodule, right=1.0cm of design] (impl) {Implementasi\\\small Prototipe UE5, integrasi model, konten};
+  \node[bigmodule, right=1.0cm of impl] (eval) {Pengujian \& Evaluasi\\\small Uji fungsional, akurasi IC, uji pengguna};
+  \node[module, below=1.0cm of design] (iterate) {Iterasi \& Penyempurnaan};
+  \node[module, below=1.0cm of eval] (output) {Artefak \& Hasil Penelitian};
+
+  % Arrows (forward)
+  \draw[arrow] (need) -- (design);
+  \draw[arrow] (design) -- (impl);
+  \draw[arrow] (impl) -- (eval);
+  \draw[arrow] (eval.south) -- (output.north);
+
+  % Feedback arrows
+  \draw[arrow] (eval.west) to[out=180,in=0] ($(impl.north)+(0,0.0)$);
+  \draw[arrow] (eval.south west) |- (iterate.east);
+  \draw[arrow] (iterate.west) |- (design.south);
+
+  % Context labels
+  \node[note, anchor=west] at ($(need.south west)+(-0.2,-1.0)$) {Input: \emph{GBL/CTL}, kurikulum sejarah, kebutuhan kelas};
+  \node[note, anchor=east] at ($(output.south east)+(0.2,-0.8)$) {Output: Prototipe end-to-end, metrik, rekomendasi perbaikan};
+
+\end{tikzpicture}
+\end{document}

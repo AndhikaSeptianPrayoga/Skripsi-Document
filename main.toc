@@ -1,54 +1,60 @@
 \babel@toc {indonesian}{}\relax 
-\contentsline {chapter}{\numberline {1}Pendahuluan}{4}{chapter.1}%
-\contentsline {section}{\numberline {1.1}Latar Belakang}{4}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Rumusan Masalah}{5}{section.1.2}%
-\contentsline {section}{\numberline {1.3}Tujuan Penelitian}{5}{section.1.3}%
-\contentsline {section}{\numberline {1.4}Manfaat Penelitian}{6}{section.1.4}%
-\contentsline {section}{\numberline {1.5}Batasan Masalah}{6}{section.1.5}%
-\contentsline {section}{\numberline {1.6}Sistematika Penulisan}{6}{section.1.6}%
-\contentsline {section}{\numberline {1.7}Kebaruan dan Kontribusi}{7}{section.1.7}%
-\contentsline {section}{\numberline {1.8}Definisi Operasional}{7}{section.1.8}%
-\contentsline {section}{\numberline {1.9}Ruang Lingkup Tambahan}{8}{section.1.9}%
-\contentsline {section}{\numberline {1.10}Pertanyaan Penelitian dan Indikator}{8}{section.1.10}%
-\contentsline {section}{\numberline {1.11}Target dan Kriteria Keberhasilan}{8}{section.1.11}%
-\contentsline {section}{\numberline {1.12}Risiko dan Mitigasi}{9}{section.1.12}%
-\contentsline {section}{\numberline {1.13}Rencana Jadwal}{9}{section.1.13}%
-\contentsline {section}{\numberline {1.14}Matriks Kriteria Keberhasilan}{9}{section.1.14}%
-\contentsline {section}{\numberline {1.15}Penutup Bab}{9}{section.1.15}%
-\contentsline {chapter}{\numberline {2}Tinjauan Pustaka}{11}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Peta Literatur}{11}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Penelitian Terdahulu}{11}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Kajian Teori}{11}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Game dan Game Edukasi}{11}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}Unreal Engine 5}{12}{subsection.2.3.2}%
-\contentsline {subsection}{\numberline {2.3.3}Image Classification}{12}{subsection.2.3.3}%
-\contentsline {subsection}{\numberline {2.3.4}Pembelajaran Visual Kontekstual}{12}{subsection.2.3.4}%
-\contentsline {subsection}{\numberline {2.3.5}HCI dan UX untuk GBL}{12}{subsection.2.3.5}%
-\contentsline {subsection}{\numberline {2.3.6}Model IC: CNN vs ViT}{12}{subsection.2.3.6}%
-\contentsline {subsection}{\numberline {2.3.7}Dataset dan Augmentasi}{13}{subsection.2.3.7}%
-\contentsline {subsection}{\numberline {2.3.8}Evaluasi dan Metrik}{13}{subsection.2.3.8}%
-\contentsline {subsection}{\numberline {2.3.9}Integrasi Model ke UE5}{13}{subsection.2.3.9}%
-\contentsline {subsection}{\numberline {2.3.10}Etika dan Bias Data}{13}{subsection.2.3.10}%
-\contentsline {section}{\numberline {2.4}Pipeline Teknis}{13}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Kerangka Berpikir}{14}{section.2.5}%
-\contentsline {section}{\numberline {2.6}Keterbatasan dan Celah Riset}{14}{section.2.6}%
-\contentsline {section}{\numberline {2.7}Ringkasan Bab}{14}{section.2.7}%
-\contentsline {chapter}{\numberline {3}Metodologi Penelitian}{17}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Desain Penelitian}{17}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Klarifikasi Penelitian}{17}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Metode Pengumpulan Data}{17}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Instrumen Penelitian}{18}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Teknik Analisis Data}{18}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Diagram Alur Penelitian}{18}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Arsitektur Sistem}{19}{section.3.7}%
-\contentsline {section}{\numberline {3.8}Rancangan Dataset}{19}{section.3.8}%
-\contentsline {section}{\numberline {3.9}Proses Pelatihan Model}{19}{section.3.9}%
-\contentsline {section}{\numberline {3.10}Integrasi Model ke Gim}{19}{section.3.10}%
-\contentsline {section}{\numberline {3.11}Rancangan Eksperimen}{20}{section.3.11}%
-\contentsline {section}{\numberline {3.12}Teknik Analisis Lanjutan}{20}{section.3.12}%
-\contentsline {section}{\numberline {3.13}Validitas dan Reliabilitas}{20}{section.3.13}%
-\contentsline {section}{\numberline {3.14}Etika Penelitian}{20}{section.3.14}%
-\contentsline {section}{\numberline {3.15}Kebutuhan Sistem dan Perangkat}{20}{section.3.15}%
-\contentsline {section}{\numberline {3.16}Jadwal Teknis Implementasi}{21}{section.3.16}%
-\contentsline {section}{\numberline {3.17}Manajemen Risiko Teknis}{21}{section.3.17}%
-\contentsline {section}{\numberline {3.18}Penutup Bab}{21}{section.3.18}%
+\contentsline {chapter}{ABSTRAK}{iv}{section*.1}%
+\contentsline {chapter}{ABSTRACT}{v}{section*.2}%
+\contentsline {chapter}{Daftar Gambar}{viii}{section*.4}%
+\contentsline {chapter}{Daftar Tabel}{ix}{section*.5}%
+\contentsline {chapter}{\numberline {I}Pendahuluan}{1}{chapter.1}%
+\contentsline {section}{\numberline {I.1}Latar Belakang}{1}{section.1.1}%
+\contentsline {section}{\numberline {I.2}Rumusan Masalah}{2}{section.1.2}%
+\contentsline {section}{\numberline {I.3}Tujuan Penelitian}{2}{section.1.3}%
+\contentsline {section}{\numberline {I.4}Manfaat Penelitian}{3}{section.1.4}%
+\contentsline {section}{\numberline {I.5}Batasan Masalah}{3}{section.1.5}%
+\contentsline {section}{\numberline {I.6}Sistematika Penulisan}{3}{section.1.6}%
+\contentsline {section}{\numberline {I.7}Ruang Lingkup Tambahan}{4}{section.1.7}%
+\contentsline {section}{\numberline {I.8}Pertanyaan Penelitian dan Indikator}{4}{section.1.8}%
+\contentsline {section}{\numberline {I.9}Target dan Kriteria Keberhasilan}{4}{section.1.9}%
+\contentsline {section}{\numberline {I.10}Risiko dan Mitigasi}{5}{section.1.10}%
+\contentsline {section}{\numberline {I.11}Rencana Jadwal}{5}{section.1.11}%
+\contentsline {section}{\numberline {I.12}Matriks Kriteria Keberhasilan}{5}{section.1.12}%
+\contentsline {section}{\numberline {I.13}Penutup Bab}{5}{section.1.13}%
+\contentsline {chapter}{\numberline {II}Tinjauan Pustaka}{6}{chapter.2}%
+\contentsline {section}{\numberline {II.1}Peta Literatur}{6}{section.2.1}%
+\contentsline {section}{\numberline {II.2}Penelitian Terdahulu}{8}{section.2.2}%
+\contentsline {section}{\numberline {II.3}Kajian Teori}{11}{section.2.3}%
+\contentsline {subsection}{\numberline {II.3.1}Game dan Game Edukasi}{11}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {II.3.2}Unreal Engine 5}{12}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {II.3.3}Image Classification}{14}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {II.3.4}ONNX untuk Integrasi Model}{15}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {II.3.5}Pembelajaran Visualisasi Kontekstual}{16}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {II.3.6}HCI dan UX untuk GBL}{17}{subsection.2.3.6}%
+\contentsline {subsection}{\numberline {II.3.7}Model IC: CNN vs ViT}{17}{subsection.2.3.7}%
+\contentsline {subsection}{\numberline {II.3.8}Dataset dan Augmentasi}{17}{subsection.2.3.8}%
+\contentsline {subsection}{\numberline {II.3.9}Evaluasi dan Metrik}{18}{subsection.2.3.9}%
+\contentsline {subsection}{\numberline {II.3.10}Etika dan Bias Data}{18}{subsection.2.3.10}%
+\contentsline {subsection}{\numberline {II.3.11}Pipeline Teknis}{18}{subsection.2.3.11}%
+\contentsline {subsection}{\numberline {II.3.12}Game Eunoia}{19}{subsection.2.3.12}%
+\contentsline {section}{\numberline {II.4}Kerangka Berpikir}{24}{section.2.4}%
+\contentsline {section}{\numberline {II.5}Ringkasan Bab}{24}{section.2.5}%
+\contentsline {chapter}{\numberline {III}Metodologi Penelitian}{26}{chapter.3}%
+\contentsline {section}{\numberline {III.1}Desain Penelitian}{26}{section.3.1}%
+\contentsline {subsubsection}{\numberline {III.1.0.1}Klarifikasi Penelitian (DRM)}{27}{subsubsection.3.1.0.1}%
+\contentsline {subsubsection}{\numberline {III.1.0.2}Studi Deskriptif I}{27}{subsubsection.3.1.0.2}%
+\contentsline {subsubsection}{\numberline {III.1.0.3}Studi Preskriptif}{27}{subsubsection.3.1.0.3}%
+\contentsline {subsubsection}{\numberline {III.1.0.4}Studi Deskriptif II}{27}{subsubsection.3.1.0.4}%
+\contentsline {section}{\numberline {III.2}Metode Pengumpulan Data}{27}{section.3.2}%
+\contentsline {section}{\numberline {III.3}Instrumen Penelitian}{28}{section.3.3}%
+\contentsline {section}{\numberline {III.4}Teknik Analisis Data}{29}{section.3.4}%
+\contentsline {section}{\numberline {III.5}Diagram Alur Penelitian}{29}{section.3.5}%
+\contentsline {section}{\numberline {III.6}Arsitektur Sistem}{29}{section.3.6}%
+\contentsline {section}{\numberline {III.7}Rancangan Dataset}{31}{section.3.7}%
+\contentsline {section}{\numberline {III.8}Proses Pelatihan Model}{31}{section.3.8}%
+\contentsline {section}{\numberline {III.9}Integrasi Model ke Gim}{31}{section.3.9}%
+\contentsline {section}{\numberline {III.10}Rancangan Eksperimen}{31}{section.3.10}%
+\contentsline {section}{\numberline {III.11}Teknik Analisis Lanjutan}{32}{section.3.11}%
+\contentsline {section}{\numberline {III.12}Validitas dan Reliabilitas}{32}{section.3.12}%
+\contentsline {section}{\numberline {III.13}Etika Penelitian}{32}{section.3.13}%
+\contentsline {section}{\numberline {III.14}Kebutuhan Sistem dan Perangkat}{32}{section.3.14}%
+\contentsline {section}{\numberline {III.15}Jadwal Teknis Implementasi}{32}{section.3.15}%
+\contentsline {section}{\numberline {III.16}Manajemen Risiko Teknis}{33}{section.3.16}%
+\contentsline {section}{\numberline {III.17}Penutup Bab}{34}{section.3.17}%
+\contentsline {chapter}{Daftar Pustaka}{35}{section*.6}%

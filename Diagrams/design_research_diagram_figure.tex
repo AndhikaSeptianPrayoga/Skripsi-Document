@@ -1,0 +1,50 @@
+% TikZ figure only (no documentclass)
+\usetikzlibrary{positioning,shapes,arrows.meta,calc}
+\tikzset{
+  phase/.style={draw, rounded corners, thick, inner sep=8pt, minimum width=14.5cm, minimum height=4.5cm},
+  box/.style={draw, rounded corners, align=center, minimum width=3.9cm, minimum height=1.1cm},
+  arrow/.style={-Latex, thick}
+}
+\begin{tikzpicture}
+  \node[phase, label={[anchor=west]west:{\bfseries Klarifikasi Penelitian}}] (clarify) at (0,0) {};
+  \node[phase, below=1.0cm of clarify, label={[anchor=west]west:{\bfseries Studi Deskriptif I}}] (desc1) {};
+  \node[phase, below=1.0cm of desc1, label={[anchor=west]west:{\bfseries Studi Preskriptif}}] (presc) {};
+  \node[phase, below=1.0cm of presc, label={[anchor=west]west:{\bfseries Studi Deskriptif II}}] (desc2) {};
+
+  % Klarifikasi
+  \node[box] (idmasalah) at ($(clarify.center)+(-3.8cm,0.6cm)$) {Identifikasi Masalah};
+  \node[box] (lb_rumusan) at ($(clarify.center)+(-0.0cm,0.6cm)$) {Latar Belakang dan\\Rumusan Masalah};
+  \node[box] (tujuan_ruang) at ($(clarify.center)+(3.8cm,0.6cm)$) {Tujuan dan Ruang\\Lingkup Penelitian};
+  \draw[arrow] (idmasalah) -- (lb_rumusan);
+  \draw[arrow] (lb_rumusan) -- (tujuan_ruang);
+
+  % Deskriptif I
+  \node[box] (analisis_ic) at ($(desc1.center)+(-2.5cm,0.6cm)$) {Analisis Teknologi\\Image Classification};
+  \node[box] (studi_lit) at ($(desc1.center)+(2.5cm,0.6cm)$) {Studi Literatur};
+  \draw[arrow] (tujuan_ruang.south) -- ++(0,-0.4) -| (analisis_ic.north);
+  \draw[arrow] (tujuan_ruang.south) -- ++(0,-0.4) -| (studi_lit.north);
+
+  % Preskriptif
+  \node[box] (rancang_game) at ($(presc.center)+(-4.5cm,1.0cm)$) {Perancangan Gim};
+  \node[box] (develop_game) at ($(presc.center)+(-1.5cm,1.0cm)$) {Pengembangan Gim};
+  \node[box] (terapkan_ic) at ($(presc.center)+(1.5cm,1.0cm)$) {Penerapan Teknologi\\Image Classification};
+  \node[box] (impl_minigame) at ($(presc.center)+(4.5cm,1.0cm)$) {Implementasi Minigame\\Identifikasi Artefak};
+  \node[box] (uji) at ($(presc.center)+(0.0cm,-0.9cm)$) {Pelaksanaan Pengujian};
+  \draw[arrow] (analisis_ic.south) -- ++(0,-0.4) -| (rancang_game.north);
+  \draw[arrow] (studi_lit.south) -- ++(0,-0.4) -| (rancang_game.north);
+  \draw[arrow] (rancang_game) -- (develop_game);
+  \draw[arrow] (develop_game) -- (terapkan_ic);
+  \draw[arrow] (terapkan_ic) -- (impl_minigame);
+  \draw[arrow] (develop_game.south) -- (uji.north);
+  \draw[arrow] (impl_minigame.south) -- (uji.north);
+
+  % Deskriptif II
+  \node[box] (analisis_hasil) at ($(desc2.center)+(-3.8cm,0.6cm)$) {Analisis Hasil Pengujian};
+  \node[box] (hasil_penel) at ($(desc2.center)+(0.0cm,0.6cm)$) {Hasil Penelitian};
+  \node[box] (kesimpulan) at ($(desc2.center)+(3.8cm,0.6cm)$) {Kesimpulan};
+  \draw[arrow] (uji.south) -- ++(0,-0.4) |- (analisis_hasil.north);
+  \draw[arrow] (analisis_hasil) -- (hasil_penel);
+  \draw[arrow] (hasil_penel) -- (kesimpulan);
+
+  \node[align=center] at ($(desc2.south)+(0.0cm,-0.8cm)$) {\small Gambar DRM: Design Research Methodology untuk Proyek EUNOIA};
+\end{tikzpicture}

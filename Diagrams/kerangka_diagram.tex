@@ -1,0 +1,36 @@
+\documentclass[tikz]{standalone}
+\usetikzlibrary{arrows.meta,positioning}
+
+% Gaya sederhana agar kompilasi stabil
+\tikzset{
+  block/.style={rectangle, draw, rounded corners, align=center, minimum width=3.6cm, minimum height=1.1cm},
+  line/.style={-Latex, thick}
+}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.0cm]
+  % Pusat: tujuan
+  \node[block] (goal) {Tujuan Pembelajaran};
+
+  % Empat komponen di sekeliling
+  \node[block, above left=1.4cm and 2.4cm of goal] (gbl) {GBL};
+  \node[block, above right=1.4cm and 2.4cm of goal] (ue5) {UE5};
+  \node[block, below left=1.4cm and 2.4cm of goal] (ic) {IC};
+  \node[block, below right=1.4cm and 2.4cm of goal] (ctl) {CTL};
+
+  % Relasi ke tujuan
+  \draw[line] (gbl) -- (goal);
+  \draw[line] (ue5) -- (goal);
+  \draw[line] (ic) -- (goal);
+  \draw[line] (ctl) -- (goal);
+
+  % Relasi antar komponen
+  \draw[line] (ic) -- (ue5);
+  \draw[line] (ue5) -- (gbl);
+  \draw[line] (gbl) -- (ctl);
+
+  % Luaran pendidikan
+  \node[block, right=3.6cm of goal] (output) {Luaran Pendidikan};
+  \draw[line] (goal) -- (output);
+\end{tikzpicture}
+\end{document}

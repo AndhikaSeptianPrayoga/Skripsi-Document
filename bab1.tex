@@ -47,54 +47,19 @@ Penelitian ini dibatasi pada:
 \section{Sistematika Penulisan}
 Sistematika penulisan mengikuti pedoman UPI: BAB I Pendahuluan; BAB II Tinjauan Pustaka; BAB III Metodologi Penelitian; BAB IV Hasil dan Pembahasan (akan ditulis pada tahap berikutnya); BAB V Penutup (kesimpulan dan saran). \citep{UPI_Pedoman_2024}
 
-\section{Kebaruan dan Kontribusi}
-Penelitian ini menawarkan kebaruan pada integrasi \textit{Incremental Context} (IC) dengan pendekatan \textit{Game-Based Learning} (GBL) untuk penguatan pemahaman bahasa Arab berbasis visual kontekstual dalam gim edukasi berbasis \textit{real-time engine}. Kebaruan dan kontribusi utama adalah:
-\begin{itemize}
-  \item Menyusun mekanisme IC yang bertahap dan adaptif terhadap tingkat kesulitan, sehingga kosa kata dan struktur kalimat muncul sesuai konteks visual yang sedang dimainkan.
-  \item Merancang pipa teknis integrasi model klasifikasi gambar dengan \textit{Unreal Engine 5} (UE5) memanfaatkan \textit{Blueprints} serta aset \textit{Nanite} dan pencahayaan \textit{Lumen} \parencite{UE5_Nanite_2022,UE5_Lumen_2023} untuk memastikan performa dan kualitas visual tetap tinggi.
-  \item Menyediakan desain evaluasi belajar yang memadukan metrik performa gim (skor, waktu selesaian, akurasi interaksi) dengan metrik pendidikan (pre--post test, keterlibatan, dan retensi konsep) sehingga dampak GBL terhadap pembelajaran dapat diukur secara kuantitatif.
-  \item Menghasilkan rekomendasi desain gim edukasi berbasis konteks yang dapat direplikasi pada mata pelajaran lain berbasis visual.
-\end{itemize}
-
-\section{Definisi Operasional}
-Untuk memastikan konsistensi istilah, penelitian ini menggunakan definisi operasional berikut:
-\begin{itemize}
-  \item \textbf{Visual kontekstual}: representasi 3D/2D yang memuat objek, latar, dan aksi yang relevan dengan kosa kata/kalimat target.
-  \item \textbf{Incremental Context (IC)}: strategi pemaparan informasi secara bertahap yang disesuaikan dengan progres pemain dan kompleksitas konteks visual.
-  \item \textbf{Game-Based Learning (GBL)}: proses belajar melalui interaksi dengan mekanik dan misi gim yang dirancang untuk mencapai tujuan pembelajaran.
-  \item \textbf{Retensi konsep}: kemampuan pemain mempertahankan pemahaman kosa kata dan struktur kalimat yang dipelajari dalam kurun waktu tertentu.
-  \item \textbf{Keterlibatan (engagement)}: tingkat keterlibatan yang tercermin dari durasi bermain, frekuensi interaksi, dan penyelesaian misi.
-  \item \textbf{Akurasi interaksi}: persentase aksi pemain yang sesuai instruksi linguistik/kontekstual yang disajikan oleh sistem.
-  \item \textbf{Pre--post test}: instrumen pengukuran sebelum dan sesudah intervensi GBL untuk menilai peningkatan kemampuan.
-\end{itemize}
+Rincian isi per bab adalah sebagai berikut. Bab I Pendahuluan memuat latar belakang, rumusan masalah, tujuan, manfaat, batasan, kebaruan dan kontribusi, definisi operasional, indikator dan target, risiko dan mitigasi, serta rencana jadwal tingkat tinggi. Bab II Tinjauan Pustaka menyajikan peta literatur, ringkasan penelitian terdahulu, kajian teori (GBL, UE5, \emph{image classification}, HCI/UX, dataset dan augmentasi, evaluasi dan metrik, etika dan bias), konteks \emph{Asset Environment} (Fab, aset existing, modeling UE5), pipeline teknis, dan kerangka berpikir. Bab III Metodologi Penelitian memaparkan desain penelitian (R\&D/DRM), klarifikasi variabel dan indikator, metode pengumpulan dan instrumen, teknik analisis, arsitektur sistem, rancangan dataset dan pelatihan model, integrasi model ke gim, rancangan eksperimen, validitas dan reliabilitas, etika penelitian, kebutuhan sistem, jadwal teknis implementasi, serta manajemen risiko teknis. Bab IV Hasil dan Pembahasan meliputi implementasi prototipe \NamaGame, hasil pengujian fungsional dan akurasi IC, temuan eksperimen pengguna, analisis dampak pembelajaran visual kontekstual, dan diskusi. Bab V Penutup merangkum kesimpulan utama, keterbatasan, rekomendasi, dan arah pengembangan lanjut.
 
 \section{Ruang Lingkup Tambahan}
 Fokus pada kosa kata tematik (benda kelas, aktivitas harian, arah/posisi) tingkat pemula--menengah. Tata bahasa lanjutan (morfologi kompleks) tidak dibahas mendalam; produksi lisan dievaluasi terbatas. Perangkat uji adalah PC dengan GPU menengah; \textit{mobile} menjadi arah kerja lanjut.
 
 \section{Pertanyaan Penelitian dan Indikator}
-\begin{enumerate}
-  \item Bagaimana integrasi IC dalam GBL pada UE5 memengaruhi pemahaman kosa kata?\\
-  \textit{Indikator}: kenaikan skor post-test dan akurasi interaksi misi kontekstual.
-  \item Sejauh mana kualitas visual kontekstual meningkatkan keterlibatan dan retensi konsep?\\
-  \textit{Indikator}: durasi bermain, tingkat penyelesaian misi, dan hasil kuis tertunda.
-  \item Bagaimana pengaturan tingkat kesulitan adaptif berdampak pada performa dan pengalaman belajar?\\
-  \textit{Indikator}: perubahan akurasi/tingkat kegagalan per level dan umpan balik kualitatif.
-\end{enumerate}
+Pertanyaan pertama menelaah bagaimana integrasi IC dalam GBL pada UE5 memengaruhi pemahaman kosa kata. Indikator yang digunakan adalah kenaikan skor post-test dan akurasi interaksi misi kontekstual. Pertanyaan kedua menilai sejauh mana kualitas visual kontekstual meningkatkan keterlibatan dan retensi konsep, dengan indikator berupa durasi bermain, tingkat penyelesaian misi, dan hasil kuis tertunda. Pertanyaan ketiga mengkaji dampak pengaturan tingkat kesulitan adaptif pada performa dan pengalaman belajar; indikator yang diamati mencakup perubahan akurasi atau tingkat kegagalan per level serta umpan balik kualitatif.
 
 \section{Target dan Kriteria Keberhasilan}
-\begin{enumerate}
-  \item Peningkatan skor post-test minimal 15\% dibanding pre-test pada kelompok eksperimen.
-  \item Akurasi interaksi rata-rata \geq{} 85\% pada misi kontekstual tingkat menengah.
-  \item Keterlibatan meningkat (durasi bermain rata-rata \geq{} 25\% dibanding baseline tugas non-gim).
-  \item Dokumentasi arsitektur dan pipa integrasi yang dapat direplikasi.
-\end{enumerate}
+Target keberhasilan meliputi peningkatan skor post-test minimal 15\% dibanding pre-test pada kelompok eksperimen; akurasi interaksi rata-rata \(\geq{} 85\%\) pada misi kontekstual tingkat menengah; peningkatan keterlibatan berupa durasi bermain rata-rata \(\geq{} 25\%\) dibanding baseline tugas non-gim; serta tersusunnya dokumentasi arsitektur dan pipa integrasi yang dapat direplikasi.
 
 \section{Risiko dan Mitigasi}
-\begin{itemize}
-  \item \textit{Performa}: beban GPU tinggi menurunkan \textit{frame rate}.\\\textit{Mitigasi}: optimasi aset (LOD, Nanite), \textit{culling}, dan pengaturan kualitas dinamis.
-  \item \textit{Konten}: konteks visual kurang tepat dengan materi.\\\textit{Mitigasi}: validasi materi oleh ahli dan uji coba terbatas sebelum eksperimen utama.
-  \item \textit{Instrumen}: reliabilitas pre--post test rendah.\\\textit{Mitigasi}: \textit{pilot study}, analisis butir, dan perhitungan reliabilitas.
-\end{itemize}
+Risiko utama mencakup aspek performa (beban GPU tinggi menurunkan \textit{frame rate}), konten (konteks visual kurang tepat dengan materi), dan instrumen (reliabilitas pre--post test rendah). Mitigasi dilakukan melalui optimasi aset (LOD, Nanite), \textit{culling}, dan pengaturan kualitas dinamis; validasi materi oleh ahli disertai uji coba terbatas sebelum eksperimen utama; serta \textit{pilot study}, analisis butir, dan perhitungan reliabilitas.
 
 \section{Rencana Jadwal}
 \begin{table}[h]

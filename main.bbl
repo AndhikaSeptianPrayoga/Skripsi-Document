@@ -19,6 +19,232 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global/global}
+    \entry{Alotaibi_2024_GBL_ECE}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07e8192f4acde33e11c2700483b4f167}{%
+           family={Alotaibi},
+           familyi={A\bibinitperiod},
+           given={Manar\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{fullhash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{fullhashraw}{07e8192f4acde33e11c2700483b4f167}
+      \strng{bibnamehash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{authorbibnamehash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{authornamehash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{authorfullhash}{07e8192f4acde33e11c2700483b4f167}
+      \strng{authorfullhashraw}{07e8192f4acde33e11c2700483b4f167}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{title}{Game-based learning in early childhood education: a systematic review and meta-analysis}
+      \field{volume}{15}
+      \field{year}{2024}
+      \field{pages}{1307881}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2024.1307881
+      \endverb
+    \endentry
+    \entry{GBL_Meta_2021}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8a23ed79d83b5d6a9c6316ed46f961f1}{%
+           family={Barz},
+           familyi={B\bibinitperiod},
+           given={Nathalie},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f33ac92948903947244941c61866f8b9}{%
+           family={Benick},
+           familyi={B\bibinitperiod},
+           given={Manuela},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71987347a677e110fe4d43bbd1c8bdbe}{%
+           family={Dörrenbächer-Ulrich},
+           familyi={D\bibinithyphendelim U\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7a38dfbacdd2f433443ec9732dbd47b}{%
+           family={Perels},
+           familyi={P\bibinitperiod},
+           given={Franziska},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{abb2104b1ac16d0937f2e8f6854343ec}
+      \strng{fullhash}{68a7f386194b4439aa78ccf7ef651344}
+      \strng{fullhashraw}{68a7f386194b4439aa78ccf7ef651344}
+      \strng{bibnamehash}{68a7f386194b4439aa78ccf7ef651344}
+      \strng{authorbibnamehash}{68a7f386194b4439aa78ccf7ef651344}
+      \strng{authornamehash}{abb2104b1ac16d0937f2e8f6854343ec}
+      \strng{authorfullhash}{68a7f386194b4439aa78ccf7ef651344}
+      \strng{authorfullhashraw}{68a7f386194b4439aa78ccf7ef651344}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Educational Research}
+      \field{number}{2}
+      \field{title}{The Effect of Digital Game-Based Learning Interventions on Cognitive, Metacognitive, and Affective-Motivational Learning Outcomes in School: A Meta-Analysis}
+      \field{volume}{94}
+      \field{year}{2024}
+      \field{pages}{193\bibrangedash 227}
+      \range{pages}{35}
+      \verb{doi}
+      \verb 10.3102/00346543231167795
+      \endverb
+    \endentry
+    \entry{DRM_Referensi_2020}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=861d0429e0f26bd3d90f47c55d1b2c39}{%
+           family={Blessing},
+           familyi={B\bibinitperiod},
+           given={Lucienne\bibnamedelimb T.\bibnamedelimi M.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5d508518a35c7d540748740a84b813c}{%
+           family={Chakrabarti},
+           familyi={C\bibinitperiod},
+           given={Amaresh},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{fullhash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{fullhashraw}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{bibnamehash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{authorbibnamehash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{authornamehash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{authorfullhash}{616af8955e55b43ef83aeb2bb00b3f72}
+      \strng{authorfullhashraw}{616af8955e55b43ef83aeb2bb00b3f72}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{DRM, a Design Research Methodology}
+      \field{year}{2009}
+      \verb{doi}
+      \verb 10.1007/978-1-84882-587-1
+      \endverb
+    \endentry
+    \entry{Brooke_1996_SUS}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=813064283275c281401d7a7483420c67}{%
+           family={Brooke},
+           familyi={B\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=452809b686e37be035877e8ddc20d470}{%
+           family={Jordan},
+           familyi={J\bibinitperiod},
+           given={P.\bibnamedelimi W.},
+           giveni={P\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=ac86fe4c53a0b662f004a5b8ffb38bdb}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=cf3840ba5ef95736de9b6f0da0e65c32}{%
+           family={McClelland},
+           familyi={M\bibinitperiod},
+           given={I.\bibnamedelimi L.},
+           giveni={I\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=f2223f64b37dd140488e741fb265a185}{%
+           family={Weerdmeester},
+           familyi={W\bibinitperiod},
+           given={B.\bibnamedelimi A.},
+           giveni={B\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{813064283275c281401d7a7483420c67}
+      \strng{fullhash}{813064283275c281401d7a7483420c67}
+      \strng{fullhashraw}{813064283275c281401d7a7483420c67}
+      \strng{bibnamehash}{813064283275c281401d7a7483420c67}
+      \strng{authorbibnamehash}{813064283275c281401d7a7483420c67}
+      \strng{authornamehash}{813064283275c281401d7a7483420c67}
+      \strng{authorfullhash}{813064283275c281401d7a7483420c67}
+      \strng{authorfullhashraw}{813064283275c281401d7a7483420c67}
+      \strng{editorbibnamehash}{e59562452ea97e8e2b43210ef48f4114}
+      \strng{editornamehash}{305814c267030b47870a3020917344e9}
+      \strng{editorfullhash}{e59562452ea97e8e2b43210ef48f4114}
+      \strng{editorfullhashraw}{e59562452ea97e8e2b43210ef48f4114}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Usability Evaluation in Industry}
+      \field{title}{SUS: A 'Quick and Dirty' Usability Scale}
+      \field{year}{1996}
+      \field{pages}{189\bibrangedash 194}
+      \range{pages}{6}
+    \endentry
+    \entry{EdTech_Indonesia_2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=72a4101df8f630d560e73916bda5ca5e}{%
+           family={Dewanda},
+           familyi={D\bibinitperiod},
+           given={Fadia},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa612c16c7a6fed75a0f7e5cbc7a09c2}{%
+           family={Suroso},
+           familyi={S\bibinitperiod},
+           given={Arif\bibnamedelima Imam},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a59a5bf60501b566520676131280c46}{%
+           family={Hasanah},
+           familyi={H\bibinitperiod},
+           given={Nur},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{fullhash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{fullhashraw}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{bibnamehash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{authorbibnamehash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{authornamehash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{authorfullhash}{a4a71826db2c334cad0e8151fde81d59}
+      \strng{authorfullhashraw}{a4a71826db2c334cad0e8151fde81d59}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Development}
+      \field{title}{Students’ adoption of educational technology platforms for nonformal education in Indonesia}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1177/02666669241312161
+      \endverb
+    \endentry
     \entry{ViT_2020}{article}{}{}
       \true{moreauthor}
       \true{morelabelname}
@@ -70,6 +296,103 @@
       \endverb
       \verb{url}
       \verb https://arxiv.org/abs/2010.11929
+      \endverb
+    \endentry
+    \entry{Facchino_2025_SeriousGames_PsychEdu}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=2f834ddb459ac4833448908b98f0e231}{%
+           family={Facchino},
+           familyi={F\bibinitperiod},
+           given={Antonio\bibnamedelima Pio},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9e76a828a7c40237054af62a9b4b501f}{%
+           family={Marchetti},
+           familyi={M\bibinitperiod},
+           given={Daniela},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec7922e734a6d3a0db7a5b0271f6a1f2}{%
+           family={Colasanti},
+           familyi={C\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a579fbce44cf99b53d6d1b31bf25f750}{%
+           family={Fontanesi},
+           familyi={F\bibinitperiod},
+           given={Lilybeth},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c1a126b56d29c33c1c38a004e5090ad2}{%
+           family={Verrocchio},
+           familyi={V\bibinitperiod},
+           given={Maria\bibnamedelima Cristina},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0e76c17ab69aa8f3c1dd383eed0c2aba}
+      \strng{fullhash}{2c3e69f83d3b03b846093d58f81dc162}
+      \strng{fullhashraw}{2c3e69f83d3b03b846093d58f81dc162}
+      \strng{bibnamehash}{2c3e69f83d3b03b846093d58f81dc162}
+      \strng{authorbibnamehash}{2c3e69f83d3b03b846093d58f81dc162}
+      \strng{authornamehash}{0e76c17ab69aa8f3c1dd383eed0c2aba}
+      \strng{authorfullhash}{2c3e69f83d3b03b846093d58f81dc162}
+      \strng{authorfullhashraw}{2c3e69f83d3b03b846093d58f81dc162}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Education}
+      \field{title}{The use of serious games for psychological education and training: a systematic review}
+      \field{volume}{10}
+      \field{year}{2025}
+      \field{pages}{1511729}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3389/feduc.2025.1511729
+      \endverb
+    \endentry
+    \entry{VisualLearning_2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d48fdc76241c24447cfdba9bec2978f8}{%
+           family={Gabowitsch},
+           familyi={G\bibinitperiod},
+           given={Mischa},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d674c49e3a4a1817d432f8b8078b17c2}{%
+           family={Topolska},
+           familyi={T\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{fullhash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{fullhashraw}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{bibnamehash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{authorbibnamehash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{authornamehash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{authorfullhash}{6b9281c7b01d716b8a82b4d43c00d711}
+      \strng{authorfullhashraw}{6b9281c7b01d716b8a82b4d43c00d711}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Educational Media, Memory, and Society}
+      \field{number}{1}
+      \field{title}{Visual Literacy in History Education: Textbooks and Beyond}
+      \field{volume}{15}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 19}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.3167/jemms.2023.150101
       \endverb
     \endentry
     \entry{UE5_Nanite_2022}{misc}{}{}
@@ -140,7 +463,7 @@
       \verb https://docs.unrealengine.com/5.0/en-US/lumen-global-illumination-and-reflections-in-unreal-engine-5/
       \endverb
     \endentry
-    \entry{UE5_Tech_2024}{misc}{}{}
+    \entry{UE5_ChaosPhysics_2025}{misc}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
            family={Games},
@@ -160,19 +483,508 @@
       \field{extraname}{3}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{note}{Unreal Engine Documentation}
-      \field{title}{Unreal Engine 5.3 Features Overview}
-      \field{year}{2024}
-      \true{nocite}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Chaos Physics in Unreal Engine}
+      \field{year}{2025}
       \verb{urlraw}
-      \verb https://docs.unrealengine.com/
+      \verb https://docs.unrealengine.com/5.3/en-US/chaos-physics-in-unreal-engine/
       \endverb
       \verb{url}
-      \verb https://docs.unrealengine.com/
+      \verb https://docs.unrealengine.com/5.3/en-US/chaos-physics-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{Fab_LimitedTimeFree_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{4}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Rotating free assets on Fab marketplace}
+      \field{title}{Fab Limited-Time Free Collection}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.fab.com/limited-time-free
+      \endverb
+      \verb{url}
+      \verb https://www.fab.com/limited-time-free
+      \endverb
+    \endentry
+    \entry{Epic_Megascans_Update_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{5}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Epic Developer Community announcement on Megascans entitlements on Fab}
+      \field{title}{Megascans update, March 2025}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://forums.unrealengine.com/t/megascans-update-march-2025/2419561
+      \endverb
+      \verb{url}
+      \verb https://forums.unrealengine.com/t/megascans-update-march-2025/2419561
+      \endverb
+    \endentry
+    \entry{UE5_MovieRenderQueue_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{6}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Movie Render Queue}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/movie-render-queue-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/movie-render-queue-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{UE5_Niagara_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{7}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Niagara VFX in Unreal Engine}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/niagara-vfx-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/niagara-vfx-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{UE5_PathTracer_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{8}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{6}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Path Tracer}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/path-tracer-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/path-tracer-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{UE5_PCG_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{9}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Procedural Content Generation Framework (PCG)}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/procedural-content-generation-pcg-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/procedural-content-generation-pcg-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{Fab_UnrealEngine_Channel_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{10}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Fab marketplace channel for Unreal Engine assets}
+      \field{title}{Unreal Engine | Fab Channel}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.fab.com/channels/unreal-engine
+      \endverb
+      \verb{url}
+      \verb https://www.fab.com/channels/unreal-engine
+      \endverb
+    \endentry
+    \entry{UE5_VirtualProduction_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{11}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{Virtual Production in Unreal Engine}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/virtual-production-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/virtual-production-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{UE5_WorldPartition_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=458bc88bbe8feb870616791eae79a483}{%
+           family={Games},
+           familyi={G\bibinitperiod},
+           given={Epic},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{fullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \strng{bibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorbibnamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authornamehash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhash}{458bc88bbe8feb870616791eae79a483}
+      \strng{authorfullhashraw}{458bc88bbe8feb870616791eae79a483}
+      \field{extraname}{12}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradate}{10}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Unreal Engine 5.3 Documentation}
+      \field{title}{World Partition in Unreal Engine}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://docs.unrealengine.com/5.3/en-US/world-partition-in-unreal-engine/
+      \endverb
+      \verb{url}
+      \verb https://docs.unrealengine.com/5.3/en-US/world-partition-in-unreal-engine/
+      \endverb
+    \endentry
+    \entry{Gee_2005_Literacy_Games}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=934a7b4202e551863647e9eecc2b19bb}{%
+           family={Gee},
+           familyi={G\bibinitperiod},
+           given={James\bibnamedelima Paul},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Palgrave Macmillan}%
+      }
+      \strng{namehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{fullhash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{fullhashraw}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{bibnamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorbibnamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authornamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorfullhash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorfullhashraw}{934a7b4202e551863647e9eecc2b19bb}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Second}
+      \field{isbn}{978-1-4039-8453-1}
+      \field{note}{Revised and Updated Edition}
+      \field{title}{What Video Games Have to Teach Us About Learning and Literacy}
+      \field{year}{2007}
+    \endentry
+    \entry{Ethics_Data_2021}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c6c8462943ce731e13f94c5b5afa9d47}{%
+           family={Hakimi},
+           familyi={H\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d7e97bbb2d5d90dbc6a34d0b5564ae0}{%
+           family={Eynon},
+           familyi={E\bibinitperiod},
+           given={Rebecca},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af9f7b18d773df89e794a257fbd48a03}{%
+           family={Murphy},
+           familyi={M\bibinitperiod},
+           given={Victoria\bibnamedelima A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{fullhash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{fullhashraw}{d76645380cace56168eb3ac5edf4974c}
+      \strng{bibnamehash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{authorbibnamehash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{authornamehash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{authorfullhash}{d76645380cace56168eb3ac5edf4974c}
+      \strng{authorfullhashraw}{d76645380cace56168eb3ac5edf4974c}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Educational Research}
+      \field{number}{5}
+      \field{title}{The Ethics of Using Digital Trace Data in Education: A Thematic Literature Review}
+      \field{volume}{91}
+      \field{year}{2021}
+      \field{pages}{671\bibrangedash 717}
+      \range{pages}{47}
+      \verb{doi}
+      \verb 10.3102/0034654321998075
+      \endverb
+    \endentry
+    \entry{Hunicke_2004_MDA}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5eeee8f66d452006be5b86b51aed051d}{%
+           family={Hunicke},
+           familyi={H\bibinitperiod},
+           given={Robin},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=992dc5b90a2b657dc809457a03a5e723}{%
+           family={LeBlanc},
+           familyi={L\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1d8a43dfdd0afc35a7b19ffb5fabcccd}{%
+           family={Zubek},
+           familyi={Z\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{fullhash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{fullhashraw}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{bibnamehash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{authorbibnamehash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{authornamehash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{authorfullhash}{8227749b4562a0c12a6a824e13041e1f}
+      \strng{authorfullhashraw}{8227749b4562a0c12a6a824e13041e1f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the AAAI Workshop on Challenges in Game AI}
+      \field{title}{MDA: A Formal Approach to Game Design and Game Research}
+      \field{year}{2004}
+    \endentry
+    \entry{IJsselsteijn_2013_GEQ}{report}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f078c9ba0c83c1e5f4f37c6bcacbdbae}{%
+           family={IJsselsteijn},
+           familyi={I\bibinitperiod},
+           given={Wijnand\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f9f912fc06cb218907ac24d19521bd69}{%
+           family={Kort},
+           familyi={K\bibinitperiod},
+           given={Yvonne\bibnamedelimb A.\bibnamedelimi W.},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=5cefa5eae400ff16742893d0dd8fbc6c}{%
+           family={Poels},
+           familyi={P\bibinitperiod},
+           given={Karolien},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Technische Universiteit Eindhoven}%
+      }
+      \list{location}{1}{%
+        {Eindhoven}%
+      }
+      \strng{namehash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{fullhash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{fullhashraw}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{bibnamehash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{authorbibnamehash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{authornamehash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{authorfullhash}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \strng{authorfullhashraw}{7022f8ab50cd09de4e67d0d47dde1ad6}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Game Experience Questionnaire}
+      \field{type}{techreport}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://pure.tue.nl/ws/portalfiles/portal/21669843/GEQ_English_13_3.pdf
+      \endverb
+      \verb{url}
+      \verb https://pure.tue.nl/ws/portalfiles/portal/21669843/GEQ_English_13_3.pdf
       \endverb
     \endentry
     \entry{UPI_Pedoman_2024}{misc}{}{}
@@ -202,1387 +1014,919 @@
       \field{title}{Pedoman Penulisan Karya Ilmiah UPI 2024}
       \field{year}{2024}
     \endentry
-    \entry{GBL_Meta_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=73187fb07215bcd6d64822d8872935cc}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={A.},
-           giveni={A\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=329e9cc3d0bbd7a8dfad05d3ed99a1fb}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={B.},
-           giveni={B\bibinitperiod},
-           givenun=1}}%
+    \entry{MTAP_CH_VR_2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=bf02a81fa290124da2787c36a02ac9eb}{%
+           family={Izaguirre},
+           familyi={I\bibinitperiod},
+           given={{and others}},
+           giveni={a\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{fullhash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{fullhashraw}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{bibnamehash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{authorbibnamehash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{authornamehash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{authorfullhash}{eadf820bb486afd9c78911f5cb8f20e1}
-      \strng{authorfullhashraw}{eadf820bb486afd9c78911f5cb8f20e1}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
+      \strng{namehash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{fullhash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{fullhashraw}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{bibnamehash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{authorbibnamehash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{authornamehash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{authorfullhash}{bf02a81fa290124da2787c36a02ac9eb}
+      \strng{authorfullhashraw}{bf02a81fa290124da2787c36a02ac9eb}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Educational Technology}
-      \field{note}{Ganti dengan artikel Scopus/IEEE/Scholar}
-      \field{title}{Meta-analysis of Game-Based Learning Outcomes (2019--2021)}
-      \field{year}{2021}
+      \field{journaltitle}{Multimedia Tools and Applications}
+      \field{title}{A systematic review of virtual 3D reconstructions of Cultural Heritage in immersive Virtual Reality}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s11042-024-18700-3
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s11042-024-18700-3
+      \endverb
     \endentry
-    \entry{IC_Overview_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=62971561f113e84ea7f319a826ac033c}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={AA.},
-           giveni={A\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=1b8617d7bfbe1143b2aea65fa82c1769}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={BB.},
-           giveni={B\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{fullhash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{fullhashraw}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{bibnamehash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{authorbibnamehash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{authornamehash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{authorfullhash}{90c36f8d3b66292633c811f706fe4daa}
-      \strng{authorfullhashraw}{90c36f8d3b66292633c811f706fe4daa}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{ACM Computing Surveys}
-      \field{title}{Deep Learning for Image Classification: 2021 Survey}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Assessment_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=039f1a686e376577d4964cfded969dce}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={AAA.},
-           giveni={A\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=5c60e733cd08cef56cb27956715b2f33}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={BBB.},
-           giveni={B\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{fullhash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{fullhashraw}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{bibnamehash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{authorbibnamehash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{authornamehash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{authorfullhash}{a8e083d0d735580bfe59bcc4966bb36f}
-      \strng{authorfullhashraw}{a8e083d0d735580bfe59bcc4966bb36f}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Assessment in Education}
-      \field{title}{Assessing Learning Outcomes in GBL}
-      \field{year}{2023}
-      \true{nocite}
-    \endentry
-    \entry{VisualLearning_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=03ee6ab2c3d3236d35c320ae6e1795d9}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={C.},
-           giveni={C\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=bdb4c78e15a6a2125166ea379b8a759f}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={D.},
-           giveni={D\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{fullhash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{fullhashraw}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{bibnamehash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{authorbibnamehash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{authornamehash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{authorfullhash}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \strng{authorfullhashraw}{ed1c461bc10a8b5c009e9b2330427b7d}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Educational Review}
-      \field{note}{Ganti dengan artikel terpercaya}
-      \field{title}{Visual Learning and Contextualization in History Education}
-      \field{year}{2022}
-    \endentry
-    \entry{IC_Overview_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=d399cfe66d83c3d61d61b3c73964e1a6}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={CC.},
-           giveni={C\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=a8b8c9a158208ee9232b94680aed5da6}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={DD.},
-           giveni={D\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{fullhash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{fullhashraw}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{bibnamehash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{authorbibnamehash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{authornamehash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{authorfullhash}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \strng{authorfullhashraw}{e556b01cda78f1ce5a6fc8d28b9fcd88}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{IEEE Access}
-      \field{title}{Image Classification Trends 2022}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Dataset_Heritage_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=a85789ebbbdbc54d8dcb3589399ffae3}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={CCC.},
-           giveni={C\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=7629b685b68b15272438bf7907ebaa3d}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={DDD.},
-           giveni={D\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{fullhash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{fullhashraw}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{bibnamehash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{authorbibnamehash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{authornamehash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{authorfullhash}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \strng{authorfullhashraw}{f56166bdfe961a61b8c06f17f04a8b6d}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Digital Heritage}
-      \field{title}{Cultural Heritage Image Datasets: A 2020 Overview}
-      \field{year}{2020}
-      \true{nocite}
-    \endentry
-    \entry{AIinEdu_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=2f18d2fe515eaaeefcb444a107f76fa3}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={E.},
-           giveni={E\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=7f7f11fbb83a4c41c047702200d2faf7}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={F.},
-           giveni={F\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{fullhash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{fullhashraw}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{bibnamehash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{authorbibnamehash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{authornamehash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{authorfullhash}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \strng{authorfullhashraw}{fe0d72444e6424c16d5e26f82b6b4f46}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Computers \& Education}
-      \field{note}{Ganti dengan artikel terpercaya}
-      \field{title}{Applications of Computer Vision for Educational Media}
-      \field{year}{2023}
-    \endentry
-    \entry{EffNet_Apps_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=733ed220aae1b622a1b86db0a75383bd}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={EE.},
-           giveni={E\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=e9e399e53c908e8427c753a141e00235}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={FF.},
-           giveni={F\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{fullhash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{fullhashraw}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{bibnamehash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{authorbibnamehash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{authornamehash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{authorfullhash}{1df769d9edc6efa9e60e589fc43af2fe}
-      \strng{authorfullhashraw}{1df769d9edc6efa9e60e589fc43af2fe}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Cultural Heritage}
-      \field{title}{EfficientNetV2 Applications in Cultural Heritage}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Dataset_Heritage_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=26058a47e4cf53766876dcb4dd0c52b9}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={EEE.},
-           giveni={E\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=c72da6ca2fb33cb3bd04256d96e1bb20}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={FFF.},
-           giveni={F\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{fullhash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{fullhashraw}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{bibnamehash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{authorbibnamehash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{authornamehash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{authorfullhash}{6f1dc2fc1c5bf07284b442cf92828850}
-      \strng{authorfullhashraw}{6f1dc2fc1c5bf07284b442cf92828850}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Heritage Science}
-      \field{title}{Building Datasets for Artifact Classification}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{CTL_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=6425ff6408d94eb5e57ae50085ae6756}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={G.},
-           giveni={G\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=39f92dd138ede072528f1b760683d5ac}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={H.},
-           giveni={H\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{375c97d933d00ec46473602ce750240c}
-      \strng{fullhash}{375c97d933d00ec46473602ce750240c}
-      \strng{fullhashraw}{375c97d933d00ec46473602ce750240c}
-      \strng{bibnamehash}{375c97d933d00ec46473602ce750240c}
-      \strng{authorbibnamehash}{375c97d933d00ec46473602ce750240c}
-      \strng{authornamehash}{375c97d933d00ec46473602ce750240c}
-      \strng{authorfullhash}{375c97d933d00ec46473602ce750240c}
-      \strng{authorfullhashraw}{375c97d933d00ec46473602ce750240c}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Teaching and Learning Journal}
-      \field{note}{Ganti dengan artikel terpercaya}
-      \field{title}{Contextual Teaching and Learning: A Contemporary Perspective}
-      \field{year}{2020}
-    \endentry
-    \entry{ViT_Apps_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=5db488e4245ffe74b6104eac7128342c}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={GG.},
-           giveni={G\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=f151a47cc0c4f54571f445675c6fa2f2}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={HH.},
-           giveni={H\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{fullhash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{fullhashraw}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{bibnamehash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{authorbibnamehash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{authornamehash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{authorfullhash}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \strng{authorfullhashraw}{50261ef3e27d3ae9b6c4fe31acb5944a}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{IEEE Transactions on Learning Technologies}
-      \field{title}{Vision Transformers for Educational Image Tasks}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Model_Eval_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=7a31bd567cd83ea85e0405ed1137d2e2}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={GGG.},
-           giveni={G\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=b95f7f4aad7a96bae27e958e4f311e62}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={HHH.},
-           giveni={H\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{fullhash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{fullhashraw}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{bibnamehash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{authorbibnamehash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{authornamehash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{authorfullhash}{884767205cba6a94cc435e62e9ee53fe}
-      \strng{authorfullhashraw}{884767205cba6a94cc435e62e9ee53fe}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{IEEE Transactions on Learning Technologies}
-      \field{title}{Evaluating Classification Models in Education}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{EdTech_Indonesia_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=15db7a9825572914d098e80c7c61ad07}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={I.},
-           giveni={I\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=1e1b5264576dfc76d8c41dc93f455730}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={J.},
-           giveni={J\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{fullhash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{fullhashraw}{045a88310e0584a9303483537cfbb8cf}
-      \strng{bibnamehash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{authorbibnamehash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{authornamehash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{authorfullhash}{045a88310e0584a9303483537cfbb8cf}
-      \strng{authorfullhashraw}{045a88310e0584a9303483537cfbb8cf}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Indonesian Journal of Educational Technology}
-      \field{note}{Ganti dengan artikel terpercaya}
-      \field{title}{Educational Technology Adoption in Indonesia: Opportunities and Challenges}
-      \field{year}{2022}
-    \endentry
-    \entry{ViT_Apps_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=fe6080c64c7e151ec01dc37aa5ae7ef3}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={II.},
-           giveni={I\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=0b6aed3eed5f723484451d2a74bbd01e}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={JJ.},
-           giveni={J\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{fullhash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{fullhashraw}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{bibnamehash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{authorbibnamehash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{authornamehash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{authorfullhash}{3ef2cf85e67f735a28e120b2ad346744}
-      \strng{authorfullhashraw}{3ef2cf85e67f735a28e120b2ad346744}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Pattern Analysis and Applications}
-      \field{title}{Benchmarking ViT and CNNs in Education}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Model_Eval_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=d328d4f5031de9be30465e51d8a60445}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={III.},
-           giveni={I\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=55e2b3e2c7f5330c5b4fe7fdcced9783}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={JJJ.},
-           giveni={J\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{fullhash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{fullhashraw}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{bibnamehash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{authorbibnamehash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{authornamehash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{authorfullhash}{f7c6b74af535ef7f4557f3d522abef18}
-      \strng{authorfullhashraw}{f7c6b74af535ef7f4557f3d522abef18}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Machine Learning Applications in Education}
-      \field{title}{Comparative Analysis: CNN vs ViT in Classrooms}
-      \field{year}{2023}
-      \true{nocite}
-    \endentry
-    \entry{GameEduIndonesia_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=6911d0d84d56ffbfb0c9eef1020f5129}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={K.},
+    \entry{Kiili_2005_Experiential_GBL}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4a1af2a72b4c2b64d8d0afc1b195505b}{%
+           family={Kiili},
+           familyi={K\bibinitperiod},
+           given={Kristian},
            giveni={K\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=d27be0bf3eec14afbca5c60e0cb6baaa}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={L.},
-           giveni={L\bibinitperiod},
-           givenun=1}}%
+           givenun=0}}%
       }
-      \strng{namehash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{fullhash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{fullhashraw}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{bibnamehash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{authorbibnamehash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{authornamehash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{authorfullhash}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \strng{authorfullhashraw}{56cbc8daa810906e8b3dc02bb0bbc98e}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{fullhash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{fullhashraw}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{bibnamehash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{authorbibnamehash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{authornamehash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{authorfullhash}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \strng{authorfullhashraw}{4a1af2a72b4c2b64d8d0afc1b195505b}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{International Journal of Game-Based Learning}
-      \field{note}{Ganti dengan artikel terpercaya}
-      \field{title}{Game-Based Learning in Indonesian Classrooms: A Mixed-Methods Study}
-      \field{year}{2023}
+      \field{journaltitle}{The Internet and Higher Education}
+      \field{number}{1}
+      \field{title}{Digital Game-Based Learning: Towards an Experiential Gaming Model}
+      \field{volume}{8}
+      \field{year}{2005}
+      \field{pages}{13\bibrangedash 24}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.iheduc.2004.12.001
+      \endverb
     \endentry
-    \entry{UE5_Edu_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=c8886391a9e8fc898387e72498a78f97}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={KK.},
-           giveni={K\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=200a90b1b724f70bf78b1b6228208738}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={LL.},
-           giveni={L\bibinitperiod},
-           givenun=1}}%
+    \entry{Laugwitz_2008_UEQ}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f475b785777add18d68f5a68f511c96a}{%
+           family={Laugwitz},
+           familyi={L\bibinitperiod},
+           given={Bettina},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=154faed09eb48eac927d33d66111ec04}{%
+           family={Held},
+           familyi={H\bibinitperiod},
+           given={Theo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=131c7fe2089d9229c28f4e7a09b3a096}{%
+           family={Schrepp},
+           familyi={S\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{fullhash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{fullhashraw}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{bibnamehash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{authorbibnamehash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{authornamehash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{authorfullhash}{d21dcf9f2f55221d852322c8b179dc4c}
-      \strng{authorfullhashraw}{d21dcf9f2f55221d852322c8b179dc4c}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \name{editor}{1}{}{%
+        {{hash=3f4842b3f24d20f809775dbf780810ab}{%
+           family={Holzinger},
+           familyi={H\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin, Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{0fc133a4d58ac90454061630761ab126}
+      \strng{fullhash}{0fc133a4d58ac90454061630761ab126}
+      \strng{fullhashraw}{0fc133a4d58ac90454061630761ab126}
+      \strng{bibnamehash}{0fc133a4d58ac90454061630761ab126}
+      \strng{authorbibnamehash}{0fc133a4d58ac90454061630761ab126}
+      \strng{authornamehash}{0fc133a4d58ac90454061630761ab126}
+      \strng{authorfullhash}{0fc133a4d58ac90454061630761ab126}
+      \strng{authorfullhashraw}{0fc133a4d58ac90454061630761ab126}
+      \strng{editorbibnamehash}{3f4842b3f24d20f809775dbf780810ab}
+      \strng{editornamehash}{3f4842b3f24d20f809775dbf780810ab}
+      \strng{editorfullhash}{3f4842b3f24d20f809775dbf780810ab}
+      \strng{editorfullhashraw}{3f4842b3f24d20f809775dbf780810ab}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Simulation \& Gaming}
-      \field{title}{Using Unreal Engine 5 for Educational Simulations}
-      \field{year}{2022}
-      \true{nocite}
+      \field{booktitle}{HCI and Usability for Education and Work}
+      \field{series}{Lecture Notes in Computer Science}
+      \field{title}{Construction and Evaluation of a User Experience Questionnaire}
+      \field{volume}{5298}
+      \field{year}{2008}
+      \field{pages}{63\bibrangedash 76}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1007/978-3-540-89350-9_6
+      \endverb
     \endentry
-    \entry{Museum_AR_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=400cfc804d1bea0ddbdfd36d6f9f4a17}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={KKK.},
-           giveni={K\bibinitperiod},
+    \entry{Lee_2024_SeriousGames_Nursing}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=a7931c7dceceb37a517c9fd6df713ab0}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Minjae},
+           giveni={M\bibinitperiod},
            givenun=1}}%
-        {{un=1,uniquepart=given,hash=2c167e58498110fd7e0c80d61ec463b6}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={LLL.},
-           giveni={L\bibinitperiod},
-           givenun=1}}%
+        {{un=0,uniquepart=base,hash=3e364b77440c34e10f710f13cd9c078e}{%
+           family={Shin},
+           familyi={S\bibinitperiod},
+           given={Sujin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=adee5c3379fe98c471cafda7c993b72e}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Miji},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c583e465deb8c0291d464d74af87591d}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={Eunmin},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{fullhash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{fullhashraw}{4e2dc993369fd729b420d372efcc524f}
-      \strng{bibnamehash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{authorbibnamehash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{authornamehash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{authorfullhash}{4e2dc993369fd729b420d372efcc524f}
-      \strng{authorfullhashraw}{4e2dc993369fd729b420d372efcc524f}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{91f18a0921f0c4a1152557d788bb8ff3}
+      \strng{fullhash}{3698e28260bdc789b115a50855f9a24d}
+      \strng{fullhashraw}{3698e28260bdc789b115a50855f9a24d}
+      \strng{bibnamehash}{3698e28260bdc789b115a50855f9a24d}
+      \strng{authorbibnamehash}{3698e28260bdc789b115a50855f9a24d}
+      \strng{authornamehash}{91f18a0921f0c4a1152557d788bb8ff3}
+      \strng{authorfullhash}{3698e28260bdc789b115a50855f9a24d}
+      \strng{authorfullhashraw}{3698e28260bdc789b115a50855f9a24d}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Museum Education}
-      \field{title}{Augmented Reality and Image Recognition in Museums}
-      \field{year}{2020}
-      \true{nocite}
+      \field{journaltitle}{BMC Medical Education}
+      \field{title}{Educational outcomes of digital serious games in nursing education: a systematic review and meta-analysis of randomized controlled trials}
+      \field{volume}{24}
+      \field{year}{2024}
+      \field{pages}{1458}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1186/s12909-024-06464-1
+      \endverb
     \endentry
-    \entry{DRM_Referensi_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=13411201f150e0420f3b5e8984f77e60}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
+    \entry{Motivation_GBL_2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=82ca23be8565ee9a0783543397920645}{%
+           family={Leit0̆0e3o},
+           familyi={L\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e9d00b85721464ad6192b7c62b58d8f}{%
+           family={Maguire},
+           familyi={M\bibinitperiod},
            given={M.},
            giveni={M\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=82c099fe76f6ffe6fdb52a7184843ec8}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={N.},
-           giveni={N\bibinitperiod},
-           givenun=1}}%
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6dbbe5bf35532c05f0dfb1c0eb444e3}{%
+           family={Turner},
+           familyi={T\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=65199990f94853459a65c6fc512f65c3}{%
+           family={Guimar0̆0e3es},
+           familyi={G\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{fullhash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{fullhashraw}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{bibnamehash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{authorbibnamehash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{authornamehash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{authorfullhash}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \strng{authorfullhashraw}{fc1b4e4dd3ce6c25ba6bd95a37a11d52}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{72058d80bacdb4a7db216d4e6ab038eb}
+      \strng{fullhash}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \strng{fullhashraw}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \strng{bibnamehash}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \strng{authorbibnamehash}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \strng{authornamehash}{72058d80bacdb4a7db216d4e6ab038eb}
+      \strng{authorfullhash}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \strng{authorfullhashraw}{9c9844f93ee73f1b7d66fe8ed3d5ade5}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Design Studies}
-      \field{note}{Ganti jika menggunakan sumber DRM spesifik}
-      \field{title}{Design Research Methodology: Recent Discussions}
-      \field{year}{2020}
+      \field{journaltitle}{Education and Information Technologies}
+      \field{title}{A systematic evaluation of game elements effects on students' motivation}
+      \field{volume}{27}
+      \field{year}{2022}
+      \field{pages}{1081\bibrangedash 1103}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1007/s10639-021-10651-8
+      \endverb
     \endentry
-    \entry{CTL_Study_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=1debdfed4655e115b8a2352c4091cc4c}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={MM.},
-           giveni={M\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=174467b3d650ebba3809e635edb6b64d}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={NN.},
-           giveni={N\bibinitperiod},
-           givenun=1}}%
+    \entry{EfficientFormer_2022}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=3baa52303699c58710860ed1ed79c9bb}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yanyu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c6780bc4b014157b1ab82277ccde368}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Geng},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76c4a59fd2debac73f93c6ce2777083f}{%
+           family={Wen},
+           familyi={W\bibinitperiod},
+           given={Yang},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cbcf7fb2c2c3a239e338e0c3b818676}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Ju},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=86a24736f4ba6917e39f8b88bb920aa2}{%
+           family={Evangelidis},
+           familyi={E\bibinitperiod},
+           given={Georgios},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a578af1b4773bec82ac5d1de26494d9d}{%
+           family={Tulyakov},
+           familyi={T\bibinitperiod},
+           given={Sergey},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7405ddd05d82415227c6c3e2647674f}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yanzhi},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16004b9891c46b723e4db2af7b925b81}{%
+           family={Ren},
+           familyi={R\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{fullhash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{fullhashraw}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{bibnamehash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{authorbibnamehash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{authornamehash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{authorfullhash}{b4f4be7f18277d57224c8cd2307aeb39}
-      \strng{authorfullhashraw}{b4f4be7f18277d57224c8cd2307aeb39}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{7bbdfdd4a48b2db512ff1bb4dcc4c4d2}
+      \strng{fullhash}{5106a350623b75f0dca4c55aedfc5ff7}
+      \strng{fullhashraw}{5106a350623b75f0dca4c55aedfc5ff7}
+      \strng{bibnamehash}{5106a350623b75f0dca4c55aedfc5ff7}
+      \strng{authorbibnamehash}{5106a350623b75f0dca4c55aedfc5ff7}
+      \strng{authornamehash}{7bbdfdd4a48b2db512ff1bb4dcc4c4d2}
+      \strng{authorfullhash}{5106a350623b75f0dca4c55aedfc5ff7}
+      \strng{authorfullhashraw}{5106a350623b75f0dca4c55aedfc5ff7}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{EfficientFormer: Vision Transformers at MobileNet Speed}
+      \field{volume}{2206.01191}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.48550/arXiv.2206.01191
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2206.01191
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2206.01191
+      \endverb
+    \endentry
+    \entry{Fab_AncientEgypt_Pack_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0a27c673a71110705bcc05850d026e27}{%
+           family={Listing},
+           familyi={L\bibinitperiod},
+           given={Fab\bibnamedelima Marketplace},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhashraw}{0a27c673a71110705bcc05850d026e27}
+      \strng{bibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorbibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authornamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhashraw}{0a27c673a71110705bcc05850d026e27}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Teaching and Teacher Education}
-      \field{title}{Implementing CTL in Digital Learning}
-      \field{year}{2021}
-      \true{nocite}
+      \field{note}{Egyptian-themed environment pack; Nanite-enabled}
+      \field{title}{Ancient Egypt}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.fab.com/listings/29476934-f321-42f7-8015-c655a7e277d4
+      \endverb
+      \verb{url}
+      \verb https://www.fab.com/listings/29476934-f321-42f7-8015-c655a7e277d4
+      \endverb
     \endentry
-    \entry{Museum_AR_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=14cb54f0c5a61339102a4c100827868e}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={MMM.},
-           giveni={M\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=56294ec1dfc7e78564c01c587cf9401e}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={NNN.},
-           giveni={N\bibinitperiod},
-           givenun=1}}%
+    \entry{Fab_Aztec_Houses_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0a27c673a71110705bcc05850d026e27}{%
+           family={Listing},
+           familyi={L\bibinitperiod},
+           given={Fab\bibnamedelima Marketplace},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{fullhash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{fullhashraw}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{bibnamehash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{authorbibnamehash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{authornamehash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{authorfullhash}{7a33d438f34d3409250c0f2b2933fb96}
-      \strng{authorfullhashraw}{7a33d438f34d3409250c0f2b2933fb96}
+      \strng{namehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhashraw}{0a27c673a71110705bcc05850d026e27}
+      \strng{bibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorbibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authornamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhashraw}{0a27c673a71110705bcc05850d026e27}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{UE5-ready Mesoamerican houses; Lumen-supported}
+      \field{title}{Aztec Mayan Mesoamerican Houses}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.fab.com/listings/146e02c9-3f2e-4630-b60b-a4af3a06ceb7
+      \endverb
+      \verb{url}
+      \verb https://www.fab.com/listings/146e02c9-3f2e-4630-b60b-a4af3a06ceb7
+      \endverb
+    \endentry
+    \entry{Fab_Aztec_Pyramids_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0a27c673a71110705bcc05850d026e27}{%
+           family={Listing},
+           familyi={L\bibinitperiod},
+           given={Fab\bibnamedelima Marketplace},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{fullhashraw}{0a27c673a71110705bcc05850d026e27}
+      \strng{bibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorbibnamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authornamehash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhash}{0a27c673a71110705bcc05850d026e27}
+      \strng{authorfullhashraw}{0a27c673a71110705bcc05850d026e27}
       \field{extraname}{3}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{UE5-ready Mesoamerican pyramids; Lumen-supported}
+      \field{title}{Aztec Mayan Mesoamerican Pyramids}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.fab.com/listings/565a4bd5-4c2c-4b7c-a165-3894748e314c
+      \endverb
+      \verb{url}
+      \verb https://www.fab.com/listings/565a4bd5-4c2c-4b7c-a165-3894748e314c
+      \endverb
+    \endentry
+    \entry{ConvNeXt_2022}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=f7eda249dc15ce9f452344ec95bbcc67}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zhuang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=326137dec73ca7ba28f804a81dd26892}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Hanzi},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0616e6c3dae5ba93fee86f3d88778be4}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Chao-Yuan},
+           giveni={C\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd2fff33d3a5433188d2662695e79eb5}{%
+           family={Feichtenhofer},
+           familyi={F\bibinitperiod},
+           given={Christoph},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=90180e1a30742e0d15328bfe637c2ef4}{%
+           family={Darrell},
+           familyi={D\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=843b6293b24d49cdfdcda48e1ccd7eb3}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Saining},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ab1c4b39b70b003d37ce0d046ed1c0e}
+      \strng{fullhash}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \strng{fullhashraw}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \strng{bibnamehash}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \strng{authorbibnamehash}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \strng{authornamehash}{5ab1c4b39b70b003d37ce0d046ed1c0e}
+      \strng{authorfullhash}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \strng{authorfullhashraw}{5be7ce23991a0ed9f2212f28b3cc3422}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}
+      \field{title}{A ConvNet for the 2020s}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.48550/arXiv.2201.03545
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2201.03545
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2201.03545
+      \endverb
+    \endentry
+    \entry{PRESENCE_UE_ImmersiveViz_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d4c2283cb7afe3493d29cc136400ec55}{%
+           family={Mayer},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7801ef7e930d2e49cf6e071f5fc43c63}{%
+           family={colleagues},
+           familyi={c\bibinitperiod}}}%
+      }
+      \strng{namehash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{fullhash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{fullhashraw}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{bibnamehash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{authorbibnamehash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{authornamehash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{authorfullhash}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \strng{authorfullhashraw}{aa6d5640fccdeaa9a95f3ecd37c2021a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PRESENCE: Virtual and Augmented Reality}
+      \field{title}{Game Engines for Immersive Visualization: Using Unreal Engine Beyond Entertainment}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1162/pres_a_00416
+      \endverb
+      \verb{urlraw}
+      \verb https://direct.mit.edu/pvar/article/doi/10.1162/pres_a_00416/120275/Game-Engines-for-Immersive-Visualization-Using
+      \endverb
+      \verb{url}
+      \verb https://direct.mit.edu/pvar/article/doi/10.1162/pres_a_00416/120275/Game-Engines-for-Immersive-Visualization-Using
+      \endverb
+    \endentry
+    \entry{MobileViTv2_2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=90feecf4f2f08ae7f3b8e33214091f72}{%
+           family={Mehta},
+           familyi={M\bibinitperiod},
+           given={Sachin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e8b3d38b127f6e4cb3d429818c0fac8}{%
+           family={Rastegari},
+           familyi={R\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{fullhash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{fullhashraw}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{bibnamehash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{authorbibnamehash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{authornamehash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{authorfullhash}{3555c4d504f6efa725dec696ee2fc416}
+      \strng{authorfullhashraw}{3555c4d504f6efa725dec696ee2fc416}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv}
+      \field{title}{Separable Self-attention for Mobile Vision Transformers}
+      \field{volume}{2206.02680}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.48550/arXiv.2206.02680
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2206.02680
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2206.02680
+      \endverb
+    \endentry
+    \entry{ORT_Quantization_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={Microsoft},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{extraname}{1}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{ONNX Runtime Documentation}
+      \field{title}{ONNX Runtime quantization overview}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://onnxruntime.ai/docs/performance/quantization.html
+      \endverb
+      \verb{url}
+      \verb https://onnxruntime.ai/docs/performance/quantization.html
+      \endverb
+    \endentry
+    \entry{DirectML_Overview_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={Microsoft},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{extraname}{2}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Microsoft Learn}
+      \field{title}{DirectML overview}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://learn.microsoft.com/windows/ai/directml/overview
+      \endverb
+      \verb{url}
+      \verb https://learn.microsoft.com/windows/ai/directml/overview
+      \endverb
+    \endentry
+    \entry{ONNXRuntime_Overview_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={Microsoft},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{extraname}{3}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{ONNX Runtime Documentation}
+      \field{title}{ONNX Runtime overview}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://onnxruntime.ai/docs/
+      \endverb
+      \verb{url}
+      \verb https://onnxruntime.ai/docs/
+      \endverb
+    \endentry
+    \entry{Plass_2015_Foundations_GBL}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5c69c2e85df213e704ddaf5e8e54ddcb}{%
+           family={Plass},
+           familyi={P\bibinitperiod},
+           given={Jan\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6139d80271ec93b3a56e3729c33bde4b}{%
+           family={Homer},
+           familyi={H\bibinitperiod},
+           given={Bruce\bibnamedelima D.},
+           giveni={B\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=33d291218833ce137d138e8e17863604}{%
+           family={Kinzer},
+           familyi={K\bibinitperiod},
+           given={Charles\bibnamedelima K.},
+           giveni={C\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{fullhash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{fullhashraw}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{bibnamehash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{authorbibnamehash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{authornamehash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{authorfullhash}{60630572f1bc542a9af2176a0d4cd208}
+      \strng{authorfullhashraw}{60630572f1bc542a9af2176a0d4cd208}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educational Psychologist}
+      \field{number}{4}
+      \field{title}{Foundations of Game-Based Learning}
+      \field{volume}{50}
+      \field{year}{2015}
+      \field{pages}{258\bibrangedash 283}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1080/00461520.2015.1122533
+      \endverb
+    \endentry
+    \entry{ONNX_Opset_2023}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=01e254bdcb67eda8f812b23cbb4bc0d2}{%
+           family={Project},
+           familyi={P\bibinitperiod},
+           given={ONNX},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{fullhash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{fullhashraw}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{bibnamehash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{authorbibnamehash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{authornamehash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{authorfullhash}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \strng{authorfullhashraw}{01e254bdcb67eda8f812b23cbb4bc0d2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{ONNX Documentation}
+      \field{title}{ONNX Operators and opset versioning}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://onnx.ai/onnx/operators/
+      \endverb
+      \verb{url}
+      \verb https://onnx.ai/onnx/operators/
+      \endverb
+    \endentry
+    \entry{CH_Kayseri_Classification_2024}{inproceedings}{}{}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the Cognitive Models and Artificial Intelligence Conference}
+      \field{title}{Re-exploring the Kayseri Culture Route by Using Deep Learning for Cultural Heritage Image Classification}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1145/3660853.3660913
+      \endverb
+      \verb{urlraw}
+      \verb https://dl.acm.org/doi/10.1145/3660853.3660913
+      \endverb
+      \verb{url}
+      \verb https://dl.acm.org/doi/10.1145/3660853.3660913
+      \endverb
+    \endentry
+    \entry{DAACH_Egypt_XR_2020}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7f23a07734d64cff6bb069f0bb9f390a}{%
+           family={Reinhard},
+           familyi={R\bibinitperiod},
+           given={{and others}},
+           giveni={a\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{fullhash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{fullhashraw}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{bibnamehash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{authorbibnamehash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{authornamehash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{authorfullhash}{7f23a07734d64cff6bb069f0bb9f390a}
+      \strng{authorfullhashraw}{7f23a07734d64cff6bb069f0bb9f390a}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Digital Applications in Archaeology and Cultural Heritage}
-      \field{title}{Interactive Cultural Heritage Learning}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{GBL_Review_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=f5f9e3d33358ce7965dbbcbed1511c4e}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={O.},
-           giveni={O\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=dad23acc290e08680639776eff4b2cb5}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={P.},
-           giveni={P\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{fullhash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{fullhashraw}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{bibnamehash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{authorbibnamehash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{authornamehash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{authorfullhash}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \strng{authorfullhashraw}{3a48c7bb2f0510572c7091ddfe84f0c8}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Educational Technology \& Society}
-      \field{title}{Serious Games in Education: 2020 Review}
+      \field{title}{Egyptian archaeology in multiple realities: Integrating XR technologies and museum outreach}
       \field{year}{2020}
-      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/abs/pii/S2212054822000388
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/abs/pii/S2212054822000388
+      \endverb
     \endentry
-    \entry{CTL_Study_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=fc3e5f9da33bb7f447643ae0d094fe46}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={OO.},
-           giveni={O\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=900608176b053bfc65a3edfcc3fd5523}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={PP.},
-           giveni={P\bibinitperiod},
-           givenun=1}}%
+    \entry{DAACH_UmmAlJimal_2024}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0dc50df53b8abbb824748ced28d35e06}{%
+           family={Shawabkeh},
+           familyi={S\bibinitperiod},
+           given={{and others}},
+           giveni={a\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{fullhash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{fullhashraw}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{bibnamehash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{authorbibnamehash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{authornamehash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{authorfullhash}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \strng{authorfullhashraw}{4333916f04ec4c7b9c8d7bfa06246d1d}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{fullhash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{fullhashraw}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{bibnamehash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{authorbibnamehash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{authornamehash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{authorfullhash}{0dc50df53b8abbb824748ced28d35e06}
+      \strng{authorfullhashraw}{0dc50df53b8abbb824748ced28d35e06}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Curriculum Studies}
-      \field{title}{Contextual Learning Strategies 2022}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Museum_AR_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=771442dc83fdddd91cf88c8d6f4773d5}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={OOO.},
-           giveni={O\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=0213e722832a977d6080628cc5bf1247}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={PPP.},
-           giveni={P\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{fullhash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{fullhashraw}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{bibnamehash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{authorbibnamehash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{authornamehash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{authorfullhash}{5de7eb03f2cab38e0b80e43da7a77334}
-      \strng{authorfullhashraw}{5de7eb03f2cab38e0b80e43da7a77334}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Virtual Reality}
-      \field{title}{Vision-Based Interaction for Heritage Education}
-      \field{year}{2023}
-      \true{nocite}
-    \endentry
-    \entry{GBL_Review_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=a8c5e03bd9154c57d9769fb7eaa566a0}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={Q.},
-           giveni={Q\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=76c2c964b25ae8251523c1027696bcba}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={R.},
-           giveni={R\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{fullhash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{fullhashraw}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{bibnamehash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{authorbibnamehash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{authornamehash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{authorfullhash}{c0b31d55314ce0e565226604a6ea4661}
-      \strng{authorfullhashraw}{c0b31d55314ce0e565226604a6ea4661}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Computers in Human Behavior}
-      \field{title}{Game-Based Learning Effects: 2021 Update}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Indonesia_GBL_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=c488f117be0c3607b0852b0f31d818bd}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={QQ.},
-           giveni={Q\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=3de8d90f45e4df24abcd6d93edc281a0}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={RR.},
-           giveni={R\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{fullhash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{fullhashraw}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{bibnamehash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{authorbibnamehash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{authornamehash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{authorfullhash}{c8f344c990e4dbd0f38db13494445d35}
-      \strng{authorfullhashraw}{c8f344c990e4dbd0f38db13494445d35}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Indonesian Journal of Learning}
-      \field{title}{Game-Based Learning Adoption in Indonesia}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Flow_GBL_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=3a73a77e4980d791ec842f528484a973}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={QQQ.},
-           giveni={Q\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=a763dc9001fbfcb0693a333789889574}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={RRR.},
-           giveni={R\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{fullhash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{fullhashraw}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{bibnamehash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{authorbibnamehash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{authornamehash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{authorfullhash}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \strng{authorfullhashraw}{5a9bbed76b68caba7a7f7566dc0d489b}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{3}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Computers in Human Behavior}
-      \field{title}{Flow Experience in Game-Based Learning}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{GBL_Review_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=80f965ce1c94e26c6f5ee7f3e0617e5c}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=719f7261aa8775250f829e4f2f2355a2}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={T.},
-           giveni={T\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{fullhash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{fullhashraw}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{bibnamehash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{authorbibnamehash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{authornamehash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{authorfullhash}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \strng{authorfullhashraw}{c9f092249fdd561b1d212c5e2c5cebd3}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{1}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{British Journal of Educational Technology}
-      \field{title}{Efficacy of Educational Games: A 2022 Meta-Review}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Indonesia_GBL_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=381b699c43e14230470e39be0c018f29}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={SS.},
-           giveni={S\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=85e639b7fe4591a7d7da61a228b2f866}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={TT.},
-           giveni={T\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{fullhash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{fullhashraw}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{bibnamehash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{authorbibnamehash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{authornamehash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{authorfullhash}{4dce12531a157d8fa70eed1f797f9fdb}
-      \strng{authorfullhashraw}{4dce12531a157d8fa70eed1f797f9fdb}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Education Policy Analysis in Indonesia}
-      \field{title}{Challenges of Educational Games in Indonesia}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Motivation_GBL_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=f590630c2a2dd4f33fda3107715991eb}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={SSS.},
-           giveni={S\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=16f02df785257d34ae3d76e5fe420238}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={TTT.},
-           giveni={T\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{fullhash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{fullhashraw}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{bibnamehash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{authorbibnamehash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{authornamehash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{authorfullhash}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \strng{authorfullhashraw}{0aaa484b78d439ef134e21fc4f5aa4e6}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradate}{3}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{British Journal of Educational Psychology}
-      \field{title}{Motivation and Engagement in Educational Games}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Visual_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=63d25368e39916c5a55af1b7c2a3782a}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={U.},
-           giveni={U\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=bfb235c6f76e4160662dfa8aca9c1203}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={V.},
-           giveni={V\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{fullhash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{fullhashraw}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{bibnamehash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{authorbibnamehash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{authornamehash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{authorfullhash}{a31425351b224e3fc89e113a0c1b1bc1}
-      \strng{authorfullhashraw}{a31425351b224e3fc89e113a0c1b1bc1}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Visual Literacy}
-      \field{title}{Visualizations for Learning History}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Indonesia_GBL_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=4d02ef4a516971b7437aa24ce8634771}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={UU.},
-           giveni={U\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=d91c3423f0d48a41f25a4181e0f018a0}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={VV.},
-           giveni={V\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{fullhash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{fullhashraw}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{bibnamehash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{authorbibnamehash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{authornamehash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{authorfullhash}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \strng{authorfullhashraw}{0e8dd4b3b7f5aaba1638edb13ce5fca9}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Southeast Asian Education}
-      \field{title}{Serious Games for History Education in Indonesia}
-      \field{year}{2023}
-      \true{nocite}
-    \endentry
-    \entry{Assessment_Visual_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=f05a897c01841d9f31b6aab92143b1b8}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={UUU.},
-           giveni={U\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=840a11fc3dad6e513c84add25d08faef}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={VVV.},
-           giveni={V\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{fullhash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{fullhashraw}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{bibnamehash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{authorbibnamehash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{authornamehash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{authorfullhash}{07da5593551d165fe2e88e52c4e0efcc}
-      \strng{authorfullhashraw}{07da5593551d165fe2e88e52c4e0efcc}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Educational Assessment}
-      \field{title}{Assessing Visual-Contextual Understanding}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Visual_2023}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=1327bd4e19083fc3bd5bd315feb8e17f}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={W.},
-           giveni={W\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=fdf72be34c40ca03bb58b81f718ddc26}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={X.},
-           giveni={X\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{fullhash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{fullhashraw}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{bibnamehash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{authorbibnamehash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{authornamehash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{authorfullhash}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \strng{authorfullhashraw}{37654cd474ee7a95ae1f3e5aa2858c8c}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Educational Media International}
-      \field{title}{Contextual Visual Learning in Digital Environments}
-      \field{year}{2023}
-      \true{nocite}
-    \endentry
-    \entry{UX_Games_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=e8170c321fc4a76c6d770eb0348b4c2a}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={WW.},
-           giveni={W\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=3aef9a9a31b126cb11e3a90548dfa6ff}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={XX.},
-           giveni={X\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{fullhash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{fullhashraw}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{bibnamehash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{authorbibnamehash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{authornamehash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{authorfullhash}{504170387f3d0cfab1ac01814fb15a02}
-      \strng{authorfullhashraw}{504170387f3d0cfab1ac01814fb15a02}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{International Journal of Human-Computer Studies}
-      \field{title}{User Experience in Educational Games}
-      \field{year}{2021}
-      \true{nocite}
-    \endentry
-    \entry{Learning_Outcomes_2024}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=3a5ecae9b1bbd7f204f35fa1ee171e88}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={WWW.},
-           giveni={W\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=37adcb1f73e5362329d1be1cfca7a78c}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={XXX.},
-           giveni={X\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{fullhash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{fullhashraw}{1c05a8bf9037f017325246c529e0e990}
-      \strng{bibnamehash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{authorbibnamehash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{authornamehash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{authorfullhash}{1c05a8bf9037f017325246c529e0e990}
-      \strng{authorfullhashraw}{1c05a8bf9037f017325246c529e0e990}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Journal of Learning Analytics}
-      \field{title}{Learning Outcomes in Visual Contextual Environments}
+      \field{journaltitle}{Digital Applications in Archaeology and Cultural Heritage}
+      \field{title}{Virtual reality as a tool to enhance the efficiency and reliability of the virtual reconstruction process for heritage/archaeological sites: The case of Umm Al-Jimal in Jordan}
       \field{year}{2024}
-      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/abs/pii/S2212054824000109
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/abs/pii/S2212054824000109
+      \endverb
     \endentry
-    \entry{IC_Overview_2020}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=197776e218fb33c227daed0e5ad6944b}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=06c0f589872e156bf5f03105496bf94a}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={Z.},
-           giveni={Z\bibinitperiod},
-           givenun=1}}%
+    \entry{AIinEdu_2023}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=f1013ed8bec35c9f853e9ef1e5456c63}{%
+           family={Sophokleous},
+           familyi={S\bibinitperiod},
+           given={Aphrodite},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba6ed243aba5061039e0caa48e54e4f8}{%
+           family={Christodoulou},
+           familyi={C\bibinitperiod},
+           given={Panayiotis},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=028fc34190f972d1cf8c7add83055813}{%
+           family={Doitsidis},
+           familyi={D\bibinitperiod},
+           given={Lefteris},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=04671c992b666066cc935f4b781f6699}{%
+           family={Chatzichristofis},
+           familyi={C\bibinitperiod},
+           given={Savvas\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{35172a751227f8ee5230d979b0847810}
-      \strng{fullhash}{35172a751227f8ee5230d979b0847810}
-      \strng{fullhashraw}{35172a751227f8ee5230d979b0847810}
-      \strng{bibnamehash}{35172a751227f8ee5230d979b0847810}
-      \strng{authorbibnamehash}{35172a751227f8ee5230d979b0847810}
-      \strng{authornamehash}{35172a751227f8ee5230d979b0847810}
-      \strng{authorfullhash}{35172a751227f8ee5230d979b0847810}
-      \strng{authorfullhashraw}{35172a751227f8ee5230d979b0847810}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \strng{namehash}{3804c832d61ef6bba254d15a7b31cdb7}
+      \strng{fullhash}{fb0026730c98bf077d4d7a9df2719e04}
+      \strng{fullhashraw}{fb0026730c98bf077d4d7a9df2719e04}
+      \strng{bibnamehash}{fb0026730c98bf077d4d7a9df2719e04}
+      \strng{authorbibnamehash}{fb0026730c98bf077d4d7a9df2719e04}
+      \strng{authornamehash}{3804c832d61ef6bba254d15a7b31cdb7}
+      \strng{authorfullhash}{fb0026730c98bf077d4d7a9df2719e04}
+      \strng{authorfullhashraw}{fb0026730c98bf077d4d7a9df2719e04}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Pattern Recognition Letters}
-      \field{title}{State of the Art in Image Classification 2020}
-      \field{year}{2020}
-      \true{nocite}
-    \endentry
-    \entry{UX_Games_2022}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=7a5339bb510a991389deed5d848a0847}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={YY.},
-           giveni={Y\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=54d0ab729785a34841c5fb4f72b8f2cb}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={ZZ.},
-           giveni={Z\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{fullhash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{fullhashraw}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{bibnamehash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{authorbibnamehash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{authornamehash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{authorfullhash}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \strng{authorfullhashraw}{f94c03cc1fb62dc0c8e19050fe4d86c7}
-      \field{extraname}{2}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Computers \& Education}
-      \field{title}{Engagement Metrics for Game-Based Learning}
-      \field{year}{2022}
-      \true{nocite}
-    \endentry
-    \entry{Ethics_Data_2021}{article}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=b7dc4b51be547433a20c8fab32712561}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={YYY.},
-           giveni={Y\bibinitperiod},
-           givenun=1}}%
-        {{un=1,uniquepart=given,hash=39d14ff18ac54cd05d0a8c0a5a539187}{%
-           family={Placeholder},
-           familyi={P\bibinitperiod},
-           given={ZZZ.},
-           giveni={Z\bibinitperiod},
-           givenun=1}}%
-      }
-      \strng{namehash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{fullhash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{fullhashraw}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{bibnamehash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{authorbibnamehash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{authornamehash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{authorfullhash}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \strng{authorfullhashraw}{e9bbaf60cd0151c8627f5f88f731d2e2}
-      \field{extraname}{3}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Ethics and Information Technology}
-      \field{title}{Ethical Considerations of Student Data in GBL}
+      \field{journaltitle}{Electronics}
+      \field{number}{6}
+      \field{title}{Computer Vision Meets Educational Robotics}
+      \field{volume}{10}
       \field{year}{2021}
+      \field{pages}{730}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics10060730
+      \endverb
+    \endentry
+    \entry{SAGE_VirtualProduction_2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0d1c581d4f62380a81690416e46f9c52}{%
+           family={Swords},
+           familyi={S\bibinitperiod},
+           given={Jon},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d1093416909752874c790ecdf738e053}{%
+           family={Willment},
+           familyi={W\bibinitperiod},
+           given={Nina},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{fullhash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{fullhashraw}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{bibnamehash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{authorbibnamehash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{authornamehash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{authorfullhash}{49eb4ea870ecb506b1630d60b7dd4232}
+      \strng{authorfullhashraw}{49eb4ea870ecb506b1630d60b7dd4232}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Convergence}
+      \field{title}{The emergence of virtual production – a research agenda}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://journals.sagepub.com/doi/10.1177/13548565241253903
+      \endverb
+      \verb{url}
+      \verb https://journals.sagepub.com/doi/10.1177/13548565241253903
+      \endverb
     \endentry
     \entry{EfficientNetV2_2021}{article}{}{}
       \name{author}{2}{}{%
@@ -1621,6 +1965,234 @@
       \endverb
       \verb{url}
       \verb https://arxiv.org/abs/2104.00298
+      \endverb
+    \endentry
+    \entry{PyTorch_ONNX_Export_2024}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=58d3be3e76aa454384191fb36ec8099a}{%
+           family={Team},
+           familyi={T\bibinitperiod},
+           given={PyTorch},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{fullhash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{fullhashraw}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{bibnamehash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{authorbibnamehash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{authornamehash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{authorfullhash}{58d3be3e76aa454384191fb36ec8099a}
+      \strng{authorfullhashraw}{58d3be3e76aa454384191fb36ec8099a}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{PyTorch Documentation}
+      \field{title}{Exporting models to ONNX}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://pytorch.org/docs/stable/onnx.html
+      \endverb
+      \verb{url}
+      \verb https://pytorch.org/docs/stable/onnx.html
+      \endverb
+    \endentry
+    \entry{VT_Meketre_VR_2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0cb0af11f3a71d4370cf91a90436ea6a}{%
+           family={Tech},
+           familyi={T\bibinitperiod},
+           given={Virginia},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{fullhash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{fullhashraw}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{bibnamehash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{authorbibnamehash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{authornamehash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{authorfullhash}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \strng{authorfullhashraw}{0cb0af11f3a71d4370cf91a90436ea6a}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{University news on an Unreal Engine-powered VR reconstruction of Meketre’s tomb models}
+      \field{title}{Interdisciplinary project brings ancient Egypt to life through immersive VR}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://news.vt.edu/articles/2025/04/CM-Meketre-VR-project-AAD-2025.html
+      \endverb
+      \verb{url}
+      \verb https://news.vt.edu/articles/2025/04/CM-Meketre-VR-project-AAD-2025.html
+      \endverb
+    \endentry
+    \entry{GameEduIndonesia_2023}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=6358f4553866840f81188f2954419478}{%
+           family={Usman},
+           familyi={U\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f038faf52cac185308e91e80cc39a6c}{%
+           family={Utomo},
+           familyi={U\bibinitperiod},
+           given={A.\bibnamedelimi P.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9d14c53d5e2f6fd7b4f8456b3f67215}{%
+           family={Amilia},
+           familyi={A\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d5db8b5970405ac408dba2a489da43e3}{%
+           family={Dzarna},
+           familyi={D\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e6991c4ca426f017c34b773fe6a8a587}{%
+           family={Galatea},
+           familyi={G\bibinitperiod},
+           given={C.\bibnamedelimi K.},
+           giveni={C\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f4d4c0c283d7769b6189aa4a5496fbe6}
+      \strng{fullhash}{242adec1ab009e3ef4b3215e079d4b37}
+      \strng{fullhashraw}{242adec1ab009e3ef4b3215e079d4b37}
+      \strng{bibnamehash}{242adec1ab009e3ef4b3215e079d4b37}
+      \strng{authorbibnamehash}{242adec1ab009e3ef4b3215e079d4b37}
+      \strng{authornamehash}{f4d4c0c283d7769b6189aa4a5496fbe6}
+      \strng{authorfullhash}{242adec1ab009e3ef4b3215e079d4b37}
+      \strng{authorfullhashraw}{242adec1ab009e3ef4b3215e079d4b37}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Jurnal Penelitian Pendidikan IPA}
+      \field{number}{3}
+      \field{title}{Research on Educational Games in Learning in Indonesia: A Systematic Review of the Literatures}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{105\bibrangedash 115}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.29303/jppipa.v10i3.5321
+      \endverb
+    \endentry
+    \entry{CTL_2020}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=3d7832ea83956b5206ebad33311743db}{%
+           family={Utami},
+           familyi={U\bibinitperiod},
+           given={Nurhikma},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81948835c7d07908e9fe00d7bd8302d9}{%
+           family={Yahrif},
+           familyi={Y\bibinitperiod},
+           given={Muhammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=796a0f2a6e67105c0743cc9515530f9d}{%
+           family={Rosmayanti},
+           familyi={R\bibinitperiod},
+           given={Vivit},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca917a5bdff0e5037bd581ac7cfc2858}{%
+           family={Siradjuddin},
+           familyi={S\bibinitperiod},
+           given={Suharti},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{82aa061d35f9bdd68e7258c9b51171a3}
+      \strng{fullhash}{617c3833ccc82196bbf36b7e5ed6c036}
+      \strng{fullhashraw}{617c3833ccc82196bbf36b7e5ed6c036}
+      \strng{bibnamehash}{617c3833ccc82196bbf36b7e5ed6c036}
+      \strng{authorbibnamehash}{617c3833ccc82196bbf36b7e5ed6c036}
+      \strng{authornamehash}{82aa061d35f9bdd68e7258c9b51171a3}
+      \strng{authorfullhash}{617c3833ccc82196bbf36b7e5ed6c036}
+      \strng{authorfullhashraw}{617c3833ccc82196bbf36b7e5ed6c036}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Languages and Language Teaching}
+      \field{number}{1}
+      \field{title}{The Effectiveness of Contextual Teaching and Learning in Improving Students’ Reading Comprehension}
+      \field{volume}{11}
+      \field{year}{2023}
+      \field{pages}{83\bibrangedash 93}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.33394/jollt.v11i1.6732
+      \endverb
+    \endentry
+    \entry{BJS_UE5_SurgicalTraining_2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9fa88d171e8b63e8fb25c699fdd55eae}{%
+           family={El-Wajeh},
+           familyi={E\bibinithyphendelim W\bibinitperiod},
+           given={Yasin\bibnamedelimb A\bibnamedelima M},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab3ed69bf30067ead0c22966b2aa6dfc}{%
+           family={Hatton},
+           familyi={H\bibinitperiod},
+           given={Paul\bibnamedelima V},
+           giveni={P\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=03f214c8e3ad60bfffb9725e80c9d380}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Nicholas\bibnamedelima J},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{fullhash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{fullhashraw}{10d75d39f6a576467d70a77576e0d004}
+      \strng{bibnamehash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{authorbibnamehash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{authornamehash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{authorfullhash}{10d75d39f6a576467d70a77576e0d004}
+      \strng{authorfullhashraw}{10d75d39f6a576467d70a77576e0d004}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{British Journal of Surgery}
+      \field{number}{5}
+      \field{title}{Unreal Engine 5 and immersive surgical training: translating advances in gaming technology into extended-reality surgical simulation training programmes}
+      \field{volume}{109}
+      \field{year}{2022}
+      \field{pages}{470\bibrangedash 471}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1093/bjs/znac015
+      \endverb
+      \verb{urlraw}
+      \verb https://academic.oup.com/bjs/article/109/5/470/6523981
+      \endverb
+      \verb{url}
+      \verb https://academic.oup.com/bjs/article/109/5/470/6523981
       \endverb
     \endentry
   \enddatalist

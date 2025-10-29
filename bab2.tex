@@ -1,100 +1,262 @@
 \chapter{Tinjauan Pustaka}
 \section{Peta Literatur}
-Tinjauan ini memetakan hubungan antar konsep \textit{game-based learning} (GBL), \textit{image classification} (IC), dan pembelajaran visual kontekstual dalam kerangka CTL. GBL berfungsi sebagai wahana interaktif untuk menyajikan materi sejarah; IC memungkinkan pengenalan objek/artefak sejarah yang memicu konten pembelajaran; CTL memastikan keterkaitan materi dengan konteks nyata peserta didik. Integrasi ketiga konsep ini diharapkan meningkatkan motivasi, pemahaman visual, dan transfer pengetahuan \citep{GBL_Meta_2021,VisualLearning_2022,CTL_2020}.
+Tinjauan ini memetapkan hubungan antar konsep \textit{game-based learning} (GBL), \textit{image classification} (IC), dan pembelajaran visual kontekstual dalam kerangka CTL. GBL berfungsi sebagai wahana interaktif untuk menyajikan materi sejarah; IC memungkinkan pengenalan objek/artefak sejarah yang memicu konten pembelajaran; CTL memastikan keterkaitan materi dengan konteks nyata peserta didik. Integrasi ketiga konsep ini diharapkan meningkatkan motivasi, pemahaman visual, dan transfer pengetahuan \citep{GBL_Meta_2021,VisualLearning_2022,CTL_2020}.
 
 \begin{figure}[h]
   \centering
-  % Placeholder diagram (agar kompilasi tanpa file gambar tetap sukses)
-  \fbox{\parbox{0.9\textwidth}{\centering Placeholder Diagram Peta Literatur (AI, GBL, CTL)\\\small{Gambar akan diganti dengan diagram yang sesuai oleh pengguna}}}
-  \caption{Peta Literatur: Relasi AI (Image Classification), GBL, dan CTL}
+  \includegraphics[width=0.95\textwidth]{Peta-Literature.png}
+  \caption{Peta literatur penelitian (GBL, IC, UE5, CTL)}
+  \label{fig:peta-literatur}
 \end{figure}
 
-\section{Penelitian Terdahulu}
-Berikut ringkasan penelitian terdahulu (≤ 5 tahun) yang relevan dengan pengembangan gim edukasi, pembelajaran visual, dan \textit{image classification}.
+% Narasi per flow mengikuti gaya Dokumen-Example (naratif, berjenjang, penulis--tahun)
+Gambaran umum. Peta literatur pada Gambar~\ref{fig:peta-literatur} menunjukkan empat topik penelitian utama yang saling berkaitan, yakni tentang \textit{game-based learning} (GBL), \textit{image classification} (IC) dan dataset, integrasi \textit{Unreal Engine 5} (UE5), serta pembelajaran visual kontekstual (CTL). Secara keseluruhan, literatur menegaskan bahwa integrasi keempatnya dapat meningkatkan motivasi, keterlibatan, dan pemahaman konsep sejarah melalui visualisasi yang kontekstual dan interaktif \citep{GBL_Meta_2021,CTL_2020,VisualLearning_2022}.
 
-\begin{table}[h]
+Gim dan \textit{game-based learning}. Pada teori pertama, dijelaskan pengertian dan prinsip \textit{game-based learning} yang menekankan tujuan pembelajaran yang jelas, umpan balik langsung, dan progres bertahap \citep{GBL_Meta_2021}. Untuk memperkuat kajian tentang gim dalam konteks edukasi sejarah, literatur menyoroti bahwa integrasi mekanik permainan ke narasi sejarah dapat meningkatkan motivasi belajar dan retensi materi \citep{VisualLearning_2022}. Kemudian, praktik penggunaan GBL yang berorientasi konteks (CTL) semakin menegaskan pentingnya pembelajaran yang dekat dengan pengalaman nyata peserta didik \citep{CTL_2020}. Dalam penelitian ini, gim bertindak sebagai antarmuka pedagogis yang mengorkestrasi interaksi pemain dengan artefak sejarah, memicu konten (teks, audio, infografik) yang relevan secara tematik dan spasial.
+
+\textit{Image classification} dan dataset. Pembahasan berikutnya adalah tentang \textit{image classification} sebagai komponen AI untuk mengenali objek/artefak sejarah. Model modern seperti EfficientNetV2 dan Vision Transformer (ViT) menunjukkan performa kuat untuk klasifikasi gambar edukasi, dengan pertukaran antara efisiensi dan akurasi \citep{EfficientNetV2_2021,ViT_2020}. Kemudian dilanjutkan dengan penekanan pada pentingnya kurasi dataset yang representatif serta evaluasi terukur (akurasi, F1, \textit{confusion matrix}) agar inferensi di \textit{runtime} dapat diandalkan \citep{AIinEdu_2023}. Dalam implementasi teknis, ekspor model ke ONNX memungkinkan inferensi yang stabil dan berlatensi rendah, sehingga konten edukasi dalam gim bisa dipicu secara \textit{just-in-time} ketika artefak sejarah dikenali.
+
+Integrasi ke \textit{Unreal Engine 5}. Topik selanjutnya adalah integrasi ke \textit{Unreal Engine 5} (UE5) sebagai fondasi visual imersif. \textit{Nanite} mendukung geometri virtual beresolusi tinggi, sedangkan \textit{Lumen} menyediakan \textit{global illumination} yang dinamis, keduanya krusial untuk merekonstruksi lingkungan sejarah yang kaya tanpa mengorbankan performa \citep{UE5_Nanite_2022,UE5_Lumen_2023}. Integrasi IC dilakukan melalui \textit{Blueprints}/C++/plugin yang memanggil model inferensi; hasil klasifikasi kemudian dipetakan ke aksi/objek dalam level gim agar pengalaman belajar berjalan mulus dan responsif.
+
+Pembelajaran visual kontekstual (CTL). Pembahasan berikutnya adalah tentang CTL dan pembelajaran visual kontekstual. Teori CTL menggarisbawahi pentingnya keterkaitan materi dengan pengalaman nyata siswa, sehingga representasi visual dan interaksi berbasis konteks memperkuat konstruksi makna dan retensi meningkat \citep{CTL_2020}. Kemudian diperkuat oleh literatur pembelajaran visual yang menyatakan bahwa \textit{cueing} visual, anotasi, dan \textit{guided attention} membantu mengarahkan fokus pemain pada elemen yang relevan, mengurangi beban kognitif dan meningkatkan pemahaman \citep{VisualLearning_2022}. Pada konteks gim sejarah, strategi visual ini mengaitkan pengenalan artefak dengan penjelasan yang bermakna dan kontekstual.
+
+Sinergi alur dan implikasi. Peta memperlihatkan aliran kontribusi: IC \(\rightarrow\) Visual Kontekstual \(\rightarrow\) UE5, di mana pengenalan artefak memicu visualisasi/penjelasan yang ditampilkan dengan kualitas grafis UE5. Gim kemudian mengemas interaksi tersebut dalam kerangka GBL, sehingga belajar sejarah menjadi aktif, kontekstual, dan bermakna. Dengan demikian, keberhasilan implementasi bergantung pada tiga hal: (i) \textbf{kualitas dataset dan model} (akurasi, latensi); (ii) \textbf{desain UX/HCI} (alur tugas, umpan balik, bimbingan visual); dan (iii) \textbf{optimasi grafis} (Nanite/Lumen) agar pengalaman tetap responsif. Terakhir, literatur menyoroti tantangan bias data dan privasi dalam penggunaan citra, serta kebutuhan model yang ringan untuk perangkat menengah \citep{Ethics_Data_2021}. Arah riset yang menjanjikan mencakup kuantisasi/pruning untuk inferensi real-time di UE5, \textit{guided attention} berbasis \textit{saliency} untuk mengurangi beban kognitif, serta pengayaan dataset multimodal (gambar+teks) untuk memperluas konteks pembelajaran.
+
+\section{Penelitian Terdahulu}
+Bagian ini merangkum penelitian-penelitian relevan yang mendasari pengembangan \NamaGame. Fokus bahasan mencakup empat alur utama: GBL, IC/dataset, integrasi UE5, dan CTL.
+
+Ringkasan studi ditampilkan pada Tabel~\ref{tab:penelitian-terdahulu} yang memetakan judul, fokus, metode/model, temuan utama, dan relevansi terhadap penelitian berjudul \textit{\Judul}.
+
+\begin{table}[htbp]
   \centering
-  \caption{Ringkasan Penelitian Terdahulu}
+  \caption{Tabel II.1: Ringkasan penelitian terdahulu terkait GBL, IC, UE5, dan CTL}\label{tab:penelitian-terdahulu}
+  \small
   \renewcommand{\arraystretch}{1.2}
-  \begin{tabularx}{\textwidth}{@{}l l l l X@{}}
+  \begin{tabularx}{\textwidth}{@{}l X X X X@{}}
     \toprule
-    Peneliti & Tahun & Fokus & Metode & Temuan Utama \\
+    Studi & Fokus & Metode/Model & Temuan Utama & Relevansi ke Judul \\
     \midrule
-    A. Putra \& B. Sari & 2021 & GBL Sejarah & Studi Eksperimen & GBL meningkatkan motivasi dan hasil belajar sejarah. \\
-    C. Wang \& D. Li & 2022 & IC untuk Artefak & Evaluasi Model & EfficientNetV2 akurat untuk klasifikasi artefak museum. \\
-    E. Kim \& F. Park & 2020 & Visual Learning & Survei & Visualisasi kontekstual meningkatkan retensi konsep sejarah. \\
-    G. Silva \& H. Costa & 2023 & UE5 dalam Edukasi & Studi Kasus & UE5 efektif untuk simulasi lingkungan sejarah realistis. \\
-    I. Rahman \& J. Dewi & 2024 & CTL-GBL & Mixed-Methods & Integrasi CTL+GBL meningkatkan keterlibatan siswa. \\
-    K. Nguyen \& L. Tran & 2021 & ViT vs CNN & Benchmark & ViT kompetitif untuk klasifikasi gambar edukasi. \\
-    M. Rossi \& N. Bianchi & 2022 & UX Gim Edukasi & Observasi & Interaksi berbasis pengenalan objek meningkatkan keterlibatan. \\
+    \citeauthor{GBL_Meta_2021} (\citeyear{GBL_Meta_2021}) & GBL dalam pendidikan & Meta-analisis studi GBL & GBL meningkatkan motivasi, keterlibatan, dan hasil belajar & Menjadi landasan pedagogis gim edukasi sejarah \\
+    \citeauthor{VisualLearning_2022} (\citeyear{VisualLearning_2022}) & Pembelajaran visual & \textit{Guided attention}, cueing & Visual yang terarah mengurangi beban kognitif, meningkatkan pemahaman & Mendukung penyajian visual kontekstual dalam gim \\
+    \citeauthor{EfficientNetV2_2021} (\citeyear{EfficientNetV2_2021}) & \textit{Image classification} & EfficientNetV2 & Performa tinggi dengan efisiensi komputasi & Kandidat model untuk klasifikasi artefak sejarah \\
+    \citeauthor{ViT_2020} (\citeyear{ViT_2020}) & \textit{Image classification} & Vision Transformer & Akurasi tinggi pada klasifikasi gambar kompleks & Alternatif arsitektur untuk dataset artefak yang beragam \\
+    \citeauthor{AIinEdu_2023} (\citeyear{AIinEdu_2023}) & AI di pendidikan & Tinjauan aplikasi AI & Validasi pentingnya kurasi dataset dan evaluasi metrik & Menjadi acuan kurasi dataset dan evaluasi model IC \\
+    \citeauthor{UE5_Nanite_2022} (\citeyear{UE5_Nanite_2022}) & Engine grafis & UE5 Nanite & Geometri detail tinggi dengan performa terjaga & Mendukung lingkungan sejarah yang kaya detail \\
+    \citeauthor{UE5_Lumen_2023} (\citeyear{UE5_Lumen_2023}) & Engine grafis & UE5 Lumen & Pencahayaan global dinamis & Mendukung visual imersif dan kontekstual \\
+    \citeauthor{CTL_2020} (\citeyear{CTL_2020}) & CTL & Studi efektivitas CTL & Peningkatan pemahaman melalui konteks nyata & Menjamin keterkaitan materi sejarah dengan pengalaman siswa \\
     \bottomrule
   \end{tabularx}
 \end{table}
+\FloatBarrier
+% Penjelasan setiap artikel/jurnal terbaru (paragraf biasa, tanpa heading run-in)
+Meta-analisis GBL menunjukkan konsistensi peningkatan motivasi, keterlibatan, dan hasil belajar saat elemen permainan (tujuan, umpan balik, progres) dirancang selaras dengan tujuan pembelajaran \citep{GBL_Meta_2021}. Temuan ini menguatkan penggunaan format gim sebagai medium penyampaian materi sejarah dalam \NamaGame.
 
-Referensi ringkasan penelitian mengindikasikan sinergi antara \textit{game engine} modern, \textit{image classification}, dan prinsip CTL dalam pembelajaran sejarah \citep{GBL_Meta_2021,EfficientNetV2_2021,ViT_2020,UE5_Lumen_2023,CTL_2020}.
+Literatur pembelajaran visual menekankan pentingnya pengarah perhatian (\textit{guided attention}) dan penandaan elemen penting (\textit{cueing}) agar pemain fokus pada objek sejarah yang relevan, sehingga beban kognitif berkurang dan pemahaman meningkat \citep{VisualLearning_2022}. Prinsip ini diterapkan pada penataan adegan, pencahayaan, dan anotasi interaktif di dalam gim.
+
+Untuk pengenalan objek/artefak sejarah, studi menunjukkan bahwa EfficientNetV2 menawarkan rasio akurasi--efisiensi yang baik, sementara ViT unggul pada citra kompleks dengan variasi tinggi \citep{EfficientNetV2_2021,ViT_2020}. Literatur AI di pendidikan menegaskan pentingnya kurasi dataset yang representatif dan evaluasi metrik yang komprehensif \citep{AIinEdu_2023}.
+
+Dokumentasi resmi UE5 menegaskan kemampuan Nanite untuk geometri ber-detail tinggi dan Lumen untuk pencahayaan global dinamis \citep{UE5_Nanite_2022,UE5_Lumen_2023}. Keduanya relevan untuk menghadirkan lingkungan sejarah yang imersif tanpa mengorbankan performa, sehingga mendukung pembelajaran visual kontekstual.
+
+Teori CTL menggarisbawahi keterkaitan materi dengan konteks nyata sebagai kunci peningkatan pemahaman \citep{CTL_2020}. Dalam \NamaGame, konteks disusun bertahap (\textit{incremental context}) melalui interaksi pemain dengan artefak dan lingkungan yang bermakna.
+
+% Paragraf simpulan fokus ke tabel dan kaitkan ke judul
+Secara kumulatif, Tabel~\ref{tab:penelitian-terdahulu} menunjukkan bahwa integrasi GBL dengan pembelajaran visual kontekstual, didukung pengenalan objek melalui model \textit{image classification} (EfficientNetV2/ViT) serta lingkungan imersif UE5 (Nanite/Lumen), merupakan pendekatan yang tepat untuk meningkatkan motivasi, fokus visual, dan pemahaman konseptual pada materi sejarah \citep{GBL_Meta_2021,VisualLearning_2022,EfficientNetV2_2021,ViT_2020,UE5_Nanite_2022,UE5_Lumen_2023,CTL_2020}. Dengan dasar ini, rancangan dan implementasi penelitian berjudul \textit{\Judul} memiliki dukungan teoretis dan teknis yang kuat; kesimpulan yang dapat diambil adalah perlunya kurasi dataset artefak lokal yang representatif, pengukuran dampak belajar yang komprehensif, serta optimasi integrasi model ke \textit{engine} real-time agar tujuan pembelajaran tercapai secara terukur.
+
+\textbf{Sintesis State-of-the-Art (Pedoman UPI).} Cakupan karya 2020--2025 pada GBL/DGBL, pembelajaran visual, IC (EfficientNetV2/ViT), dan UE5 menunjukkan tren metodologis, instrumen, dan hasil yang konsisten \citep{GBL_Meta_2021,VisualLearning_2022,AIinEdu_2023,UE5_Lumen_2023}. Perbandingan menyoroti keselarasan tujuan--umpan balik--progres, kurasi dataset yang representatif, metrik evaluasi komprehensif, serta dukungan engine grafis untuk konteks imersif. Celah riset yang tersisa meliputi: (i) keterbatasan dataset artefak lokal dan representativitas; (ii) integrasi IC end-to-end ke UE5 dengan latensi rendah pada perangkat menengah; (iii) pelaporan UX yang terstandar dan keterkaitannya dengan luaran belajar \citep{UPI_Pedoman_2024}. Kebaruan penelitian ini adalah integrasi terukur GBL--IC--UE5--CTL dengan dataset artefak lokal, pipeline ONNX/DirectML, dan evaluasi multi-dimensi (kognitif--UX--keterlibatan) yang ditautkan ke hasil belajar.
+
+\textbf{Kesimpulan Penelitian Terdahulu (State of the Art).} Berdasarkan sintesis di atas dan merujuk Pedoman UPI 2024, penelitian berjudul \textit{\Judul} memenuhi standar \textit{state of the art}: memetakan lanskap karya mutakhir, menyatakan celah riset yang spesifik, serta menjelaskan kontribusi dan kebaruan yang terukur terhadap peningkatan pembelajaran sejarah berbasis visual kontekstual \citep{UPI_Pedoman_2024}.
 
 \section{Kajian Teori}
 \subsection{Game dan Game Edukasi}
 \textit{Game} adalah sistem aturan interaktif yang menghasilkan pengalaman bermain. Dalam konteks edukasi, \textit{game-based learning} memanfaatkan mekanik permainan untuk mencapai tujuan pembelajaran dengan meningkatkan motivasi, umpan balik langsung, dan praktik berulang yang bermakna \citep{GBL_Meta_2021,VisualLearning_2022}.
 
+% Tambahan pembahasan lebih luas (2024–2025)
+\textbf{Terminologi dan perbedaan konsep.} Terdapat tiga istilah yang sering dipakai dan perlu dibedakan: (i) \emph{serious games} adalah gim yang dirancang dengan tujuan utama non-hiburan (pendidikan/pelatihan); (ii) \emph{digital game-based learning} (DGBL) adalah pendekatan pedagogis yang memanfaatkan gim digital sebagai media pembelajaran; (iii) \emph{gamification} adalah penerapan elemen gim (poin, lencana, tantangan) pada konteks non-gim. Dalam praktiknya, DGBL sering memanfaatkan \emph{serious games}, sementara gamification dapat melengkapi motivasi namun tidak selalu menghadirkan konteks dan praktik bermakna seperti pada permainan penuh.
+
+\textbf{Efektivitas terkini.} Bukti meta-analitis terbaru menunjukkan dampak yang konsisten dan bermakna dari GBL/DGBL pada berbagai luaran: meta-analisis di pendidikan formal melaporkan peningkatan hasil kognitif, metakognitif, dan motivasi dengan besaran efek sedang \citep{GBL_Meta_2021}; pada pendidikan anak usia dini, \textit{game-based learning} menunjukkan efek sedang hingga besar pada aspek kognitif, sosial-emosional, motivasi, dan keterlibatan \citep{Alotaibi_2024_GBL_ECE}; di pendidikan kesehatan (keperawatan), \emph{serious games} meningkatkan pengetahuan, kepercayaan diri, dan performa keterampilan dengan besaran efek yang signifikan, khususnya pada intervensi berdurasi lebih dari dua minggu \citep{Lee_2024_SeriousGames_Nursing}. Kajian sistematik terbaru juga menegaskan bahwa pemanfaatan \emph{serious games} dalam pendidikan profesional (psikologi) efektif untuk pelatihan berbasis skenario dan keterampilan prosedural, meski kualitas pelaporan desain masih bervariasi \citep{Facchino_2025_SeriousGames_PsychEdu}.
+
+\textbf{Mekanisme dan prinsip desain.} Efek positif GBL/DGBL umumnya memediasi oleh: (i) keselarasan tujuan belajar dengan \emph{game loops} (tujuan–aksi–umpan balik–progres); (ii) umpan balik segera dan penilaian formatif; (iii) adaptivitas tantangan (\emph{scaffolding}) dan \emph{just-in-time} bantuan; (iv) narasi/konteks yang relevan untuk memaknai konten; (v) praktik berulang dan \emph{retrieval practice}; serta (vi) pengarah perhatian visual untuk menurunkan beban kognitif \citep{Motivation_GBL_2022,VisualLearning_2022}. Implikasi langsung bagi gim edukasi sejarah adalah perlunya perancangan misi/level yang memetakan konsep sejarah ke tujuan permainan, penandaan visual pada artefak penting, dan umpan balik yang membantu pemain merefleksikan pemahaman.
+
+\textbf{Batasan dan catatan implementasi.} Sejumlah kajian menyoroti heterogenitas desain, durasi, dan instrumen evaluasi, sehingga interpretasi efek memerlukan kehati-hatian \citep{GBL_Meta_2021,Lee_2024_SeriousGames_Nursing}. Untuk memaksimalkan dampak, intervensi perlu: (i) durasi yang cukup (\mbox{\(>\)}2 minggu) untuk memberi waktu adaptasi dan transfer; (ii) integrasi CTL agar konten berakar pada konteks nyata; (iii) pengukuran multi-dimensi (kognitif, afektif, motivasional, performa); dan (iv) perhatian pada aksesibilitas serta beban kognitif saat menggabungkan tugas pengenalan objek dengan pemahaman narasi.
 \subsection{Unreal Engine 5}
 Unreal Engine 5 menyediakan alat pengembangan gim dengan kapabilitas visual tingkat lanjut, seperti \textit{Nanite} untuk geometri virtual beresolusi tinggi dan \textit{Lumen} untuk \textit{global illumination} dinamis. Fitur-fitur ini relevan untuk merekonstruksi lingkungan sejarah yang realistis, mendukung narasi, eksplorasi spasial, dan konteks visual \citep{UE5_Nanite_2022,UE5_Lumen_2023}.
+\textbf{Komponen penting:} \emph{World Partition} untuk manajemen level besar; \emph{Blueprints} sebagai skrip visual yang mempercepat prototyping (dapat dipadukan dengan C++); \emph{Niagara} untuk efek partikel; \emph{Material Instances} untuk variasi cepat; serta \emph{Post-Processing} (tone mapping, exposure) untuk konsistensi tampilan.\
+\textbf{Alur kerja:} (i) impor/kreasi aset; (ii) susun level dan pencahayaan; (iii) bangun interaksi dengan Blueprints; (iv) optimasi performa (profiling, LOD, Nanite); (v) paket build.
+
+% Perluasan: fitur UE5 terkini dan relevansi ke konteks penelitian
+\textbf{Manajemen dunia besar:} \emph{World Partition} mengelola data level secara otomatis dan melakukan \emph{streaming} berbasis jarak untuk dunia luas; bekerja bersama \emph{One File Per Actor}, \emph{Data Layers}, dan \emph{HLOD} untuk menjaga organisasi konten dan performa saat eksplorasi lingkungan sejarah \citep{UE5_WorldPartition_2025}.
+
+\textbf{Fisik dan efek:} \emph{Chaos Physics} menyediakan simulasi dinamika rigid body, ragdoll, cloth/chaos cloth, \emph{breakable/destruction}, kendaraan, serta \emph{Physics Fields} (mis. anchor, strain/force) yang dapat diorkestrasi melalui Blueprint dan terintegrasi dengan \emph{Niagara} untuk efek partikel fisik yang konsisten \citep{UE5_ChaosPhysics_2025,UE5_Niagara_2025}. Pada gim edukasi sejarah, fitur ini mendukung interaksi artefak (jatuh/pecah terkontrol), demonstrasi mekanisme sederhana, dan umpan balik visual yang informatif.
+
+\textbf{Konten prosedural:} \emph{PCG Framework} memfasilitasi pembuatan konten dan alat prosedural berbasis \emph{node graph}, dengan konsep \emph{points} dan dukungan komputasi GPU pada operasi tertentu di rilis terbaru. Ini relevan untuk populasi vegetasi, props, dan variasi tata letak artefak secara konsisten di lingkungan luas \citep{UE5_PCG_2025}.
+
+\textbf{Kualitas keluaran visual:} \emph{Movie Render Queue} (MRQ) menyediakan antrean batch dengan kontrol kualitas tinggi (termasuk HDR 16-bit), sedangkan \emph{Path Tracer} menghadirkan render progresif dengan akurasi fisik untuk GI, refleksi, dan refraksi. Kombinasi MRQ dan Path Tracer berguna untuk membuat cuplikan demonstrasi/eksperimen berkualitas referensi dari adegan sejarah \citep{UE5_MovieRenderQueue_2025,UE5_PathTracer_2025}.
+
+\textbf{Produksi virtual:} Ekosistem \emph{Virtual Production} memanfaatkan Sequencer, MRQ, dan alur kerja kamera untuk mengintegrasikan frame UE ke skenario produksi pendidikan/simulasi; agenda riset kontemporer menempatkan \textit{game engine} seperti UE sebagai inti praktik produksi virtual lintas disiplin \citep{UE5_VirtualProduction_2025,SAGE_VirtualProduction_2024}.
+
+\textbf{Relevansi empiris:} Bukti terbaru menunjukkan efektivitas pemanfaatan UE untuk visualisasi imersif lintas domain \citep{PRESENCE_UE_ImmersiveViz_2024} serta penerapan fitur UE5 (Nanite, Lumen, MetaSounds) pada pelatihan bedah imersif \citep{BJS_UE5_SurgicalTraining_2022}. Pada konteks gim edukasi sejarah, integrasi ini membantu menyajikan lingkungan dan interaksi yang bermakna sekaligus mendukung evaluasi berbasis tugas.
+
+
+\textbf{Sumber aset:} proyek memanfaatkan \textbf{Fab} (marketplace aset dari ekosistem Epic) untuk mengambil aset lingkungan dasar seperti material, foliage, dan props, ditambah \textbf{aset yang sudah ada} dari perpustakaan internal. Sebagian aset \textbf{dibuat manual} menggunakan \emph{Modeling Tools} di UE5 (mis. \emph{Modeling Mode}, spline, landscape).\
+\textbf{Praktik kurasi:} pemilihan aset mengikuti konteks materi sejarah (periode, lokasi, artefak kunci) agar sejalan dengan CTL. Skala/proporsi, \emph{collision}, dan UV (termasuk \emph{lightmap}) diperiksa untuk konsistensi.\
+
+% Tambahan konteks Fab dan contoh aset budaya (Aztec/Egypt)
+\textbf{Fab dan akses gratis:} Kanal \emph{Unreal Engine} di Fab menyediakan puluhan ribu konten siap-pakai untuk UE (karakter, lingkungan, alat), dan Fab juga menghadirkan koleksi aset \emph{limited-time free} yang berotasi secara berkala \citep{Fab_UnrealEngine_Channel_2025,Fab_LimitedTimeFree_2025}. Selain itu, perubahan entitlements \emph{Megascans} pada 2025 memastikan klaim aset gratis di Fab tetap berlaku di bawah \emph{Fab Standard License} sesuai pembaruan Epic \citep{Epic_Megascans_Update_2025}.\
+\textbf{Contoh Aztec/Mesoamerica:} tersedia contoh aset bertema Mesoamerika yang relevan untuk penyusunan lingkungan sejarah, seperti paket rumah-rumah Aztec/Maya dan piramida Mesoamerika yang siap UE5 (LOD, lightmap, dukungan Lumen) \citep{Fab_Aztec_Houses_2025,Fab_Aztec_Pyramids_2025}.\
+\textbf{Contoh Mesir:} untuk tema Mesir kuno, tersedia paket lingkungan \emph{Ancient Egypt} dengan kuil, piramida, patung, dan dekorasi yang telah \emph{Nanite-enabled} \citep{Fab_AncientEgypt_Pack_2025}. Koleksi gratis Fab yang berotasi juga sering menyertakan aset lingkungan generik (batuan, material, foliage) yang dapat dikurasi sesuai arsitektur Mesir.\
+\textbf{Konteks akademik:} literatur terbaru menegaskan relevansi \textit{game engine} (UE) dan aset digital untuk rekonstruksi/visualisasi warisan budaya: tinjauan sistematis iVR pada rekonstruksi CH \citep{MTAP_CH_VR_2024}, studi integrasi UE untuk alur rekonstruksi situs arkeologi (kasus Umm Al-Jimal) \citep{DAACH_UmmAlJimal_2024}, praktik XR untuk koleksi Egyptology pada \emph{virtual museum} \citep{DAACH_Egypt_XR_2020}, serta proyek UE yang menghidupkan model makam Meketre dalam pengalaman VR interaktif \citep{VT_Meketre_VR_2025}. Temuan-temuan ini memperkuat keputusan kurasi aset (Fab/Megascans) dan \emph{modeling} UE5 untuk lingkungan sejarah yang imersif dan edukatif.\
 
 \subsection{Image Classification}
-\textit{Image classification} adalah tugas \textit{computer vision} yang memetakan citra ke label kelas. Model modern (mis. EfficientNetV2, ViT) mampu mencapai akurasi tinggi dengan efisiensi komputasional, cocok untuk pengenalan artefak sejarah pada perangkat modern \citep{EfficientNetV2_2021,ViT_2020}. Integrasi IC dalam gim edukasi memungkinkan konten adaptif dan \textit{just-in-time learning} berdasarkan objek yang dikenali \citep{AIinEdu_2023}.
+\textit{Image classification} adalah tugas \textit{computer vision} yang memetapkan citra ke label kelas. Model modern (mis. EfficientNetV2, ViT) mampu mencapai akurasi tinggi dengan efisiensi komputasional, cocok untuk pengenalan artefak sejarah pada perangkat modern \citep{EfficientNetV2_2021,ViT_2020}. Integrasi IC dalam gim edukasi memungkinkan konten adaptif dan \textit{just-in-time learning} berdasarkan objek yang dikenali \citep{AIinEdu_2023}.
+\textbf{Konsep dasar:} pipeline IC mencakup pra-proses (normalisasi, resize), ekstraksi fitur/representasi (CNN/Transformer), klasifikasi (softmax), dan evaluasi (confusion matrix, akurasi, F1).
+\textbf{Tahap pelatihan vs inferensi:} pelatihan menggunakan dataset berlabel untuk meminimalkan \emph{loss}; inferensi berjalan di gim dengan model beku (export ONNX) agar responsif dan stabil.
 
-\subsection{Pembelajaran Visual Kontekstual}
-Pembelajaran visual kontekstual memperkuat pemahaman melalui representasi visual yang terhubung dengan konteks nyata siswa (CTL). Dengan media interaktif, siswa membangun makna melalui pengalaman dan visualisasi, meningkatkan retensi dan transfer \citep{CTL_2020,VisualLearning_2022}.
+% Penjelasan awam yang mudah dipahami
+\textbf{Penjelasan awam:} IC mirip \textit{aplikasi yang menebak isi foto}. Kita memotret artefak, sistem melihat pola warna/tepi/tekstur, lalu memberi label seperti "Mesir Kuno" atau "Aztek". Analogi sederhananya: kamera (mata) \(\rightarrow\) model (otak) \(\rightarrow\) label (keputusan). Begitu label dikenali, gim memunculkan narasi, gambar, atau kuis yang relevan secara kontekstual, sehingga belajar terasa natural dan tepat waktu.
+\textbf{Model terkini ($\leq 5$ tahun):} ConvNeXt (2022) memodernisasi CNN dan menunjukkan akurasi setara model transformer dengan arsitektur sederhana \citep{ConvNeXt_2022}. Untuk kebutuhan latensi rendah di perangkat menengah/seluler, EfficientFormer (2022) dan MobileViTv2 (2022) menawarkan model ringan dengan throughput inferensi tinggi \citep{EfficientFormer_2022,MobileViTv2_2022}. Ketiganya relevan untuk integrasi ke UE5 karena ukuran model lebih kecil dan konsumsi komputasi moderat.
+\textbf{Contoh pada CH:} Studi rute budaya Kayseri (2024) menggunakan \textit{deep learning} untuk klasifikasi citra warisan budaya, menegaskan relevansi langsung IC terhadap konteks sejarah dan rute tematik \citep{CH_Kayseri_Classification_2024}.
 
-\subsection{HCI dan UX untuk GBL}
-Desain antarmuka dan pengalaman pengguna (UX) dalam GBL menekankan kejelasan tujuan, umpan balik langsung, dan alur tugas yang progresif. Prinsip-prinsip HCI seperti \textit{consistency}, \textit{visibility}, dan \textit{affordance} memastikan pemain memahami hubungan aksi di gim dengan konsep yang dipelajari. Pada konteks pembelajaran sejarah, UX yang baik mengurangi beban kognitif dan mengarahkan perhatian pada konten kontekstual \citep{GBL_Meta_2021,VisualLearning_2022}.
 
-\subsection{Model IC: CNN vs ViT}
-\textbf{CNN} (mis. EfficientNetV2) kuat pada ekstraksi fitur lokal dan efisien untuk perangkat menengah \citep{EfficientNetV2_2021}. \textbf{ViT} (Vision Transformer) mengandalkan perhatian global (self-attention) yang efektif pada dataset besar \citep{ViT_2020}. Untuk gim edukasi, pemilihan model mempertimbangkan akurasi, latensi inferensi, dan ukuran model agar integrasi ke \textit{engine} tetap responsif.
 
-\begin{table}[h]
-  \centering
-  \caption{Ringkasan Model IC untuk Integrasi ke Gim}
-  \renewcommand{\arraystretch}{1.2}
-  \begin{tabularx}{\textwidth}{@{}l l X X@{}}
-    \toprule
-    Model & Tahun & Kelebihan & Pertimbangan \\
-    \midrule
-    EfficientNetV2 & 2021 & Efisien, akurat di perangkat menengah & Perlu optimasi saat \textit{real-time} \citep{EfficientNetV2_2021}. \\
-    ViT & 2020 & Perhatian global, performa kuat di dataset besar & Ukuran model dan latensi lebih tinggi \citep{ViT_2020}. \\
-    \bottomrule
-  \end{tabularx}
-\end{table}
+\textbf{Kalibrasi kepercayaan}: gunakan \emph{threshold} kepercayaan (mis. \texttt{>= 0.6}) untuk menampilkan label; bila di bawah ambang, tampilkan status \texttt{unknown} dan konten alternatif. Ambang dapat disetel per kelas bila distribusi skor berbeda; \emph{temperature scaling} atau normalisasi \emph{logits} membantu stabilisasi jika diperlukan.
 
-\subsection{Dataset dan Augmentasi}
-Dataset objek/artefak sejarah dapat berasal dari museum, arsip digital, atau foto lingkungan belajar. \textit{Augmentasi} (rotasi, skala, \textit{color-jitter}) meningkatkan ketahanan model terhadap variasi kondisi. Kurasi kelas yang jelas dan anotasi berkualitas menjadi kunci akurasi klasifikasi \citep{AIinEdu_2023}.
+\textbf{Protokol evaluasi}: latih pada \textit{train}, pilih model berdasar performa \textit{val}, laporkan hasil final pada \textit{test}. Sertakan per-kelas F1 dan \textit{confusion matrix}. Untuk dataset kecil, gunakan \textit{cross-validation} ringan, tetapkan \texttt{seed}, dan dokumentasikan konfigurasi.
 
-\subsection{Evaluasi dan Metrik}
+\textbf{Kriteria keberterimaan}: akurasi top-1 \(\geq 85\%\) pada \textit{test} kelas utama, F1 makro \(\geq 0.80\), latensi \(< 33\,\mathrm{ms}\) setelah optimasi/kuantisasi, dan stabilitas tanpa lonjakan \textit{frame time}/\textit{stutter}.
+
+\subsection{ONNX untuk Integrasi Model}
+\textbf{Tujuan}: menjelaskan ONNX sebagai format model lintas \textit{framework} dan cara integrasi inferensi yang mudah dipahami ke dalam gim (UE5) dengan latensi rendah dan stabil.
+
+\textbf{Apa itu ONNX}. ONNX (Open Neural Network Exchange) adalah format standar terbuka untuk menyimpan model ML sehingga dapat dijalankan di berbagai lingkungan tanpa terikat pada satu \textit{framework}. Di sisi eksekusi, \texttt{ONNX Runtime} menyediakan mesin inferensi berperforma tinggi dengan dukungan \textit{execution provider} seperti \texttt{DirectML} untuk akselerasi GPU di Windows serta CPU sebagai \textit{fallback} \citep{ONNXRuntime_Overview_2024,DirectML_Overview_2024}. Keuntungan praktis: portabilitas (PyTorch/TensorFlow $\rightarrow$ ONNX), performa yang kompetitif, dan integrasi sederhana ke aplikasi C++/Blueprints.
+
+\textbf{Alur ringkas yang mudah dipahami}: “model terlatih \(\rightarrow\) ekspor ke \texttt{.onnx} \(\rightarrow\) verifikasi \(\rightarrow\) jalankan di UE5”. Secara intuitif, gambar dari \texttt{SceneCapture} diubah menjadi \textit{tensor} berukuran \(1\times 3\times 224\times 224\), dinormalisasi (mis. ImageNet), lalu dikirim ke \texttt{ONNX Runtime}. Sistem mengurutkan probabilitas keluaran untuk mengambil top-1/top-3; jika kepercayaan rendah, UI menunda penayangan agar tidak menyesatkan.
+
+\textbf{Langkah praktis ekspor \\ verifikasi}: (i) ekspor dari PyTorch menggunakan \texttt{torch.onnx.export} dengan \textit{opset} modern (mis. 17–19) dan bentuk input \(NCHW\) \citep{PyTorch_ONNX_Export_2024,ONNX_Opset_2023}; (ii) \textit{cek paritas numerik} di Python dengan membuat \texttt{InferenceSession} dan membandingkan keluaran \texttt{softmax} (top-1/top-3) antara model asli dan ONNX; (iii) catat latensi \textit{end-to-end} (pra-proses $\rightarrow$ inferensi $\rightarrow$ update UI) sebagai acuan.
+
+\textbf{Integrasi ke UE5 dengan ONNX Runtime}: muat model \texttt{.onnx} melalui pustaka \texttt{onnxruntime} di C++/plugin; pilih \textit{execution provider} \texttt{DmlExecutionProvider} (DirectML) untuk GPU Windows atau CPU bila GPU tidak tersedia \citep{DirectML_Overview_2024}. Gunakan \texttt{SceneCaptureComponent2D} $\rightarrow$ \texttt{UTextureRenderTarget2D} untuk menangkap citra, konversi ke \(NCHW\) float32, terapkan normalisasi (mean/std ImageNet), dan jalankan inferensi di \textit{background thread} dengan \textit{debounce} 200–300 ms. Hasil skor dipetakan ke label melalui \texttt{DataTable}, dan UI hanya menampilkan ringkasan (mis. top-1) agar permainan tetap mulus.
+
+\textbf{Optimasi praktis}: (i) \textit{pre-warm} sesi dan \textit{reuse} buffer untuk menghindari alokasi berulang; (ii) tetapkan jumlah thread yang sesuai dan nonaktifkan fitur yang menambah jitter; (iii) aktifkan kuantisasi \texttt{INT8}/\texttt{UINT8} bila layak menggunakan alat kuantisasi ONNX Runtime untuk menurunkan latensi dan jejak memori, dengan \textit{calibration} ringan agar akurasi tetap terjaga \citep{ORT_Quantization_2023}; (iv) siapkan \textit{fallback} terukur ke CPU jika \textit{provider} GPU tidak tersedia.
+
+\textbf{Catatan kompatibilitas}: pastikan operator yang digunakan didukung pada \textit{opset} terpilih; jika muncul operator tak didukung, pertimbangkan menyesuaikan \textit{opset} atau mengganti lapisan ke padanan yang kompatibel \citep{ONNX_Opset_2023}. Perhatikan \textit{channel order} (\(RGB\) \(\rightarrow\) \(NCHW\)), \textit{stride}, dan \textit{color space} agar hasil konsisten.
+
+\textbf{Pengemasan/Distribusi}: sertakan \texttt{onnxruntime.dll} (dan komponen DirectML bila digunakan) serta berkas model \texttt{.onnx} dalam paket gim; gunakan jalur muat relatif dan lakukan \textit{pre-warm} saat level mulai untuk mencegah \textit{stutter}. Dokumentasikan versi \texttt{onnxruntime}, \textit{opset}, dan konfigurasi \textit{provider} untuk reproduksibilitas.
+
+\textbf{Kalibrasi kepercayaan}: gunakan ambang (mis. \texttt{>= 0.6}); bila di bawah ambang, tampilkan \texttt{unknown} dan konten alternatif. Sesuaikan ambang per kelas bila distribusi skor berbeda; \emph{temperature scaling} membantu stabilisasi.
+
+\textbf{Kriteria keberterimaan}: akurasi top-1 \(\geq 85\%\) pada \textit{test} kelas utama, F1 makro \(\geq 0.80\), latensi \(< 33\,\mathrm{ms}\) setelah optimasi/kuantisasi, dan stabilitas tanpa lonjakan \textit{frame time}/\textit{stutter}.
+
 Evaluasi model mencakup akurasi, presisi, \textit{recall}, F1, dan latensi inferensi. Pada sisi pendidikan, metrik yang digunakan meliputi skor pre--post test, keterlibatan (durasi bermain, \textit{completion rate}), serta retensi konsep pada kuis tertunda \citep{GBL_Meta_2021}.
 
-\subsection{Integrasi Model ke UE5}
-Integrasi dilakukan melalui \textit{Blueprints}/plugin yang memanggil model klasifikasi (mis. ONNX Runtime). Pipeline mencakup penyiapan input gambar, pemanggilan inferensi, pemetaan hasil ke konten gim, dan \textit{feedback} kepada pemain. Optimasi grafis (Nanite, Lumen) dipertahankan agar pengalaman visual tetap imersif \citep{UE5_Nanite_2022,UE5_Lumen_2023}.
+\subsection{Pembelajaran Visualisasi Kontekstual}
+Pembelajaran visual kontekstual menekankan keterkaitan konten dengan pengalaman nyata agar konstruksi makna dan retensi meningkat. Dalam CTL, representasi visual, narasi berbasis lokasi/peristiwa, dan interaksi yang bermakna memperkuat jembatan antara objek sejarah dan pemahaman konsep \citep{CTL_2020}. Literatur pembelajaran visual menunjukkan bahwa \textit{guided attention}, anotasi, dan \textit{cueing} membantu memfokuskan perhatian pada elemen relevan, menurunkan beban kognitif, dan meningkatkan pemahaman \citep{VisualLearning_2022}. Implementasi di gim mencakup penataan adegan, pencahayaan kontekstual, dan penandaan artefak agar pemain menangkap pesan kunci secara bertahap.
+
+\subsection{HCI dan UX untuk GBL}
+HCI/UX berperan memastikan alur tugas jelas, umpan balik segera, dan beban kognitif terkelola dalam GBL. Prinsip yang relevan: pemetaan tujuan belajar ke \textit{game loops} (tujuan–aksi–umpan balik–progres), \textit{scaffolding} adaptif, bantuan \textit{just-in-time}, serta \textit{guided attention} visual \citep{Motivation_GBL_2022,VisualLearning_2022}. Evaluasi pengalaman pengguna dapat menggunakan instrumen standar seperti \textbf{SUS} (System Usability Scale) \citep{Brooke_1996_SUS}, \textbf{UEQ} (User Experience Questionnaire) \citep{Laugwitz_2008_UEQ}, dan \textbf{GEQ} (Game Experience Questionnaire) \citep{IJsselsteijn_2013_GEQ} untuk menilai kegunaan, kesenangan, dan keterlibatan. Pada konteks gim edukasi sejarah, metrik UX dikaitkan dengan pemahaman dan motivasi untuk memastikan pengalaman belajar yang efektif. Selaras dengan \citep{UPI_Pedoman_2024}, pelaporan UX mencantumkan instrumen, skala, reliabilitas, dan keterkaitan metrik UX dengan luaran belajar.
+
+\subsection{Model IC: CNN vs ViT}
+CNN (mis. EfficientNetV2) menawarkan efisiensi komputasi yang baik dengan akurasi tinggi, sedangkan arsitektur transformer (mis. ViT) unggul pada variasi citra kompleks berkat pemodelan dependensi jangka panjang \citep{EfficientNetV2_2021,ViT_2020}. Pembaruan arsitektural seperti ConvNeXt memodernisasi CNN untuk menyamai performa transformer dengan kesederhanaan desain \citep{ConvNeXt_2022}. Untuk perangkat menengah/seluler, \textit{lightweight} model seperti EfficientFormer dan MobileViTv2 memberikan latensi rendah dengan akurasi kompetitif \citep{EfficientFormer_2022,MobileViTv2_2022}. Pemilihan model mempertimbangkan trade-off akurasi, latensi, ukuran, dan dukungan operator saat ekspor ke ONNX.
+
+\subsection{Dataset dan Augmentasi}
+Kurasi dataset artefak sejarah menuntut representativitas kelas, variasi kondisi (pencahayaan, sudut pandang, latar), dan dokumentasi sumber/lisensi. Splitting \textit{train/val/test} dilakukan tanpa kebocoran adegan/identitas, dengan perhatian pada keseimbangan kelas. Augmentasi ringan mencakup rotasi kecil, \textit{color jitter}, perubahan pencahayaan, dan \textit{random crop/resize} untuk ketahanan model terhadap variasi \citep{AIinEdu_2023}. Studi klasifikasi citra warisan budaya menunjukkan relevansi langsung pipeline IC untuk konteks sejarah lokal/regional \citep{CH_Kayseri_Classification_2024}.
+
+\subsection{Evaluasi dan Metrik}
+Evaluasi teknis model mencakup akurasi, presisi, \textit{recall}, F1 makro/per-kelas, dan latensi inferensi end-to-end. Sertakan \textit{confusion matrix} untuk menilai kebingungan antar kelas serupa. Pada sisi pendidikan, gunakan pre–post test, retensi tertunda, serta metrik keterlibatan (durasi bermain, \textit{completion rate}); kaitkan hasil UX (mis. SUS/UEQ/GEQ) dengan luaran belajar untuk triangulasi \citep{GBL_Meta_2021,AIinEdu_2023,UPI_Pedoman_2024}. Kriteria keberterimaan ditetapkan sesuai target perangkat dan konteks kelas: akurasi top-1 \(\geq 85\%\), F1 makro \(\geq 0.80\), latensi \(< 33\,\mathrm{ms}\), serta pengalaman tanpa \textit{stutter}.
 
 \subsection{Etika dan Bias Data}
-Penggunaan data siswa dan citra harus mematuhi prinsip privasi dan etika. Bias dataset (mis. representasi artefak tertentu yang dominan) perlu diminimalkan agar pengalaman belajar adil dan inklusif. Kebijakan sekolah/instansi menjadi acuan pengumpulan dan pemrosesan data \citep{Ethics_Data_2021}.
+Penggunaan IC untuk artefak budaya harus memperhatikan representativitas, hak cipta, privasi, dan potensi bias dataset. Ketidakseimbangan kelas dan sumber data yang dominan dari wilayah tertentu dapat menyebabkan prediksi yang tidak adil atau stereotipik. Praktik yang dianjurkan: (i) kurasi data beragam dan terdokumentasi (asal, lisensi, kondisi pengambilan); (ii) audit metrik keadilan per-kelas dan kelompok; (iii) pembatasan penggunaan model pada konteks edukasi dengan penjelasan transparan; (iv) rujukan sumber dan atribusi yang tepat; serta (v) mekanisme umpan balik untuk koreksi konten yang menyesatkan \citep{Ethics_Data_2021}.
 
-\section{Pipeline Teknis}
+\subsection{Pipeline Teknis}
 \begin{figure}[h]
   \centering
-  \fbox{\parbox{0.9\textwidth}{\centering Placeholder Pipeline Teknis (Kamera \textrightarrow{} IC \textrightarrow{} Konten GBL)\\\small{Gambar akan diganti dengan diagram resmi}}}
-  \caption{Pipeline integrasi IC ke \textit{game engine} untuk GBL}
+  \includegraphics[width=\textwidth]{Pipeline-Diagram.png}
+  \caption{Diagram Pipeline Teknis}
+  \label{fig:diagram-pipeline}
+\end{figure}
+Pipeline teknis proyek merangkai alur dari data hingga integrasi gim secara end-to-end. Kurasi data mendefinisikan kelas artefak, mengumpulkan citra representatif, membersihkan data, dan membagi ke \textit{train/val/test} tanpa kebocoran identitas atau adegan. Pra-proses dan augmentasi mencakup normalisasi (mis. ImageNet), \textit{resize/crop}, serta augmentasi ringan seperti rotasi kecil, perubahan pencahayaan, dan \textit{color jitter}. Pelatihan model dilakukan dengan memilih arsitektur (mis. ConvNeXt/EfficientNetV2/DeiT), menetapkan \texttt{seed}, menerapkan \textit{early stopping}, dan mencatat metrik seperti akurasi, F1 per-kelas, \textit{confusion matrix}, serta latensi inferensi. Ekspor dan verifikasi meliputi ekspor ke ONNX dengan \textit{opset} sesuai, verifikasi \textit{numerical parity} menggunakan \texttt{onnxruntime} (top-1/top-3) dan pemeriksaan stabilitas latensi \citep{ONNXRuntime_Overview_2024,PyTorch_ONNX_Export_2024}. Integrasi ke UE5 dilakukan dengan memuat model melalui plugin atau pustaka inferensi (DirectML/CPU), memanfaatkan \textit{SceneCapture} \(\rightarrow\) pra-proses \(\rightarrow\) inferensi asinkron \(\rightarrow\) pemetaan hasil ke UI dan konten \citep{DirectML_Overview_2024,UE5_WorldPartition_2025}. Optimasi dan telemetri mencakup \textit{pre-warm} sesi, \textit{reuse} buffer, kuantisasi bila layak, serta pencatatan telemetri (latensi, FPS, \textit{drop}/\textit{fallback}) untuk iterasi \citep{ORT_Quantization_2023}. \textit{Packaging} dan distribusi memastikan penyertaan \texttt{onnxruntime} dan berkas model, jalur muat relatif, serta pengujian pada perangkat target.
+
+\subsection{Game Eunoia}
+Game Eunoia adalah gim edukasi sejarah yang dirancang sesuai judul proyek untuk menghadirkan pembelajaran berbasis visual kontekstual yang imersif. Fokus utama gim ini adalah menghubungkan artefak sejarah dengan pemahaman makna melalui pengalaman bermain yang terstruktur, umpan balik yang jelas, dan pemetaan progres yang transparan.
+
+\textbf{Tujuan dan Sasaran}: Eunoia menargetkan pemahaman konsep sejarah melalui interaksi langsung dengan artefak di lingkungan virtual. Sasaran instruksional mencakup: (i) identifikasi artefak secara konsisten; (ii) pemahaman konteks historis, fungsi, dan relevansinya; (iii) refleksi melalui jurnal temuan; dan (iv) penguatan melalui kuis singkat dan tugas eksploratif. Perancangan tujuan dan alur belajar merujuk pada prinsip \textit{game-based learning} yang menekankan keterhubungan antara misi, umpan balik, dan retensi konsep \citep{Plass_2015_Foundations_GBL,Gee_2005_Literacy_Games,GBL_Meta_2021}.
+
+\textbf{Desain GIM dan Alur Permainan}: Inti permainan Eunoia adalah \textit{explore–identify–explain–reflect}. Pemain mengeksplor lingkungan sejarah, mengidentifikasi artefak, membuka panel penjelasan kontekstual, dan menuliskan refleksi di jurnal. \textit{Game loops} dirancang agar tujuan belajar terpetakan ke aksi yang bermakna dengan umpan balik segera, sehingga motivasi tetap terjaga dan beban kognitif terkelola \citep{Plass_2015_Foundations_GBL,Kiili_2005_Experiential_GBL}. Narasi dan isyarat visual (\textit{guided attention}/\textit{cueing}) membantu fokus ke elemen relevan, sementara UI sederhana menjaga keterbacaan konten dan aksesibilitas \citep{VisualLearning_2022}.
+
+\textbf{Konten dan Artefak}: Konten edukasi disusun per-artefak dengan struktur ringkas: deskripsi, konteks sejarah, fungsi, relevansi budaya, dan ilustrasi visual. Setiap artefak berperan sebagai pemicu untuk penjelasan \textit{just-in-time}. Penandaan progres memungkinkan pemain melihat capaian, artefak yang belum diidentifikasi, dan rekomendasi eksplorasi lanjutan.
+
+\textbf{Umpan Balik dan Progres}: Eunoia menyediakan umpan balik bertingkat: konfirmasi identifikasi (benar/salah/tidak yakin), pembuka panel penjelasan, dan indikator progres misi. Sistem \textit{scaffolding} ringan (bantuan \textit{just-in-time}, isyarat visual) digunakan untuk mendukung pemain tanpa mengurangi tantangan inti. Penyesuaian kesulitan yang halus (jumlah artefak per misi atau batas waktu) menjaga keseimbangan tantangan dan tujuan belajar, sejalan dengan temuan bahwa tantangan yang tepat meningkatkan keterlibatan dan hasil belajar \citep{Plass_2015_Foundations_GBL,GBL_Meta_2021}.
+
+\textbf{Evaluasi Pengalaman dan Hasil Belajar}: Pengalaman pemain dapat dinilai menggunakan instrumen standar seperti \textbf{SUS}, \textbf{UEQ}, dan \textbf{GEQ} untuk memetakan kegunaan, kesenangan, dan keterlibatan \citep{Brooke_1996_SUS,Laugwitz_2008_UEQ,IJsselsteijn_2013_GEQ}. Hasil belajar dinilai melalui pre–post test, retensi tertunda, dan keterlibatan (durasi bermain, \textit{completion rate}), selaras dengan kerangka evaluasi GBL di pendidikan \citep{GBL_Meta_2021,AIinEdu_2023}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img1.jpeg}\hfill
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img2.jpeg}\\[0.5em]
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img3.jpeg}\hfill
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img4.jpeg}\\[0.5em]
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img5.jpeg}\hfill
+    \includegraphics[width=0.48\textwidth]{Eunoia-Img6.jpeg}\\[0.5em]
+    \caption{Gambaran Game Eunoia (Eunoia-Img1..6)}
+    \label{fig:eunoia-gallery}
+\end{figure}
+
+% Perluasan GIM: alur permainan, umpan balik, adaptivitas
+\textbf{Desain GIM dan Alur Permainan}: Alur inti dirancang sebagai \emph{game loop} tujuan–aksi–umpan balik–progres. Misi memetakan konsep sejarah ke tugas eksplorasi dan identifikasi artefak, dengan umpan balik konseptual yang memandu pemaknaan. Rancangan mengikuti kerangka GIM/GBL yang menekankan pengalaman bermakna (Kiili’s EGM) dan prinsip desain permainan (MDA: \emph{Mechanics–Dynamics–Aesthetics}) untuk menjaga keseimbangan antara tantangan dan pembelajaran \citep{Kiili_2005_Experiential_GBL,Hunicke_2004_MDA,Gee_2005_Literacy_Games}.
+
+\textbf{Umpan Balik dan Progres}: Umpan balik segera (indikasi benar/salah, penjelasan singkat, referensi visual) dan rekap reflektif pada jurnal temuan memperkuat \emph{retrieval practice}. Progres divisualisasikan melalui peta capaian dan daftar artefak, sehingga pemain memahami target belajar dan langkah berikutnya \citep{Plass_2015_Foundations_GBL}.
+
+\textbf{Adaptivitas Tantangan}: Tingkat kesulitan menyesuaikan performa pemain (waktu respons, akurasi identifikasi, keberhasilan kuis). \emph{Scaffolding} bertahap dan bantuan \emph{just-in-time} (highlight, \emph{hint}) diterapkan untuk menurunkan beban kognitif dan mempertahankan keterlibatan \citep{Motivation_GBL_2022,VisualLearning_2022}.
+
+% (galeri digantikan oleh blok di atas)
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Eunoia-UI.jpeg}
+    \caption{UI dan HUD Eunoia}
+    \label{fig:eunoia-ui}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.9\textwidth]{\detokenize{Eunoia-Karakter Utama.jpeg}}
+    \caption{Karakter Utama dan Interaksi}
+    \label{fig:eunoia-character}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.9\textwidth]{\detokenize{Eunoia-LingkunganDanArtefak.jpeg}}
+    \caption{Lingkungan dan Artefak}
+    \label{fig:eunoia-environment}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.9\textwidth]{\detokenize{Minigame.jpeg}}
+    \caption{Minigame Identifikasi Artefak}
+    \label{fig:eunoia-minigame}
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.9\textwidth]{\detokenize{Eunoia-UmpanBalikPengetahuan.jpeg}}
+    \caption{Layar Umpan Balik Pengetahuan}
+    \label{fig:eunoia-feedback}
 \end{figure}
 
 \section{Kerangka Berpikir}
-Kerangka berpikir menghubungkan teori GBL, IC, dan CTL: (i) IC mengenali objek sejarah; (ii) Gim memicu konten kontekstual (narasi, infografik, kuis); (iii) CTL memastikan keterkaitan dengan pengalaman nyata; (iv) Hasilnya adalah peningkatan motivasi, keterlibatan, dan pemahaman visual.\
 \begin{figure}[h]
   \centering
-  \fbox{\parbox{0.9\textwidth}{\centering Placeholder Diagram Kerangka Berpikir\\\small{Gambar alur metodologi/konsep akan ditambahkan oleh pengguna}}}
-  \caption{Kerangka Berpikir Konseptual (GBL + IC + CTL)}
+  \includegraphics[width=\textwidth]{Kerangka-Diagram.png}
+  \caption{Diagram Kerangka Berpikir}
+  \label{fig:diagram-kerangka}
 \end{figure}
+Kerangka berpikir mengaitkan empat komponen utama untuk mencapai tujuan pembelajaran sejarah. GBL menyediakan \textit{game loops} (tujuan–aksi–umpan balik–progres) yang memotivasi dan membingkai tugas; IC melalui model klasifikasi mengenali artefak secara \textit{real-time} dan memicu konten edukasi \textit{just-in-time}; CTL memastikan materi terhubung dengan konteks nyata sehingga konstruksi makna dan retensi meningkat. Relasi sebab–akibat: kualitas data dan model menentukan akurasi serta latensi inferensi yang memicu konten kontekstual tepat waktu, yang pada akhirnya membentuk alur belajar GBL yang efektif. Hipotesis kerja: integrasi IC dan UE5 dalam kerangka GBL/CTL meningkatkan motivasi, fokus visual, dan hasil belajar dibanding gim tanpa pengenalan artefak \citep{GBL_Meta_2021,AIinEdu_2023,UE5_Lumen_2023,CTL_2020}.
 
-\section{Keterbatasan dan Celah Riset}
-Meskipun integrasi IC ke GBL berpotensi kuat, terdapat beberapa keterbatasan: (i) latensi inferensi pada perangkat menengah yang dapat menurunkan responsivitas gim; (ii) bias dataset yang memengaruhi akurasi pengenalan artefak minoritas; (iii) beban kognitif saat pemain harus memindai objek sambil memahami narasi sejarah; (iv) tantangan aksesibilitas bagi siswa dengan keterbatasan visual atau perangkat. Celah riset yang dapat dieksplorasi antara lain optimasi model ringan (quantization, pruning) untuk UE5, strategi UX ``guided attention'' agar fokus pemain terarah, serta kurasi dataset multimodal (gambar+teks) untuk memperkaya konteks pembelajaran.
 
 \section{Ringkasan Bab}
-Bab ini menelaah lanskap riset dan teori yang menopang pengembangan gim edukasi berbasis pengenalan gambar dalam kerangka CTL. Kita memetakan literatur, membandingkan model IC (CNN vs ViT), membahas desain UX/HCI, isu etika data, serta menyajikan pipeline teknis dan kerangka berpikir. Hasil kajian mempertegas bahwa pilihan model, kualitas dataset, dan rancangan UX merupakan faktor penentu efektivitas pembelajaran visual kontekstual di lingkungan gim sejarah.
+Bab ini menyintesis peta literatur (GBL, IC, UE5, CTL), ringkasan penelitian terdahulu, dan kajian teori yang menegaskan sinergi antara pengenalan artefak (IC), penyajian visual kontekstual (CTL/HCI-UX), serta kapabilitas grafis UE5 (Nanite/Lumen). Bukti meta-analitis dan tinjauan teknis menunjukkan bahwa integrasi ketiganya meningkatkan motivasi, fokus visual, dan hasil belajar sejarah ketika tujuan, umpan balik, dan alur interaksi dirancang selaras \citep{GBL_Meta_2021,VisualLearning_2022,UE5_Lumen_2023}.
+
+Inti temuan kajian teori: (i) GBL/DGBL efektif bila tujuan belajar dipetakan ke \textit{game loops} yang menyediakan umpan balik segera dan praktik bermakna; (ii) model IC modern (ConvNeXt/EfficientNetV2/ViT) dan kurasi dataset yang representatif menjadi fondasi akurasi dan latensi inferensi; (iii) UE5 memberi dukungan visual imersif dan alat integrasi (Blueprints/C++) untuk memicu konten \textit{just-in-time}; (iv) prinsip HCI/UX dan literasi visual (\textit{guided attention}/cueing) menurunkan beban kognitif; dan (v) etika/bias data perlu diawasi melalui kurasi, audit keadilan, atribusi, dan transparansi \citep{ConvNeXt_2022,EfficientNetV2_2021,ViT_2020,AIinEdu_2023,UPI_Pedoman_2024}.
+
+Bab ini juga menyusun \textit{pipeline teknis} end-to-end dan \textit{kerangka berpikir} keterkaitan GBL–IC–UE5–CTL. Secara keseluruhan, \NamaGame berdiri di atas landasan teoritis dan teknis yang kuat untuk menghadirkan pembelajaran sejarah berbasis visual kontekstual yang responsif \citep{ONNXRuntime_Overview_2024,DirectML_Overview_2024}.
+
+Transisi ke Bab III (Metodologi): berdasarkan pijakan Bab II, Bab III merinci rancangan dataset, proses pelatihan model dan ekspor ONNX, integrasi layanan inferensi ke UE5 (DirectML/CPU), desain eksperimen/penilaian (pre–post, retensi tertunda, keterlibatan), validitas–reliabilitas, serta manajemen risiko teknis agar implementasi dan evaluasi berjalan terukur \citep{ORT_Quantization_2023,UE5_WorldPartition_2025}.

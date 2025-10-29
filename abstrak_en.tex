@@ -1,0 +1,18 @@
+\clearpage
+\thispagestyle{plain}
+\phantomsection
+\addcontentsline{toc}{chapter}{ABSTRACT}
+\begin{center}
+{\bfseries\large ABSTRACT}\par
+\end{center}
+\begingroup
+\setstretch{1.0}
+\setlength{\parindent}{1.27cm}
+History learning is often textual and lacks contextualization, which limits student engagement and concept retention. This study designs and develops the educational history game \textbf{\NamaGame} that integrates \textit{image classification} (IC) with \textbf{Unreal Engine 5} (UE5) to deliver \textit{real-time} contextual visualizations and immersive interactions. When historical artifacts/objects are recognized, the system adaptively triggers narrative content, infographics, and quizzes within the \textit{Game-Based Learning} (GBL) and \textit{Contextual Teaching and Learning} (CTL) frameworks. The system adopts a modular architecture comprising a UE5 Client (UI/HUD, Camera, Content Manager, Telemetry), an AI Service (Preprocess, IC Inference, Label Mapper), and Storage/Services (ONNX Models, Dataset, Logging).
+
+The method follows \textit{Research and Development} (R\&D) grounded in \textit{Design/Development Research Methodology} (DRM): needs analysis, system and interaction design, prototype implementation, and iterative testing and refinement. A local dataset of historical artifacts is curated; IC models (e.g., EfficientNetV2/ViT) are trained/adapted, exported to ONNX, and integrated into UE5 via ONNX Runtime/DirectML for low-latency inference. Game telemetry is collected to support learning analytics. Evaluation plans include classification accuracy/F1, inference latency (target $\leq$ 33 ms), and educational indicators such as learning outcomes (pre--post tests), engagement, retention, and user experience (e.g., SUS/UEQ/GEQ), complemented by expert validation.
+
+At this stage, the main outcomes comprise a documented architecture, an end-to-end IC--UE5 pipeline, an early prototype capable of recognizing objects and triggering adaptive content, and a measurable experimental plan. The contributions include a measurable \textit{real-time} IC integration in UE5, a telemetry-based evaluation framework, and design recommendations for GBL--CTL in contextual history learning. Novelty lies in the synergy of GBL--CTL with \textit{real-time} IC in UE5 and the use of local assets/datasets to enhance instructional relevance.
+
+\textbf{Keywords}: Educational Game, \textit{Image Classification}, Unreal Engine 5, GBL, CTL, Learning Telemetry, ONNX Runtime.
+\endgroup

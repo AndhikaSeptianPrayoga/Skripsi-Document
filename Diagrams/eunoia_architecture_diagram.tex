@@ -1,0 +1,66 @@
+% !TEX program = xelatex
+\documentclass[tikz,border=12pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{xcolor}
+\pagecolor{white}
+\usetikzlibrary{positioning,arrows.meta,fit}
+
+% Styles yang lebih rapi dan konsisten
+\tikzset{
+  module/.style={draw, rounded corners, thick, align=center, minimum height=1.6cm, text width=4.6cm, inner sep=6pt},
+  smallmodule/.style={draw, rounded corners, thick, align=center, minimum height=1.4cm, text width=4.4cm, inner sep=6pt},
+  groupbox/.style={draw, rounded corners, thick, inner sep=10pt},
+  arrow/.style={-Latex, thick},
+  thinarrow/.style={-Latex, semithick},
+  note/.style={font=\small}
+}
+
+\begin{document}
+\begin{tikzpicture}
+  % Judul
+  \node[note, anchor=west] at (-6.5,3.2) {\bfseries Arsitektur Sistem Gim EUNOIA (Konseptual)};
+
+  %=== UE5 CLIENT ===
+  \node[module] (ui) at (-2.8, 1.2) {UI / HUD\\\small Menu, fitur aksesibilitas};
+  \node[module] (input) at (2.8, 1.2) {Input \& Kamera\\\small Capture citra, kontrol};
+  \node[module] (content) at (-2.8, -1.0) {Content Manager\\\small Narasi, Quiz, Infografis};
+  \node[module] (telemetry) at (2.8, -1.0) {Telemetry / Logger\\\small Event, metrik, hasil tes};
+  \node[groupbox, fit=(ui)(input)(content)(telemetry), label=below:{\strut UE5 Client}] {};
+
+  %=== AI SERVICE ===
+  \node[smallmodule] (pre) at (9.0, 2.0) {Preprocess\\\small Resize, normalisasi, augmentasi};
+  \node[smallmodule] (infer) at (9.0, 0.2) {IC Inference (ONNX Runtime)\\\small Model klasifikasi citra};
+  \node[smallmodule] (map) at (9.0, -1.6) {Label Mapper\\\small Pemetaan kelas ke konten};
+  \node[groupbox, fit=(pre)(infer)(map), label=below:{\strut AI Service}] {};
+
+  %=== STORAGE / SERVICES ===
+  \node[smallmodule] (db) at (-2.8, -5.0) {Data Store\\\small Pengaturan, hasil kuis};
+  \node[smallmodule] (assets) at (2.8, -5.0) {Asset Repo\\\small Gambar, audio, teks};
+  \node[groupbox, fit=(db)(assets), label=above:{\strut Storage / Services}] {};
+
+  %=== ALUR DATA UTAMA ===
+  \draw[arrow] (input) -- node[above, note]{frame} (pre);
+  \draw[arrow] (pre) -- (infer);
+  \draw[arrow] (infer) -- node[right, note]{prediksi} (map);
+  \draw[arrow] (map.west) -- node[above, note]{konten terpilih} (content.east);
+
+  %=== INTEGRASI UI ===
+  \draw[thinarrow] (content.north) -- node[left, note]{presentasi} (ui.south);
+  \draw[thinarrow] (ui.east) -- node[above, note]{aksi pengguna} (input.west);
+
+  %=== TELEMETRY ===
+  \draw[thinarrow] (ui.south) |- (telemetry.north);
+  \draw[thinarrow] (content.south) -- (telemetry.north);
+  \draw[thinarrow] (map.south west) |- node[near start, note]{skor, label} (telemetry.north);
+
+  %=== TAUTAN STORAGE ===
+  \draw[thinarrow] (telemetry.south) -- node[right, note]{log \& metrik} (db.north);
+  \draw[thinarrow] (content.south east) |- node[pos=0.2, note]{load} (assets.north);
+  \draw[thinarrow] (ui.south east) |- node[pos=0.3, note]{preferensi} (db.north);
+
+  %=== Catatan ===
+  \node[note, anchor=west] at (10.7, 2.8) {Opsional: pisah servis via gRPC/REST};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,107 @@
+% !TEX program = xelatex
+\documentclass[12pt]{article}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat*{\section}{\bfseries\large}
+\titleformat*{\subsection}{\bfseries}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,shapes,arrows.meta,calc}
+\usepackage{enumitem}
+\setlist{leftmargin=*, itemsep=2pt}
+
+\begin{document}
+\begin{center}
+{\bfseries\Large Design Research Methodology}\\[6pt]
+{\bfseries Proyek: Pengembangan Gim Edukasi Sejarah Berbasis Image Classification Menggunakan Unreal Engine 5 untuk Meningkatkan Pembelajaran Visual Kontekstual (EUNOIA)}\\[4pt]
+\end{center}
+
+\begin{figure}[h]
+  \centering
+  \input{Diagrams/design_research_diagram_figure.tex}
+  \caption{Design Research Methodology (DRM) untuk Proyek EUNOIA}
+  \label{fig:drm-eunoia}
+\end{figure}
+
+\section{Tujuan dan Konteks}
+Tujuan utama penelitian ini adalah merancang, mengembangkan, dan mengevaluasi gim edukasi sejarah (EUNOIA) yang memanfaatkan \textit{image classification} untuk meningkatkan pembelajaran visual kontekstual. Penelitian menggunakan pendekatan \textit{Design Research} (DSR) agar menghasilkan artefak yang efektif dan valid secara empiris.
+
+\section{Kerangka Metodologi}
+Metodologi mengacu pada \textit{Design Science Research Methodology} (DSRM) dan disejajarkan dengan praktik \textit{Design Research} dalam rekayasa perangkat lunak serta pendidikan.
+\subsection{Tahap DSRM}
+\begin{enumerate}
+  \item \textbf{Identifikasi Masalah \\ 
+  dan Tujuan Penelitian}: Masalah: pembelajaran sejarah kurang kontekstual dan kurang menarik. Tujuan: meningkatkan keterlibatan dan pemahaman melalui visualisasi kontekstual, integrasi IC, dan konteks artefak.
+  \item \textbf{Desain dan Pengembangan Artefak}: Merancang gim EUNOIA, modul IC (model ONNX), integrasi ke UE5, antarmuka pengguna (UI/HUD), minigame identifikasi artefak, serta layar umpan balik pengetahuan.
+  \item \textbf{Demonstrasi}: Menunjukkan skenario penggunaan: pemain mengeksplorasi lingkungan, memotret artefak, sistem IC mengklasifikasikan, lalu memberi umpan balik edukatif sekaligus poin/kemajuan.
+  \item \textbf{Evaluasi}: Mengevaluasi keefektifan dan kualitas pengalaman dengan metrik teknis (akurasi IC, latensi), metrik UX (SUS, UEQ, GEQ), serta hasil belajar (pre--post test, kuis dalam gim).
+  \item \textbf{Komunikasi}: Melaporkan hasil rancangan, implementasi, dan evaluasi; menyusun rekomendasi perbaikan; dan dokumentasi untuk replikasi.
+\end{enumerate}
+
+\section{Rencana Aktivitas per Tahap}
+\subsection{Identifikasi Masalah dan Tujuan}
+\begin{itemize}
+  \item \textbf{Analisis Kebutuhan}: Studi literatur terkait GBL, IC (CNN/ViT), UE5 (Nanite, Lumen), CTL, dan instrumen evaluasi.
+  \item \textbf{Rumusan Tujuan}: Menetapkan indikator keterlibatan (UX), keakuratan IC, dan peningkatan hasil belajar.
+\end{itemize}
+
+\subsection{Desain dan Pengembangan}
+\begin{itemize}
+  \item \textbf{Arsitektur}: Modul IC (export ONNX), layanan inferensi, integrasi ke UE5, UI/HUD, sistem tugas dan umpan balik.
+  \item \textbf{Dataset}: Kurasi kelas artefak sejarah, augmentasi, split latih/validasi/uji.
+  \item \textbf{Model}: Eksperimen baseline (CNN/ViT/ConvNeXt/EfficientFormer), pilih model terbaik berdasar akurasi dan latency pada target perangkat.
+  \item \textbf{Integrasi}: Bind inferensi ONNX ke Blueprint/C++ UE5, desain minigame identifikasi artefak, friksi minimal dalam alur pemain.
+  \item \textbf{UI/UX}: HUD, notifikasi klasifikasi, panel penjelasan artefak, \textit{progression} dan \textit{reward}.
+\end{itemize}
+
+\subsection{Demonstrasi}
+\begin{itemize}
+  \item \textbf{Skenario}: Eksplorasi, pengambilan gambar artefak, klasifikasi IC real-time, penyajian pengetahuan kontekstual, dan pencatatan kemajuan.
+  \item \textbf{Studi Penggunaan}: Uji coba terbatas dengan pengguna sasaran (mahasiswa/pelajar) untuk memverifikasi fungsionalitas end-to-end.
+\end{itemize}
+
+\subsection{Evaluasi}
+\begin{itemize}
+  \item \textbf{Teknis IC}: Akurasi per kelas, F1-score makro/mikro, \textit{confusion matrix}, latensi inferensi, \textit{throughput}.
+  \item \textbf{UX}: SUS (kelayakan sistem), UEQ (daya tarik/kemudahan), GEQ (keterlibatan/\textit{flow}).
+  \item \textbf{Hasil Belajar}: Pre--post test, \textit{in-game quiz} untuk pemahaman artefak dan konteks sejarah.
+  \item \textbf{Desain Eksperimen}: \textit{Within-subject} atau \textit{between-subject}; \textit{sampling} purposif; prosedur: briefing, bermain, pengukuran, debrief.
+  \item \textbf{Analisis}: Statistik deskriptif, uji komparatif (mis. t-test), korelasi antara UX dan hasil belajar, analisis kualitatif umpan balik.
+\end{itemize}
+
+\subsection{Komunikasi}
+\begin{itemize}
+  \item \textbf{Pelaporan}: Dokumen hasil rancangan, implementasi teknis, evaluasi, dan panduan replikasi.
+  \item \textbf{Rekomendasi}: Perbaikan desain artefak, kualitas dataset, dan penyesuaian mekanik gim untuk pembelajaran kontekstual.
+\end{itemize}
+
+\section{Artefak dan Deliverables}
+\begin{itemize}
+  \item \textbf{Artefak Utama}: Gim EUNOIA (UE5), model IC (ONNX) terintegrasi, minigame identifikasi, UI/HUD, layar umpan balik pengetahuan.
+  \item \textbf{Dokumentasi}: Arsitektur sistem, pipeline pelatihan model, pedoman penggunaan, \textit{playtest protocol}.
+\end{itemize}
+
+\section{Validitas dan Etika}
+\begin{itemize}
+  \item \textbf{Validitas}: Triangulasi metrik (teknis/UX/hasil belajar), \textit{pilot test}, kontrol bias dataset.
+  \item \textbf{Etika}: Persetujuan partisipan, anonimitas data, konten sejarah yang akurat dan sensitif.
+\end{itemize}
+
+\section{Jadwal Ringkas}
+\begin{itemize}
+  \item \textbf{Bulan 1--2}: Identifikasi kebutuhan, studi literatur, desain arsitektur.
+  \item \textbf{Bulan 3--4}: Kurasi dataset, pelatihan model, integrasi ONNX ke UE5.
+  \item \textbf{Bulan 5}: Desain UI/HUD, minigame, \textit{end-to-end} demo.
+  \item \textbf{Bulan 6}: Evaluasi (UX, teknis, hasil belajar), analisis, pelaporan.
+\end{itemize}
+
+\section{Penutup}
+Metodologi \textit{Design Research} ini menyelaraskan pengembangan artefak EUNOIA dengan evaluasi yang ketat agar berdampak pada pembelajaran visual kontekstual. Dokumen ini bersifat draf dan siap diprofesionalisasi lebih lanjut.
+
+\end{document}

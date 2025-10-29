@@ -3,15 +3,40 @@
 
 % Packages sesuai kebutuhan
 \usepackage[a4paper,margin=3cm]{geometry}
-\usepackage{newtxtext} % Times-like text font (serupa Times New Roman)
+% \usepackage{newtxtext} % Times-like text font (serupa Times New Roman)
+\usepackage{fontspec}
+% \usepackage{unicode-math}
+\usepackage{mathastext}
 \usepackage{setspace}
+\usepackage{indentfirst}
 \usepackage{graphicx}
+% TikZ untuk diagram
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,shadows.blur}
 \usepackage{titlesec}
 \usepackage[indonesian]{babel}
+% \usepackage[utf8]{inputenc}
+% \usepackage[T1]{fontenc}
+\makeatletter\@ifundefined{DeclareUnicodeCharacter}{\providecommand{\DeclareUnicodeCharacter}[2]{}}{}\makeatother
+\DeclareUnicodeCharacter{0306}{}
 \usepackage{csquotes}
-\usepackage[backend=biber,style=authoryear,natbib=true,sorting=nyt,doi=true,isbn=false,url=true,giveninits=true,date=year,maxbibnames=20]{biblatex}
+\usepackage[backend=biber,style=authoryear,natbib=true,sorting=nyt,doi=true,isbn=false,url=true,giveninits=true,date=year,maxbibnames=20,dashed=false]{biblatex}
 \addbibresource{references.bib}
-\DeclareLanguageMapping{indonesian}{english}
+\DeclareLanguageMapping{indonesian}{english-apa}
+
+% Set font utama ke Times New Roman (seragam di seluruh dokumen)
+\setmainfont{Times New Roman}
+\setsansfont{Times New Roman}
+\setmonofont{Times New Roman}
+% Math font mengikuti font teks agar seragam
+% (diaktifkan oleh paket mathastext, tidak perlu setmathfont)
+
+% (Dinonaktifkan) Kategori bibliografi HCI/UX agar tidak memunculkan pembagian khusus
+% \DeclareBibliographyCategory{HCI}
+% \DeclareBibliographyCategory{UX}
+% \addtocategory{HCI}{EdTech_Indonesia_2022, GBL_Meta_2021, VisualLearning_2022, Ethics_Data_2021}
+% \addtocategory{UX}{GBL_Meta_2021, Flow_GBL_2021, Motivation_GBL_2022, VisualLearning_2022}
+
 % Format DOI & URL sesuai contoh
 \DeclareFieldFormat{doi}{\href{https://doi.org/#1}{https://doi.org/#1}}
 \DeclareFieldFormat{url}{\url{#1}}
@@ -28,25 +53,35 @@
 \DeclareFieldFormat[article]{volume}{\mkbibemph{#1}}
 % Paksa judul artikel sentence case agar seragam
 % \DeclareFieldFormat[article]{title}{\sentencecase{#1}}
+\Urlmuskip=0mu plus 1mu
 \usepackage[hidelinks]{hyperref}
 \usepackage{tabularx}
 \usepackage{booktabs}
+\usepackage{float}
+\usepackage[section]{placeins}
+\usepackage{fancyhdr}
 
 % Konfigurasi dokumen
-\setlength{\parindent}{1.27cm}
 \onehalfspacing
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
 \graphicspath{{Image/}}
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{3}
-\titleformat{\chapter}{\bfseries\Large}{BAB \thechapter}{1em}{}
+\renewcommand{\thechapter}{\Roman{chapter}}
+% Pusatkan judul bab dan rapatkan spasi atas
+\titleformat{\chapter}[display]{\bfseries\Large\centering}{BAB \thechapter}{0pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{1em}
 \titleformat{\section}{\bfseries\large}{\thesection}{1em}{}
 \titleformat{\subsection}{\bfseries}{\thesubsection}{1em}{}
 \hypersetup{
   pdftitle={Draft Seminar Proposal Andhika Septian Prayoga},
   pdfauthor={Andhika Septian Prayoga},
-  colorlinks=true,
-  allcolors=blue
+  colorlinks=false
 }
+% Judul daftar isi
+\renewcommand{\contentsname}{DAFTAR ISI}
+\addto\captionsindonesian{\renewcommand{\contentsname}{DAFTAR ISI}}
 
 % Informasi dokumen
 \newcommand{\Judul}{Pengembangan Gim Edukasi Sejarah Berbasis Image Classification Menggunakan Unreal Engine 5 untuk Meningkatkan Pembelajaran Visual Kontekstual}
@@ -55,18 +90,35 @@
 \newcommand{\Prodi}{Rekayasa Perangkat Lunak}
 \newcommand{\Kampus}{UPI di Cibiru}
 \newcommand{\Universitas}{Universitas Pendidikan Indonesia}
-\newcommand{\Tahun}{2025}
+\newcommand{\Tahun}{2026}
 \newcommand{\NamaGame}{EUNOIA}
 \newcommand{\ArtiGame}{EUNOIA berarti 'pikiran yang indah' dalam bahasa Yunani, mencerminkan tujuan game untuk menumbuhkan pemahaman indah tentang sejarah melalui visualisasi kontekstual.}
 
+% Footer/Header sesuai Resource Example
+\setlength{\headheight}{15pt}
+\setlength{\footskip}{52pt}
+\fancyhf{}
+\fancyhead[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\fancyfoot[L]{\begingroup\setstretch{1.0}\footnotesize\bfseries \parbox{\textwidth}{\raggedright \Nama, \Tahun\\ {\hyphenpenalty=10000\exhyphenpenalty=10000\textit{\MakeUppercase{\Judul}}}\\ \Universitas{} \textbar\ repository.upi.edu \textbar\ perpustakaan.upi.edu}\endgroup}
+\pagestyle{fancy}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyhead[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+  \fancyfoot[L]{\begingroup\setstretch{1.0}\footnotesize\bfseries \parbox{\textwidth}{\raggedright \Nama, \Tahun\\ {\hyphenpenalty=10000\exhyphenpenalty=10000\textit{\MakeUppercase{\Judul}}}\\ \Universitas{} \textbar\ repository.upi.edu \textbar\ perpustakaan.upi.edu}\endgroup}
+}
 \begin{document}
+\pagenumbering{roman}
 
 % Halaman Sampul
 \begin{titlepage}
   \thispagestyle{empty}
   % Kode surat di kanan atas dalam kotak
   \begin{flushright}
-    \fbox{\small 94/S/RPL-KCBR/PK.03.08/16/JANUARI/\Tahun}
+    \fbox{\small XX/X/XXXXXXX/XXXXXX/XX/JANUARI/\Tahun}
   \end{flushright}
   \vspace*{0.5cm}
   \begin{center}
@@ -90,27 +142,43 @@
   \end{center}
 \end{titlepage}
 
-% Pernyataan Keaslian (sesuai contoh/pedoman UPI)
-\clearpage
-\thispagestyle{empty}
-\begin{center}
-{\bfseries\large PERNYATAAN KEASLIAN SKRIPSI DAN BEBAS PLAGIARISME}\par
-\end{center}
-\vspace{0.5cm}
-Saya yang bertanda tangan di bawah ini, \textbf{\Nama} (NIM \NIM), mahasiswa Program Studi \Prodi, \Kampus, \Universitas, menyatakan bahwa naskah skripsi/proposal ini adalah karya asli saya. Semua sumber yang digunakan telah dicantumkan dengan benar sesuai gaya sitasi APA dan pedoman penulisan UPI. Apabila di kemudian hari ditemukan plagiarisme atau pelanggaran akademik, saya bersedia menerima sanksi sesuai ketentuan yang berlaku.\\
-\vspace{1cm}
-\begin{flushright}
-\begin{tabular}{@{}c@{}}
-Cibiru, .................................. \\[1.5cm]
-\textbf{\Nama} \\
-NIM: \NIM \\
-\end{tabular}
-\end{flushright}
+% Pernyataan (Keaslian & Klasifikasi)
+\input{pernyataan_keaslian.tex}
+\input{pernyataan_klasifikasi.tex}
 
-% Daftar Isi
+% Abstract (ID & EN)
+\input{abstrak_id.tex}
+\input{abstrak_en.tex}
+
+% Daftar Isi (tanpa halaman pramuka yang belum wajib)
 \clearpage
 \tableofcontents
 \clearpage
+
+% Daftar Gambar
+\begingroup
+\setstretch{1.0}
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Gambar}
+\begin{center}\textbf{DAFTAR GAMBAR}\end{center}
+\makeatletter
+\@starttoc{lof}
+\makeatother
+\endgroup
+\clearpage
+
+% Daftar Tabel
+\begingroup
+\setstretch{1.0}
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Tabel}
+\begin{center}\textbf{DAFTAR TABEL}\end{center}
+\makeatletter
+\@starttoc{lot}
+\makeatother
+\endgroup
+\clearpage
+\pagenumbering{arabic}
 
 % Memasukkan Bab
 \input{bab1.tex}
@@ -123,11 +191,14 @@ NIM: \NIM \\
 \setstretch{1.0}
 \setlength{\bibhang}{1.27cm}
 \setlength{\bibitemsep}{0pt}
+\sloppy\emergencystretch=3em
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Pustaka}
 \begin{center}
 \textbf{DAFTAR PUSTAKA}
 \end{center}
-\nocite{*}
+
 \printbibliography[heading=none]
 \endgroup
-
+% \nocite{*}
 \end{document}

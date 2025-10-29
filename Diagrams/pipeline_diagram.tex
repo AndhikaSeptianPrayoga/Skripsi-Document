@@ -1,0 +1,31 @@
+\documentclass[tikz]{standalone}
+\usetikzlibrary{arrows.meta,positioning}
+
+% Gaya sederhana agar kompilasi stabil
+\tikzset{
+  block/.style={rectangle, draw, rounded corners, align=center, minimum width=3.8cm, minimum height=1.1cm},
+  line/.style={-Latex, thick}
+}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.2cm]
+  % Baris atas
+  \node[block] (data) {Kurasi Dataset};
+  \node[block, right=2.8cm of data] (pre) {Pra-proses\\Augmentasi};
+  \node[block, right=2.8cm of pre] (train) {Pelatihan Model};
+  \node[block, right=2.8cm of train] (export) {Ekspor ONNX\\Verifikasi};
+
+  % Baris bawah
+  \node[block, below=1.8cm of pre] (integrate) {Integrasi UE5\\Inferensi};
+  \node[block, right=2.8cm of integrate] (orchestrate) {Orkestrasi Gameplay\\UI \& Telemetri};
+  \node[block, right=2.8cm of orchestrate] (evaluate) {Evaluasi\\Iterasi};
+
+  % Panah antar blok
+  \draw[line] (data) -- (pre);
+  \draw[line] (pre) -- (train);
+  \draw[line] (train) -- (export);
+  \draw[line] (export) -- (integrate);
+  \draw[line] (integrate) -- (orchestrate);
+  \draw[line] (orchestrate) -- (evaluate);
+\end{tikzpicture}
+\end{document}

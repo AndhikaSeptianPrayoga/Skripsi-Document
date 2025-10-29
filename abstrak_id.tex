@@ -1,0 +1,18 @@
+\clearpage
+\thispagestyle{plain}
+\phantomsection
+\addcontentsline{toc}{chapter}{ABSTRAK}
+\begin{center}
+{\bfseries\large ABSTRAK}\par
+\end{center}
+\begingroup
+\setstretch{1.0}
+\setlength{\parindent}{1.27cm}
+Pembelajaran sejarah kerap bersifat tekstual dan kurang kontekstual, sehingga keterlibatan dan retensi konsep siswa belum optimal. Penelitian ini merancang dan mengembangkan gim edukasi sejarah \textbf{\NamaGame} yang menggabungkan \textit{image classification} (IC) dengan \textbf{Unreal Engine 5} (UE5) untuk memunculkan visualisasi kontekstual dan interaksi imersif secara \textit{real-time}. Ketika artefak/objek sejarah dikenali, sistem secara adaptif memicu konten naratif, infografik, dan kuis dalam kerangka \textit{Game-Based Learning} (GBL) dan \textit{Contextual Teaching and Learning} (CTL). Arsitektur sistem bersifat modular yang mencakup UE5 Client (UI/HUD, Kamera, Content Manager, Telemetry), AI Service (Preprocess, IC Inference, Label Mapper), serta Storage/Services (Model ONNX, Dataset, Logging).
+
+Metode yang digunakan mengikuti \textit{Research and Development} (R\&D) berlandaskan \textit{Design/Development Research Methodology} (DRM): analisis kebutuhan, desain arsitektur dan alur interaksi, implementasi prototipe, serta pengujian awal dan perbaikan iteratif. Dataset artefak sejarah lokal dikurasi, model IC (mis. EfficientNetV2/ViT) dilatih/diadaptasi, diekspor ke ONNX, lalu diintegrasikan dengan UE5 melalui ONNX Runtime/DirectML untuk inferensi berlatensi rendah. Telemetri permainan dikumpulkan guna analitik pembelajaran. Evaluasi direncanakan meliputi akurasi/F1 klasifikasi, latensi inferensi (target $\leq$ 33 ms), serta indikator pendidikan: hasil belajar (pre--post test), keterlibatan, retensi, dan pengalaman pengguna (mis. SUS/UEQ/GEQ), disertai validasi pakar.
+
+Pada tahap ini, hasil utama mencakup rancangan arsitektur, pipeline IC--UE5 end-to-end, prototipe awal yang mampu mengenali objek dan memicu konten adaptif, serta rencana eksperimen terukur. Kontribusi penelitian meliputi integrasi IC \textit{real-time} di UE5 yang terukur, kerangka evaluasi berbasis telemetri, dan rekomendasi desain GBL--CTL untuk materi sejarah kontekstual. Kebaruan terletak pada sinergi GBL--CTL dengan IC \textit{real-time} di UE5 dan pemanfaatan aset/dataset lokal untuk meningkatkan relevansi pembelajaran.
+
+\textbf{Kata Kunci}: Gim Edukasi, \textit{Image Classification}, Unreal Engine 5, GBL, CTL, Telemetri Pembelajaran, ONNX Runtime.
+\endgroup

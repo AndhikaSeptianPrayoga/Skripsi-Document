@@ -1,0 +1,59 @@
+% Peta Literatur (Expanded) - sesuai judul skripsi
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[margin=1.5cm]{geometry}
+
+% Style untuk 3 level (kategori, sub, leaf)
+\tikzset{
+  cat/.style={rectangle, draw, rounded corners=3pt, text width=5.2cm, minimum height=2.0cm, align=center, font=\footnotesize, fill=gray!12},
+  sub/.style={rectangle, draw, rounded corners=3pt, text width=5.0cm, minimum height=1.8cm, align=center, font=\footnotesize, fill=gray!5},
+  leaf/.style={rectangle, draw, rounded corners=3pt, text width=4.8cm, minimum height=1.6cm, align=center, font=\scriptsize, fill=white},
+  main/.style={rectangle, draw, rounded corners=3pt, text width=11.0cm, minimum height=2.6cm, align=center, font=\small\bfseries},
+  arrow/.style={-{Latex[length=3mm]}, thick},
+  link/.style={-{Latex[length=2.5mm]}, dashed, thick}
+}
+
+\begin{document}
+\begin{tikzpicture}
+  % Judul Utama
+  \node[main] (title) at (0,7.0) {Peta Literatur:\\ PENGEMBANGAN GIM EDUKASI SEJARAH\\ BERBASIS IMAGE CLASSIFICATION\\ MENGGUNAKAN UNREAL ENGINE 5\\ UNTUK MENINGKATKAN PEMBELAJARAN VISUAL KONTEKSTUAL};
+
+  % Kategori Utama (4 kolom)
+  \node[cat] (edu)    at (-9,5.0) {Gim Edukasi Sejarah\\ Usman et al., 2024; Barz et al., 2024};
+\node[cat] (ic)     at (-3,5.0) {Image Classification \& Dataset\\ Dosovitskiy et al., 2020; Touvron et al., 2021};
+\node[cat] (ue5)    at (3,5.0)  {Integrasi Unreal Engine 5\\ Epic Docs: Lumen, 2023; UE5.3, 2024};
+\node[cat] (visual) at (9,5.0)  {Pembelajaran Visual Kontekstual\\ Mayer, 2021; Abnar \& Zuidema, 2020};
+
+  % Sub-level per kategori (vertikal dua baris)
+  % Edukasi Sejarah
+  \node[sub]  (edu_def)  at (-9,3.2) {Definisi, Genre, Tujuan\\ Usman et al., 2024; Barz et al., 2024; Leitao et al., 2022};
+  \node[sub]  (edu_ctl)  at (-9,1.4) {Contextual Teaching \& Learning (CTL)\\ Mayer, 2021};
+  % IC
+  \node[sub]  (ic_model) at (-3,3.2) {Model/Arsitektur (ViT, DeiT, CLIP, EfficientNetV2)\\ Dosovitskiy et al., 2020; Touvron et al., 2021; Radford et al., 2021; Tan \& Le, 2021};
+  \node[sub]  (ic_data)  at (-3,1.4) {Dataset \& Evaluasi (ImageNet, LAION, akurasi/F1)\\ LAION-5B, 2022; ImageNet-21K, 2021};
+  % UE5
+  \node[sub]  (ue5_feat) at (3,3.2)  {Fitur Grafis (Nanite, Lumen, VSM)\\ Epic Docs: Nanite, 2022; Lumen, 2023; VSM, 2023; UE5.3, 2024};
+  \node[sub]  (ue5_ml)   at (3,1.4)  {Integrasi ML/Inferensi (ONNX, Python, C++)\\ ONNX Runtime, 2022; Unreal Python, 2023; UE5 C++ API, 2024};
+  % Visual Kontekstual
+  \node[sub]  (vis_theory) at (9,3.2) {Teori Multimedia (Mayer)\\ Mayer, 2021};
+  \node[sub]  (vis_strategy) at (9,1.4) {Strategi Visual (Cueing, Annotasi, Heatmap)\\ Abnar \& Zuidema, 2020; Score-CAM, 2020; Radford et al., 2021};
+
+  % (Leaf nodes dihapus sesuai permintaan: sitasi langsung di sub-node)
+
+  % Relasi ke judul
+  \draw[arrow] (edu) -- (title);
+  \draw[arrow] (ic) -- (title);
+  \draw[arrow] (ue5) -- (title);
+  \draw[arrow] (visual) -- (title);
+
+  % Relasi internal inti
+  \draw[link] (ic_model) -- (vis_strategy);
+  \draw[link] (vis_strategy) -- (ue5_ml);
+  \draw[link] (ue5_ml) -- (edu_ctl);
+  \draw[link] (ic_data) -- (ue5_feat);
+  \draw[link] (vis_theory) -- (edu_def);
+
+  % (Panah ke leaf dihapus)
+\end{tikzpicture}
+\end{document}
